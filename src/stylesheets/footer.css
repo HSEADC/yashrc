@@ -1,0 +1,151 @@
+/* ЯЩРЦ · подвал с главной для внутренних страниц (те же классы UDF, что в main.css) */
+.O_footer, .A_logo {
+  --c-graphite: #1e1e21;
+  --c-graphite-2: #27272b;
+  --c-ink: #f7f2f3;
+  --c-paper: #f4ecee;
+  --c-pink: #ff4d77;
+  --c-blush: #f0a8c4;
+  --c-lav: #b9a6f5;
+  --c-sage: #4e6b4a;
+  --c-sage-l: #8ea38a;
+  --c-orange: #e0784a;
+  --c-blue: #8fb4e8;
+  --c-lime: #d2f58a;
+  --c-muted: rgba(247, 242, 243, 0.6);
+  --c-line: rgba(247, 242, 243, 0.12);
+  --c-muted-dark: rgba(30, 30, 33, 0.6);
+  --font: "YFF Zusker VF PERSONAL USE", "Onest", Arial, sans-serif;
+  --r-s: 12px;
+  --r-m: 22px;
+  --r-l: 30px;
+  --r-pill: 99px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --bookmark: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  --side: clamp(16px, 4vw, 56px);
+  --wrap: min(1328px, 100% - 2 * var(--side));
+  --gap: 22px;
+  --section: clamp(84px, 10vw, 150px);
+  --fs-hero: clamp(54px, 8.6vw, 144px);
+  --fs-h2: clamp(48px, 6vw, 92px);
+  --fs-h3: clamp(28px, 2.4vw, 38px);
+  --fs-body: 20px;
+  --fs-lead: 21px;
+  --fs-small: 15px;
+  --btn-h: 54px;
+  font-family: var(--font);
+}
+.Q_logo__word {
+  display: inline-block;
+}
+.Q_logo__mark {
+  position: relative;
+  display: inline-block;
+  width: 0.12em;
+  height: 0.59em;
+  margin-bottom: 0.01em;
+  transform-origin: 50% 0;
+  transition: transform 0.5s var(--ease-bounce);
+}
+.Q_logo__mark::before,
+.Q_logo__mark::after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+}
+.Q_logo__mark::before {
+  inset: 0 0 auto 0;
+  height: 78%;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 89%, 0 100%);
+}
+.Q_logo__mark::after {
+  left: 50%;
+  bottom: 0;
+  width: 60%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  translate: -50% 0;
+}
+.A_logo {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 0.09em;
+  font-size: 34px;
+  line-height: 0.8;
+  color: var(--c-ink);
+}
+.A_logo:hover .Q_logo__mark {
+  transform: rotate(14deg);
+}
+.A_footer__link {
+  position: relative;
+  transition: color 0.25s;
+}
+.A_footer__link:hover {
+  color: var(--c-blush);
+}
+.A_footer__link--accent {
+  color: var(--c-lime);
+}
+.A_footer__word {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  font-size: clamp(120px, 26vw, 400px);
+  color: rgba(247, 242, 243, 0.1);
+  transition: color 0.5s;
+}
+.A_footer__word:hover {
+  color: rgba(247, 242, 243, 0.22);
+}
+.A_footer__letter {
+  display: inline-block;
+  transition: transform 0.5s var(--ease-bounce), color 0.3s;
+}
+.A_footer__word:hover .A_footer__letter {
+  transform: translateY(calc(var(--i) * -6px - 8px));
+}
+.A_footer__word:hover .A_footer__letter:nth-child(odd) {
+  color: rgba(240, 168, 196, 0.35);
+}
+.A_footer__word:hover .Q_logo__mark {
+  animation: swing 1.2s var(--ease) infinite;
+}
+.M_footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--c-muted);
+}
+.O_footer {
+  width: var(--wrap);
+  margin-inline: auto;
+  padding-block: clamp(84px, 10vw, 140px) 28px;
+}
+.W_footer__top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--c-line);
+}
+.C_footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  font-size: 18px;
+  font-weight: 400;
+}
+@media (max-width: 640px) {
+  .A_logo { font-size: 30px; }
+  .M_footer__bottom { flex-direction: column; }
+}
+@keyframes swing {
+  0%, 100% { transform: rotate(0); }
+  30% { transform: rotate(16deg); }
+  60% { transform: rotate(-10deg); }
+}

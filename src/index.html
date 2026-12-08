@@ -3,120 +3,308 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ящрц — скоро</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="stylesheets/style.css" />
+    <title>Ящрц — картотека видов для тех, кто только начинает</title>
+    <meta name="description" content="Ящрц — медиа об экзотических животных для тех, кто только начинает. Картотека видов: каждый вид — карточка" />
+    <meta name="theme-color" content="#1e1e21" />
+    <link rel="stylesheet" href="stylesheets/main.css" />
     <link rel="icon" href="images/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
   </head>
-  <body>
-    <div class="stub stack">
-      <input class="menu-toggle" type="checkbox" id="menu" />
-      <header class="header">
-        <a class="header__logo" href="index.html"
-          ><img src="images/logo.svg" alt="ящрц"
-        /></a>
-        <nav class="header__nav">
-          <a href="pages/about.html">о&nbsp;нас</a>
-          <a href="pages/articles/saharnyy-possum.html">статья</a>
-        </nav>
-        <a class="header__cta" href="#my-form">оставить заявку</a>
-        <label class="header__burger" for="menu" aria-label="Открыть меню">
-          <span></span><span></span><span></span>
-        </label>
-      </header>
+  <body id="top" class="index">
+    <div class="Q_dots" aria-hidden="true"></div>
+    <div class="Q_scroll-progress" aria-hidden="true"></div>
+    <div class="A_cursor" aria-hidden="true"><span class="Q_cursor__label"></span></div>
+    <input class="Q_menu-toggle" type="checkbox" id="menu" hidden />
 
-      <label class="menu-backdrop" for="menu" aria-hidden="true"></label>
-      <nav class="menu" aria-label="Меню">
-        <div class="menu__top">
-          <a class="menu__logo" href="index.html"><img src="images/logo.svg" alt="ящрц" /></a>
-          <label class="menu__close" for="menu" aria-label="Закрыть меню"></label>
-        </div>
-        <a class="menu__link" href="pages/about.html">о&nbsp;нас</a>
-        <a class="menu__link" href="pages/articles/saharnyy-possum.html">статья</a>
-        <a class="menu__link" href="index.html#my-form">оставить заявку</a>
-        <div class="socials__links">
-          <a class="button button--light" href="https://t.me/yashrc_media" target="_blank">telegram</a>
-          <a class="button button--light" href="https://www.instagram.com/yashrc_media" target="_blank">instagram*</a>
-        </div>
-        <p class="note">*Instagram запрещен в&nbsp;РФ</p>
+    <header class="O_header" data-header>
+      <a class="A_logo" href="index.html" aria-label="ящрц — на главную"><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></a>
+      <nav class="C_nav" aria-label="Разделы">
+        <a class="A_nav__link" href="pages/articles.html" data-magnet>статьи</a>
+        <a class="A_nav__link" href="pages/dictionary.html" data-magnet>справочник</a>
+        <a class="A_nav__link" href="pages/test.html" data-magnet>тест</a>
+        <a class="A_nav__link" href="pages/checklists.html" data-magnet>чек-листы</a>
+        <a class="A_nav__link" href="pages/about.html" data-magnet>о&nbsp;нас</a>
       </nav>
+      <a class="A_button A_button--pink A_button--small" href="index.html#abonement" data-magnet>подписаться <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
+      <label class="A_burger" for="menu" aria-label="Открыть меню"><span class="Q_burger__line"></span><span class="Q_burger__line"></span><span class="Q_burger__line"></span></label>
+    </header>
 
-      <main class="stub__hero block">
-        <h1 class="stub__question display">
-          -Ты можешь выбрать себе любого экзотического питомца, которого
-          захочешь
-        </h1>
-        <p class="stub__answer giant logo-word" aria-label="-ящрц!">-<svg class="logo-letters" viewBox="0 0 427 127" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M402.333 82.8783V0.649536H426.873C426.873 0.649536 426.442 45.6385 407.93 82.8783H402.333ZM416.54 88.0445C418.478 89.1208 419.339 106.772 416.756 107.418V107.633C415.034 108.279 402.333 108.279 400.396 107.418C398.459 106.341 397.598 88.6903 400.181 87.8292C401.903 87.1834 414.603 86.9682 416.54 88.0445Z"/><path d="M333.783 99.2379C348.851 99.2379 370.161 0.649536 370.161 0.649536H378.987C378.772 1.51057 361.121 108.279 333.783 108.925C316.132 109.786 307.521 96.4396 307.521 81.1562C307.306 36.813 325.172 0.649536 325.172 0.649536H352.295C352.295 0.649536 318.93 99.2379 333.783 99.2379ZM361.121 108.064L378.987 0.649536V105.911C410.415 102.897 386.306 125.715 386.306 125.715L369.946 125.93C382.001 115.167 381.785 108.925 376.189 108.279L361.121 108.064Z"/><path d="M265.05 23.6822C259.453 13.9956 250.843 6.03099 239.434 6.03099H238.573C239.434 21.5296 251.919 57.693 264.835 52.3116C272.799 49.2979 271.723 35.0909 265.05 23.6822ZM287.437 68.8864C271.077 75.7747 254.502 66.5186 243.524 50.3742L258.807 108.279H230.393V0.649536H283.132C283.132 0.649536 314.559 57.4777 287.437 68.8864Z"/><path d="M207.413 105.911C238.626 102.682 214.301 125.93 214.301 125.93L198.157 126.36C210.427 115.167 210.212 109.14 204.615 108.279H152.522C137.885 108.925 129.92 100.314 127.122 88.9055C121.525 100.314 115.067 108.064 107.964 108.279C90.3126 109.14 81.7022 96.009 81.7022 80.9409C81.487 36.3824 96.5551 0.649536 96.5551 0.649536H123.678C123.678 0.649536 91.8194 104.835 106.887 104.835C119.803 104.835 141.759 0.649536 141.759 0.649536H166.729C166.729 0.649536 154.029 55.5404 149.724 84.8156C148.002 96.6548 150.8 104.835 156.182 104.835H177.707V0.649536H204.615V106.341L207.413 105.911Z"/><path d="M58.1198 40.2597C68.2369 23.4695 61.1334 4.95731 60.2724 3.66576C43.6975 16.1507 28.1989 38.1071 29.9209 50.8074C32.2888 66.0907 50.5857 53.6057 58.1198 40.2597ZM61.1334 0.0063689L73.1879 0.652147V108.281H55.5367L64.147 56.6193C43.2669 113.448 0 108.497 0 108.497V77.2841C36.3787 79.2215 50.5857 62.8618 59.4113 47.148C56.8282 50.8074 54.2451 54.0363 51.2315 56.4041C40.4686 65.6602 23.0327 73.6248 11.624 61.7856C-2.5831 48.009 20.6648 -0.639411 61.1334 0.0063689Z"/></svg></p>
+    <nav class="O_menu" aria-label="Меню">
+      <a class="A_menu__link" href="index.html" style="--i: 0">главная</a>
+      <a class="A_menu__link" href="pages/articles.html" style="--i: 1">статьи</a>
+      <a class="A_menu__link" href="pages/dictionary.html" style="--i: 2">справочник</a>
+      <a class="A_menu__link" href="pages/test.html" style="--i: 3">тест</a>
+      <a class="A_menu__link" href="pages/checklists.html" style="--i: 4">чек-листы</a>
+      <a class="A_menu__link" href="pages/about.html" style="--i: 5">о&nbsp;нас</a>
+      <a class="A_button A_button--pink" href="index.html#abonement">подписаться <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
+    </nav>
 
-        <form id="my-form" class="stub__form">
-          <p>
-            Скоро тут будет медиа об экзотических животных. Оставьте почту, и
-            мы вас оповестим об открытии
-          </p>
-          <input
-            class="form__field"
-            type="email"
-            id="email"
-            name="email"
-            placeholder="Введите почту"
-            required
-            data-fs-field
-          />
-          <span class="form__note" data-fs-error="email"></span>
-          <button class="button button--pink" type="submit" data-fs-submit-btn>
-            оставить заявку
-          </button>
-          <p class="form__note" data-fs-success>
-            Спасибо! Напишем, как только откроемся
-          </p>
-          <p class="form__note" data-fs-error>
-            Что-то пошло не так. Попробуйте ещё раз
-          </p>
-        </form>
-      </main>
-
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee__track">
-          <span>медиа об экзотических животных</span><span>скоро</span
-          ><span>медиа об экзотических животных</span><span>скоро</span>
+    <main>
+      <section class="O_hero W_container" data-parallax>
+        <span class="A_chip">медиа об&nbsp;экзотических животных</span>
+        <h1 class="A_hero__title"><span class="Q_word" style="--i: 0">Статьи</span> <span class="Q_title-sticker" style="--i: 1; --r: -10deg"><img class="Q_sticker" src="images/stickers/lizard.svg" alt="" /></span> <span class="Q_word" style="--i: 2">для&nbsp;тех,</span> <span class="Q_word" style="--i: 3">кто</span> <span class="Q_word" style="--i: 4"><em>только</em></span> <span class="Q_title-sticker Q_title-sticker--r" style="--i: 5; --r: 9deg"><img class="Q_sticker" src="images/stickers/turtle.svg" alt="" /></span> <span class="Q_word" style="--i: 6"><em>начинает</em></span></h1>
+        <p class="A_lead">Каждый вид&nbsp;— карточка в&nbsp;картотеке: характер, уход и&nbsp;сколько живёт. Всё проверено ветеринарами и&nbsp;разложено по&nbsp;папкам.</p>
+        <div class="W_actions">
+          <a class="A_button A_button--pink" href="pages/test.html" data-magnet>пройти тест <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
+          <a class="A_button A_button--ghost" href="pages/dictionary.html" data-magnet>открыть справочник <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
         </div>
-        <div class="marquee__track">
-          <span>медиа об экзотических животных</span><span>скоро</span
-          ><span>медиа об экзотических животных</span><span>скоро</span>
+        <nav class="C_fan" aria-label="Разделы">
+          <a class="M_folder" href="pages/articles.html" style="--t: 143, 180, 232; --i: 0" data-tilt data-cursor="читать">
+            <span class="Q_folder__back"></span>
+            <span class="Q_folder__photo"><img src="images/articles/vet.jpg" alt="" /></span>
+            <span class="Q_folder__photo"><img src="images/articles/possum.jpg" alt="" /></span>
+            <img class="Q_sticker" src="images/stickers/spray.svg" alt="" />
+            <span class="W_folder__front">
+              <span class="A_folder__title">Статьи</span>
+              <span class="A_folder__meta"><span>10 статей</span><span>↗</span></span>
+            </span>
+          </a>
+          <a class="M_folder" href="pages/dictionary.html" style="--t: 142, 163, 138; --i: 1" data-tilt data-cursor="открыть">
+            <span class="Q_folder__back"></span>
+            <span class="Q_folder__photo"><img src="images/species/corn-snake.jpg" alt="" /></span>
+            <span class="Q_folder__photo"><img src="images/species/gecko.jpg" alt="" /></span>
+            <img class="Q_sticker" src="images/stickers/lizard.svg" alt="" />
+            <span class="W_folder__front">
+              <span class="A_folder__title">Справочник</span>
+              <span class="A_folder__meta"><span>14 видов</span><span>↗</span></span>
+            </span>
+          </a>
+          <a class="M_folder" href="pages/test.html" style="--t: 255, 110, 145; --i: 2" data-tilt data-cursor="пройти">
+            <span class="Q_folder__back"></span>
+            <span class="Q_folder__photo"><img src="images/species/axolotl.jpg" alt="" /></span>
+            <span class="Q_folder__photo"><img src="images/articles/first.jpg" alt="" /></span>
+            <img class="Q_sticker" src="images/stickers/frog.svg" alt="" />
+            <span class="W_folder__front">
+              <span class="A_folder__title">Тест: кто вам подходит?</span>
+              <span class="A_folder__meta"><span>5 вопросов</span><span>↗</span></span>
+            </span>
+          </a>
+          <a class="M_folder" href="pages/checklists.html" style="--t: 185, 166, 245; --i: 3" data-tilt data-cursor="отметить">
+            <span class="Q_folder__back"></span>
+            <span class="Q_folder__photo"><img src="images/articles/cornsnake.jpg" alt="" /></span>
+            <span class="Q_folder__photo"><img src="images/articles/lizards.jpg" alt="" /></span>
+            <img class="Q_sticker" src="images/stickers/turtle.svg" alt="" />
+            <span class="W_folder__front">
+              <span class="A_folder__title">Чек-листы</span>
+              <span class="A_folder__meta"><span>4 списка</span><span>↗</span></span>
+            </span>
+          </a>
+          <a class="M_folder" href="pages/about.html" style="--t: 224, 120, 74; --i: 4" data-tilt data-cursor="знакомиться">
+            <span class="Q_folder__back"></span>
+            <span class="Q_folder__photo"><img src="images/species/sugar-glider.jpg" alt="" /></span>
+            <span class="Q_folder__photo"><img src="images/articles/opossum.jpg" alt="" /></span>
+            <img class="Q_sticker" src="images/stickers/snake.svg" alt="" />
+            <span class="W_folder__front">
+              <span class="A_folder__title">О&nbsp;нас</span>
+              <span class="A_folder__meta"><span>кто мы</span><span>↗</span></span>
+            </span>
+          </a>
+        </nav>
+      </section>
+
+      <div class="O_marquee" aria-hidden="true"><div class="M_marquee__track" data-marquee><span class="A_marquee__item">геккон живёт до&nbsp;20&nbsp;лет</span><span class="A_marquee__item">черепаха&nbsp;— больше 40</span><span class="A_marquee__item">аксолотль отращивает лапы</span><span class="A_marquee__item">поссум весит как яблоко</span><span class="A_marquee__item">геккон живёт до&nbsp;20&nbsp;лет</span><span class="A_marquee__item">черепаха&nbsp;— больше 40</span><span class="A_marquee__item">аксолотль отращивает лапы</span><span class="A_marquee__item">поссум весит как яблоко</span></div></div>
+
+      <section class="O_species O_theme--paper" id="vidy">
+        <div class="W_container">
+          <div class="M_section-head" data-reveal>
+            <h2 class="A_title">Кого завести?</h2>
+            <p class="A_note">Карточки пока закрыты. Нажмите на&nbsp;любую&nbsp;— и&nbsp;она развернётся, как в&nbsp;настоящей картотеке</p>
+          </div>
+          <div class="S_picker" data-reveal>
+            <div class="M_picker__head"><h2 class="A_picker__title">Определи вид</h2><a class="A_button A_button--small" href="pages/dictionary.html" data-magnet>весь справочник <span class="Q_button__arrow" aria-hidden="true">↗</span></a></div>
+            <div class="C_species">
+              <div class="O_flip-card" style="--c: #4e6b4a; --i: 0" tabindex="0" role="button" aria-pressed="false" aria-label="Открыть карточку: Ящерицы" data-reveal data-tilt-light data-cursor="перевернуть">
+                <div class="W_flip-card__inner">
+                  <div class="M_flip-card__front"><div><p class="A_species__name">Ящерицы</p><p class="A_species__latin">леопардовый геккон</p></div><img class="Q_sticker" src="images/stickers/lizard.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div>
+                  <div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Леопардовый геккон</h3><span class="A_code">ящ-01</span></div><img class="Q_species-photo" src="images/species/gecko.jpg" alt="Леопардовый геккон" loading="lazy" /></div><dl class="C_passport"><dt class="A_passport__term">живёт</dt><dd class="A_passport__value">20+ лет</dd><dt class="A_passport__term">активен</dt><dd class="A_passport__value">в&nbsp;сумерках и&nbsp;ночью</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">спокойный, подходит новичкам</dd></dl><a class="A_link" href="pages/dictionary.html#lizards">весь паспорт ↗</a></div>
+                </div>
+              </div>
+              <div class="O_flip-card O_flip-card--dark" style="--c: #b9a6f5; --i: 1" tabindex="0" role="button" aria-pressed="false" aria-label="Открыть карточку: Змеи" data-reveal data-tilt-light data-cursor="перевернуть">
+                <div class="W_flip-card__inner">
+                  <div class="M_flip-card__front"><div><p class="A_species__name">Змеи</p><p class="A_species__latin">маисовый полоз</p></div><img class="Q_sticker" src="images/stickers/snake.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div>
+                  <div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Маисовый полоз</h3><span class="A_code">зм-02</span></div><img class="Q_species-photo" src="images/species/corn-snake.jpg" alt="Маисовый полоз" loading="lazy" /></div><dl class="C_passport"><dt class="A_passport__term">живёт</dt><dd class="A_passport__value">15–20 лет</dd><dt class="A_passport__term">активен</dt><dd class="A_passport__value">в&nbsp;сумерках</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">неядовитый, спокойный</dd></dl><a class="A_link" href="pages/dictionary.html#snakes">весь паспорт ↗</a></div>
+                </div>
+              </div>
+              <div class="O_flip-card" style="--c: #e0784a; --i: 2" tabindex="0" role="button" aria-pressed="false" aria-label="Открыть карточку: Амфибии" data-reveal data-tilt-light data-cursor="перевернуть">
+                <div class="W_flip-card__inner">
+                  <div class="M_flip-card__front"><div><p class="A_species__name">Амфибии</p><p class="A_species__latin">аксолотль</p></div><img class="Q_sticker" src="images/stickers/frog.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div>
+                  <div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Аксолотль</h3><span class="A_code">ам-03</span></div><img class="Q_species-photo" src="images/species/axolotl.jpg" alt="Аксолотль" loading="lazy" /></div><dl class="C_passport"><dt class="A_passport__term">живёт</dt><dd class="A_passport__value">10–15 лет</dd><dt class="A_passport__term">вода</dt><dd class="A_passport__value">прохладная</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">умеет отращивать лапы</dd></dl><a class="A_link" href="pages/dictionary.html#amphibians">весь паспорт ↗</a></div>
+                </div>
+              </div>
+              <div class="O_flip-card" style="--c: #ff4d77; --i: 3" tabindex="0" role="button" aria-pressed="false" aria-label="Открыть карточку: Черепахи" data-reveal data-tilt-light data-cursor="перевернуть">
+                <div class="W_flip-card__inner">
+                  <div class="M_flip-card__front"><div><p class="A_species__name">Черепахи</p><p class="A_species__latin">среднеазиатская черепаха</p></div><img class="Q_sticker" src="images/stickers/turtle.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div>
+                  <div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Среднеазиатская черепаха</h3><span class="A_code">чр-04</span></div><img class="Q_species-photo" src="images/species/tortoise.jpg" alt="Среднеазиатская черепаха" loading="lazy" /></div><dl class="C_passport"><dt class="A_passport__term">живёт</dt><dd class="A_passport__value">40+ лет</dd><dt class="A_passport__term">активна</dt><dd class="A_passport__value">днём</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">её часто передают по&nbsp;наследству</dd></dl><a class="A_link" href="pages/dictionary.html#turtles">весь паспорт ↗</a></div>
+                </div>
+              </div>
+              <div class="O_flip-card O_flip-card--dark" style="--c: #f0a8c4; --i: 4" tabindex="0" role="button" aria-pressed="false" aria-label="Открыть карточку: Пауки" data-reveal data-tilt-light data-cursor="перевернуть">
+                <div class="W_flip-card__inner">
+                  <div class="M_flip-card__front"><div><p class="A_species__name">Пауки</p><p class="A_species__latin">красноколенный птицеед</p></div><img class="Q_sticker" src="images/stickers/spider.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div>
+                  <div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Красноколенный птицеед</h3><span class="A_code">пк-05</span></div><img class="Q_species-photo" src="images/species/tarantula.jpg" alt="Красноколенный птицеед" loading="lazy" /></div><dl class="C_passport"><dt class="A_passport__term">живёт</dt><dd class="A_passport__value">самки&nbsp;— до&nbsp;20–30 лет</dd><dt class="A_passport__term">активен</dt><dd class="A_passport__value">ночью</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">спокойный, но&nbsp;не&nbsp;для&nbsp;рук</dd></dl><a class="A_link" href="pages/dictionary.html#spiders">весь паспорт ↗</a></div>
+                </div>
+              </div>
+              <div class="O_flip-card O_flip-card--dark" style="--c: #8fb4e8; --i: 5" tabindex="0" role="button" aria-pressed="false" aria-label="Открыть карточку: Сумчатые" data-reveal data-tilt-light data-cursor="перевернуть">
+                <div class="W_flip-card__inner">
+                  <div class="M_flip-card__front"><div><p class="A_species__name">Сумчатые</p><p class="A_species__latin">сахарный поссум</p></div><img class="Q_sticker" src="images/stickers/possum.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div>
+                  <div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Сахарный поссум</h3><span class="A_code">см-06</span></div><img class="Q_species-photo" src="images/species/sugar-glider.jpg" alt="Сахарный поссум" loading="lazy" /></div><dl class="C_passport"><dt class="A_passport__term">вес</dt><dd class="A_passport__value">100–160 г</dd><dt class="A_passport__term">активен</dt><dd class="A_passport__value">ночью</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">общительный, живёт в&nbsp;группе</dd></dl><a class="A_link" href="pages/dictionary.html#marsupials">весь паспорт ↗</a></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="O_quiz O_theme--pink">
+        <div class="W_container W_split">
+          <div class="W_quiz__text" data-reveal>
+            <h2 class="A_title">Какой экзот вам подходит?</h2>
+            <p class="A_lead">Пять вопросов про ваш режим, время и&nbsp;квартиру&nbsp;— и&nbsp;мы достанем из&nbsp;картотеки подходящую карточку</p>
+            <div class="W_actions W_actions--left"><a class="A_button A_button--dark" href="pages/test.html" data-magnet>пройти тест <span class="Q_button__arrow" aria-hidden="true">↗</span></a></div>
+          </div>
+          <div class="O_quiz-card" data-tilt data-reveal data-quiz-teaser>
+            <img class="Q_sticker" src="images/stickers/frog.svg" alt="" />
+            <div class="M_progress"><i class="Q_progress__bar Q_progress__bar--on"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i></div>
+            <span class="A_code">вопрос 1 из&nbsp;5</span>
+            <h3 class="A_quiz__question">Сколько времени в&nbsp;день вы готовы уделять питомцу?</h3>
+            <div class="C_options">
+              <button class="A_option" type="button"><span class="Q_option__letter">а</span>минут десять</button>
+              <button class="A_option" type="button"><span class="Q_option__letter">б</span>около получаса</button>
+              <button class="A_option" type="button"><span class="Q_option__letter">в</span>час и&nbsp;больше</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="O_articles O_section W_container" id="stati">
+        <div class="M_section-head" data-reveal>
+          <h2 class="A_title">Свежие статьи</h2>
+          <a class="A_button A_button--ghost" href="pages/articles.html" data-magnet>все статьи <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="C_articles">
+          <a class="M_article-card M_article-card--big" href="pages/articles/saharnyy-possum.html" style="--i: 0" data-reveal data-tilt data-cursor="читать">
+            <span class="Q_bookmark Q_bookmark--pink"></span>
+            <div class="W_article-card__media"><img src="images/articles/possum.jpg" alt="" loading="lazy" /><span class="A_chip">млекопитающие</span></div>
+            <div class="W_article-card__body">
+              <h3 class="A_article-card__title">Сахарный поссум: что нужно знать до&nbsp;покупки</h3>
+              <p class="A_article-card__text">Весит как одно яблоко, умеет планировать с&nbsp;дерева на&nbsp;дерево и&nbsp;не&nbsp;выносит одиночества</p>
+              <p class="M_article-card__foot"><span class="A_meta">8&nbsp;минут</span><span class="A_meta">взять почитать ↗</span></p>
+            </div>
+          </a>
+          <a class="M_article-card" href="pages/articles/yascheritsy.html" style="--i: 1" data-reveal data-tilt data-cursor="читать">
+            <span class="Q_bookmark Q_bookmark--lav"></span>
+            <div class="W_article-card__media"><img src="images/articles/lizards.jpg" alt="" loading="lazy" /><span class="A_chip">рептилии</span><span class="A_stamp">пишем</span></div>
+            <div class="W_article-card__body">
+              <h3 class="A_article-card__title">Ящерицы: с&nbsp;кого начать</h3>
+              <p class="A_article-card__text">Гекконы, агамы и&nbsp;сцинки: кто спокойнее и&nbsp;проще в&nbsp;уходе</p>
+              <p class="M_article-card__foot"><span class="A_meta">в&nbsp;работе</span><span class="A_meta">скоро</span></p>
+            </div>
+          </a>
+          <a class="M_article-card" href="pages/articles/how-to-choose-first-exota.html" style="--i: 2" data-reveal data-tilt data-cursor="читать">
+            <span class="Q_bookmark Q_bookmark--lime"></span>
+            <div class="W_article-card__media"><img src="images/articles/first.jpg" alt="" loading="lazy" /><span class="A_chip">гайд</span><span class="A_stamp">пишем</span></div>
+            <div class="W_article-card__body">
+              <h3 class="A_article-card__title">Как выбрать первого экзота</h3>
+              <p class="A_article-card__text">Вопросы, которые стоит задать себе до&nbsp;похода в&nbsp;зоомагазин</p>
+              <p class="M_article-card__foot"><span class="A_meta">в&nbsp;работе</span><span class="A_meta">скоро</span></p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="O_checklists O_section W_container">
+        <div class="M_section-head" data-reveal>
+          <h2 class="A_title">Чек-листы</h2>
+          <a class="A_button A_button--ghost" href="pages/checklists.html" data-magnet>все чек-листы <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="C_checklists">
+          <article class="M_checklist" id="do-pokupki" style="--i: 0" data-reveal data-checklist>
+            <span class="Q_checklist__tab" style="--tc: #4e6b4a; --tt: #fff">6 пунктов</span>
+            <span class="Q_bookmark Q_bookmark--pink"></span>
+            <img class="Q_sticker" src="images/stickers/lizard.svg" alt="" />
+            <div class="M_checklist__head"><h3 class="A_checklist__title">До покупки</h3><span class="A_code">формуляр</span></div>
+            <ul class="C_checklist__items"><li class="A_checklist__item" data-id="do-pokupki-0"><span>Прочитать карточку вида в&nbsp;справочнике</span></li><li class="A_checklist__item" data-id="do-pokupki-1"><span>Узнать, сколько он живёт, и&nbsp;честно прикинуть</span></li><li class="A_checklist__item" data-id="do-pokupki-2"><span>Найти ветеринара, который лечит экзотов</span></li><li class="A_checklist__item" data-id="do-pokupki-3"><span>Посчитать бюджет на&nbsp;год: корм, лампы, врач</span></li></ul>
+            <a class="A_stamp" href="pages/checklists.html#do-pokupki">весь список</a>
+          </article>
+          <article class="M_checklist" id="pervyy-den" style="--i: 1" data-reveal data-checklist>
+            <span class="Q_checklist__tab" style="--tc: #ff4d77; --tt: #fff">5 пунктов</span>
+            <span class="Q_bookmark Q_bookmark--lav"></span>
+            <img class="Q_sticker" src="images/stickers/turtle.svg" alt="" />
+            <div class="M_checklist__head"><h3 class="A_checklist__title">Первый день дома</h3><span class="A_code">формуляр</span></div>
+            <ul class="C_checklist__items"><li class="A_checklist__item" data-id="pervyy-den-0"><span>Проверить температуру и&nbsp;влажность</span></li><li class="A_checklist__item" data-id="pervyy-den-1"><span>Поставить поилку и&nbsp;укрытие</span></li><li class="A_checklist__item" data-id="pervyy-den-2"><span>Не&nbsp;брать на&nbsp;руки первые дни</span></li><li class="A_checklist__item" data-id="pervyy-den-3"><span>Выключить яркий свет к&nbsp;вечеру</span></li></ul>
+            <a class="A_stamp" href="pages/checklists.html#pervyy-den">весь список</a>
+          </article>
+          <article class="M_checklist" id="kazhduyu-nedelyu" style="--i: 2" data-reveal data-checklist>
+            <span class="Q_checklist__tab" style="--tc: #b9a6f5; --tt: #1e1e21">5 пунктов</span>
+            <span class="Q_bookmark Q_bookmark--lime"></span>
+            <img class="Q_sticker" src="images/stickers/spray.svg" alt="" />
+            <div class="M_checklist__head"><h3 class="A_checklist__title">Каждую неделю</h3><span class="A_code">формуляр</span></div>
+            <ul class="C_checklist__items"><li class="A_checklist__item" data-id="kazhduyu-nedelyu-0"><span>Взвесить и&nbsp;записать вес</span></li><li class="A_checklist__item" data-id="kazhduyu-nedelyu-1"><span>Убрать террариум и&nbsp;сменить воду</span></li><li class="A_checklist__item" data-id="kazhduyu-nedelyu-2"><span>Проверить лампы и&nbsp;термометр</span></li><li class="A_checklist__item" data-id="kazhduyu-nedelyu-3"><span>Отметить кормления</span></li></ul>
+            <a class="A_stamp" href="pages/checklists.html#kazhduyu-nedelyu">весь список</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="O_abonement O_section W_container" id="abonement">
+        <div class="W_split W_split--ticket">
+          <div class="W_abonement__text" data-reveal>
+            <h2 class="A_title" style="max-width: 9ch">Оформите абонемент</h2>
+            <p class="A_note" style="margin-top: 20px">Раз в&nbsp;неделю пришлём новую карточку вида и&nbsp;статью. Бесплатно и&nbsp;без штрафов за&nbsp;просрочку</p>
+          </div>
+          <div class="W_ticket-stack" data-reveal>
+            <span class="Q_stack-card" style="--sc: #b9a6f5; --sr: -8deg; --sx: -30px; --sy: 24px"></span>
+            <span class="Q_stack-card" style="--sc: #ff4d77; --sr: 6deg; --sx: 30px; --sy: -18px"></span>
+            <span class="Q_stack-card" style="--sc: #4e6b4a; --sr: 10deg; --sx: 40px; --sy: 16px; z-index: -2"></span>
+            <div class="O_ticket" data-tilt>
+              <img class="Q_sticker" src="images/stickers/lizard.svg" alt="" />
+              <span class="Q_bookmark"></span>
+              <div class="M_ticket__head"><b class="A_ticket__title">читательский билет</b><span class="A_code">№&nbsp;0001</span></div>
+              <form id="my-form" class="M_form">
+                <label class="A_form__label" for="email">почта читателя</label>
+                <input class="A_input" type="email" id="email" name="email" placeholder="you@mail.ru" required data-fs-field />
+                <span class="A_form__note" data-fs-error="email"></span>
+                <button class="A_button" type="submit" data-fs-submit-btn data-magnet>выдать абонемент <span class="Q_button__arrow" aria-hidden="true">↗</span></button>
+                <p class="A_form__note" data-fs-success></p>
+                <p class="A_form__note" data-fs-error></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="O_footer">
+      <div class="W_footer__top">
+        <nav class="C_footer__nav" aria-label="Разделы">
+          <a class="A_footer__link" href="index.html">главная</a>
+          <a class="A_footer__link" href="pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="pages/dictionary.html">справочник</a>
+          <a class="A_footer__link" href="pages/test.html">тест</a>
+          <a class="A_footer__link" href="pages/checklists.html">чек-листы</a>
+          <a class="A_footer__link" href="pages/about.html">о&nbsp;нас</a>
+          <a class="A_footer__link A_footer__link--accent" href="pages/styleguide.html">стайлгайд</a>
+        </nav>
+        <div class="C_footer__nav">
+          <a class="A_footer__link" href="https://t.me/yashrc_media" target="_blank" rel="noopener">telegram ↗</a>
+          <a class="A_footer__link" href="https://www.instagram.com/yashrc_media" target="_blank" rel="noopener">instagram* ↗</a>
+          <a class="A_footer__link" href="#top">наверх ↑</a>
         </div>
       </div>
+      <a class="A_footer__word A_logo" href="index.html" aria-label="на главную"><span class="Q_logo__word"><span class="A_footer__letter" style="--i: 0">я</span><span class="A_footer__letter" style="--i: 1">щ</span><span class="A_footer__letter" style="--i: 2">р</span><span class="A_footer__letter" style="--i: 3">ц</span></span><i class="Q_logo__mark"></i></a>
+      <div class="M_footer__bottom">
+        <span>@yashrc_media</span>
+        <span>*Instagram запрещён в&nbsp;РФ</span>
+      </div>
+    </footer>
 
-      <footer class="socials">
-        <p class="socials__text">А&nbsp;пока следите за нами в&nbsp;социальных сетях</p>
-        <div class="socials__links">
-          <a class="button" href="https://t.me/yashrc_media" target="_blank">telegram</a>
-          <a class="button" href="https://www.instagram.com/yashrc_media" target="_blank"
-            >instagram*</a
-          >
-        </div>
-        <a class="socials__nick" href="https://t.me/yashrc_media" target="_blank">@yashrc_media</a>
-        <p class="note socials__note">*Instagram запрещен в&nbsp;РФ</p>
-      </footer>
-    </div>
-
-    <!-- Place these scripts at the end of the body tag -->
+    <script type="module" src="javascripts/main.js"></script>
     <script>
       window.formspree =
         window.formspree ||
         function () {
           ;(formspree.q = formspree.q || []).push(arguments)
         }
-      formspree('initForm', {
-        formElement: '#my-form',
-        formId: 'mbglqzwl'
-      })
+      formspree('initForm', { formElement: '#my-form', formId: 'mbglqzwl' })
     </script>
     <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
   </body>

@@ -1,16 +1,258 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Справочник</title>
-    <link rel="stylesheet" href="../stylesheets/style.css" />
+    <title>Справочник видов — Ящрц</title>
+    <meta name="description" content="Ящрц — медиа об экзотических животных для тех, кто только начинает. Картотека видов: каждый вид — карточка" />
+    <meta name="theme-color" content="#1e1e21" />
+    <link rel="stylesheet" href="../stylesheets/exo.css" />
+    <link rel="stylesheet" href="../stylesheets/motion.css" />
+    <link rel="stylesheet" href="../stylesheets/footer.css" />
     <link rel="icon" href="../images/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
   </head>
-  <body>
-    <h1>Справочник</h1>
-    <li><a href="../index.html">На главную</a></li>
+  <body id="top">
+    <input class="menu-toggle" type="checkbox" id="menu" />
+
+    <header class="header">
+      <a href="../index.html" aria-label="ящрц — на главную"><span class="logo" aria-label="ящрц!">ящрц<i class="logo__bm"></i></span></a>
+      <nav class="header__nav" aria-label="Разделы">
+        <a href="../pages/articles.html">статьи</a>
+        <a href="../pages/dictionary.html" aria-current="page">справочник</a>
+        <a href="../pages/test.html">тест</a>
+        <a href="../pages/checklists.html">чек-листы</a>
+        <a href="../pages/about.html">о&nbsp;нас</a>
+      </nav>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+      <label class="header__burger" for="menu" aria-label="Открыть меню"><span></span><span></span><span></span></label>
+    </header>
+
+    <nav class="menu" aria-label="Меню">
+      <a href="../index.html">главная</a>
+      <a href="../pages/articles.html">статьи</a>
+      <a href="../pages/dictionary.html">справочник</a>
+      <a href="../pages/test.html">тест</a>
+      <a href="../pages/checklists.html">чек-листы</a>
+      <a href="../pages/about.html">о&nbsp;нас</a>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+    </nav>
+
+    <main>
+      <section class="page-head wrap">
+        <div class="crumbs"><a class="chip" href="../index.html">главная</a><span class="chip">справочник</span></div>
+        <h1 class="page-title">Справочник <em>видов</em></h1>
+        <p class="lead">Все карточки сложены в&nbsp;ящики. Нажмите на&nbsp;вид&nbsp;— и&nbsp;паспорт выдвинется: откуда родом, сколько живёт и&nbsp;какой характер</p>
+        <div class="tabs">
+          <a href="#lizards" style="--tc: #4e6b4a; ">ящерицы</a>
+          <a href="#snakes" style="--tc: #b9a6f5; --tt:#1e1e21">змеи</a>
+          <a href="#amphibians" style="--tc: #e0784a; ">амфибии</a>
+          <a href="#turtles" style="--tc: #ff4d77; ">черепахи</a>
+          <a href="#spiders" style="--tc: #f0a8c4; --tt:#1e1e21">пауки</a>
+          <a href="#marsupials" style="--tc: #8fb4e8; --tt:#1e1e21">сумчатые</a>
+        </div>
+        <div class="tabs-line"></div>
+      </section>
+
+      <section class="group wrap" id="lizards">
+        <div class="group__head"><img class="sticker" src="../images/stickers/lizard.svg" alt="" /><h2>Ящерицы</h2><span class="code">ящ-01 · 3 карточки</span></div>
+        <div class="drawer">
+          <article class="pcard open" style="--t: 142, 163, 138">
+            <button class="pcard__toggle" type="button" aria-expanded="true"><img class="pcard__thumb" src="../images/species/gecko.jpg" alt="" /><span><h3>Леопардовый геккон</h3><span class="latin">eublepharis macularius</span></span><span class="code">ящ-011</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/gecko.jpg" alt="Леопардовый геккон" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Пакистан, Индия, Афганистан</dd><dt>живёт</dt><dd>20+ лет</dd><dt>активен</dt><dd>в&nbsp;сумерках и&nbsp;ночью</dd><dt>характер</dt><dd>спокойный, подходит новичкам</dd></dl>
+              <div class="pcard__note"><p class="prose">Самый частый первый экзот: тихий, неприхотливый и&nbsp;живёт в&nbsp;небольшом террариуме</p></div>
+            </div></div></div>
+          </article>
+          <article class="pcard" style="--t: 142, 163, 138">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/crested-gecko.jpg" alt="" /><span><h3>Реснитчатый геккон</h3><span class="latin">correlophus ciliatus</span></span><span class="code">ящ-012</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/crested-gecko.jpg" alt="Реснитчатый геккон" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Новая Каледония</dd><dt>живёт</dt><dd>15–20 лет</dd><dt>активен</dt><dd>ночью</dd><dt>характер</dt><dd>любопытный, отлично лазает</dd></dl>
+              <div class="pcard__note"><p class="prose">Нужен высокий террариум с&nbsp;ветками: он живёт на&nbsp;деревьях и&nbsp;прыгает</p></div>
+            </div></div></div>
+          </article>
+          <article class="pcard" style="--t: 142, 163, 138">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/bearded-dragon.jpg" alt="" /><span><h3>Бородатая агама</h3><span class="latin">pogona vitticeps</span></span><span class="code">ящ-013</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/bearded-dragon.jpg" alt="Бородатая агама" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Австралия</dd><dt>живёт</dt><dd>10–15 лет</dd><dt>активна</dt><dd>днём</dd><dt>характер</dt><dd>спокойная, любит, когда её берут в&nbsp;руки</dd></dl>
+              <div class="pcard__note"><p class="prose">Нужны тёплая лампа и&nbsp;ультрафиолет: агама греется, как на&nbsp;австралийском солнце</p></div>
+            </div></div></div>
+          </article>
+        </div>
+      </section>
+      <section class="group wrap" id="snakes">
+        <div class="group__head"><img class="sticker" src="../images/stickers/snake.svg" alt="" /><h2>Змеи</h2><span class="code">зм-02 · 3 карточки</span></div>
+        <div class="drawer">
+          <article class="pcard" style="--t: 185, 166, 245">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/corn-snake.jpg" alt="" /><span><h3>Маисовый полоз</h3><span class="latin">pantherophis guttatus</span></span><span class="code">зм-021</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/corn-snake.jpg" alt="Маисовый полоз" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Северная Америка</dd><dt>живёт</dt><dd>15–20 лет</dd><dt>активен</dt><dd>в&nbsp;сумерках</dd><dt>характер</dt><dd>неядовитый, спокойный</dd></dl>
+              <div class="pcard__note"><p class="prose">Ест раз в&nbsp;1–2 недели, поэтому подходит тем, у&nbsp;кого мало времени</p></div>
+            </div></div></div>
+          </article>
+          <article class="pcard" style="--t: 185, 166, 245">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/ball-python.jpg" alt="" /><span><h3>Королевский питон</h3><span class="latin">python regius</span></span><span class="code">зм-022</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/ball-python.jpg" alt="Королевский питон" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Западная Африка</dd><dt>живёт</dt><dd>20–30 лет</dd><dt>активен</dt><dd>ночью</dd><dt>характер</dt><dd>медлительный, сворачивается в&nbsp;клубок</dd></dl>
+              <div class="pcard__note"><p class="prose">Может надолго отказываться от&nbsp;еды, и&nbsp;это нормально&nbsp;— главное следить за&nbsp;весом</p></div>
+            </div></div></div>
+          </article>
+          <article class="pcard" style="--t: 185, 166, 245">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/milk-snake.jpg" alt="" /><span><h3>Молочная змея</h3><span class="latin">lampropeltis triangulum</span></span><span class="code">зм-023</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/milk-snake.jpg" alt="Молочная змея" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Центральная Америка</dd><dt>живёт</dt><dd>15–20 лет</dd><dt>активна</dt><dd>в&nbsp;сумерках</dd><dt>характер</dt><dd>шустрая, неядовитая</dd></dl>
+              <div class="pcard__note"><p class="prose">Яркая, но&nbsp;безопасная: окрас только похож на&nbsp;ядовитых аспидов</p></div>
+            </div></div></div>
+          </article>
+        </div>
+      </section>
+      <section class="group wrap" id="amphibians">
+        <div class="group__head"><img class="sticker" src="../images/stickers/frog.svg" alt="" /><h2>Амфибии</h2><span class="code">ам-03 · 2 карточки</span></div>
+        <div class="drawer">
+          <article class="pcard" style="--t: 224, 120, 74">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/axolotl.jpg" alt="" /><span><h3>Аксолотль</h3><span class="latin">ambystoma mexicanum</span></span><span class="code">ам-031</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/axolotl.jpg" alt="Аксолотль" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>озёра Мексики</dd><dt>живёт</dt><dd>10–15 лет</dd><dt>вода</dt><dd>прохладная</dd><dt>характер</dt><dd>умеет отращивать лапы</dd></dl>
+              <div class="pcard__note"><p class="prose">Питомец, чтобы смотреть: в&nbsp;руки его брать нельзя, у&nbsp;него очень нежная кожа</p></div>
+            </div></div></div>
+          </article>
+          <article class="pcard" style="--t: 224, 120, 74">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/horned-frog.jpg" alt="" /><span><h3>Рогатка</h3><span class="latin">ceratophrys cranwelli</span></span><span class="code">ам-032</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/horned-frog.jpg" alt="Рогатка" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Южная Америка</dd><dt>живёт</dt><dd>10–15 лет</dd><dt>активна</dt><dd>ночью</dd><dt>характер</dt><dd>ленивая, всё время ждёт еду</dd></dl>
+              <div class="pcard__note"><p class="prose">Почти не&nbsp;двигается и&nbsp;сидит в&nbsp;грунте: главное не&nbsp;перекармливать</p></div>
+            </div></div></div>
+          </article>
+        </div>
+      </section>
+      <section class="group wrap" id="turtles">
+        <div class="group__head"><img class="sticker" src="../images/stickers/turtle.svg" alt="" /><h2>Черепахи</h2><span class="code">чр-04 · 2 карточки</span></div>
+        <div class="drawer">
+          <article class="pcard" style="--t: 255, 110, 145">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/tortoise.jpg" alt="" /><span><h3>Среднеазиатская черепаха</h3><span class="latin">testudo horsfieldii</span></span><span class="code">чр-041</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/tortoise.jpg" alt="Среднеазиатская черепаха" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Средняя Азия</dd><dt>живёт</dt><dd>40+ лет</dd><dt>активна</dt><dd>днём</dd><dt>характер</dt><dd>её часто передают по&nbsp;наследству</dd></dl>
+              <div class="pcard__note"><p class="prose">Нужен террариум с&nbsp;лампой и&nbsp;ультрафиолетом, а&nbsp;не&nbsp;пол в&nbsp;квартире</p></div>
+            </div></div></div>
+          </article>
+          <article class="pcard" style="--t: 255, 110, 145">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/red-eared-slider.jpg" alt="" /><span><h3>Красноухая черепаха</h3><span class="latin">trachemys scripta elegans</span></span><span class="code">чр-042</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/red-eared-slider.jpg" alt="Красноухая черепаха" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Северная Америка</dd><dt>живёт</dt><dd>20–30 лет</dd><dt>активна</dt><dd>днём</dd><dt>характер</dt><dd>общительная, быстро привыкает</dd></dl>
+              <div class="pcard__note"><p class="prose">Нужен акватеррариум с&nbsp;сушей и&nbsp;лампой, а&nbsp;не&nbsp;маленький таз</p></div>
+            </div></div></div>
+          </article>
+        </div>
+      </section>
+      <section class="group wrap" id="spiders">
+        <div class="group__head"><img class="sticker" src="../images/stickers/spider.svg" alt="" /><h2>Пауки</h2><span class="code">пк-05 · 2 карточки</span></div>
+        <div class="drawer">
+          <article class="pcard" style="--t: 240, 168, 196">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/tarantula.jpg" alt="" /><span><h3>Красноколенный птицеед</h3><span class="latin">brachypelma hamorii</span></span><span class="code">пк-051</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/tarantula.jpg" alt="Красноколенный птицеед" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Мексика</dd><dt>живёт</dt><dd>самки&nbsp;— до&nbsp;20–30 лет</dd><dt>активен</dt><dd>ночью</dd><dt>характер</dt><dd>спокойный, но&nbsp;не&nbsp;для&nbsp;рук</dd></dl>
+              <div class="pcard__note"><p class="prose">Почти не&nbsp;требует места и&nbsp;времени, но&nbsp;это питомец для&nbsp;наблюдения</p></div>
+            </div></div></div>
+          </article>
+          <article class="pcard" style="--t: 240, 168, 196">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/rose-tarantula.jpg" alt="" /><span><h3>Чилийский розовый птицеед</h3><span class="latin">grammostola rosea</span></span><span class="code">пк-052</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/rose-tarantula.jpg" alt="Чилийский розовый птицеед" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Чили</dd><dt>живёт</dt><dd>15–20 лет у&nbsp;самок</dd><dt>активен</dt><dd>ночью</dd><dt>характер</dt><dd>медлительный и&nbsp;спокойный</dd></dl>
+              <div class="pcard__note"><p class="prose">Один из&nbsp;самых мирных птицеедов: часто советуют для&nbsp;знакомства с&nbsp;пауками</p></div>
+            </div></div></div>
+          </article>
+        </div>
+      </section>
+      <section class="group wrap" id="marsupials">
+        <div class="group__head"><h2>Сумчатые</h2><span class="code">см-06 · 2 карточки</span></div>
+        <div class="drawer">
+          <article class="pcard" style="--t: 143, 180, 232">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/sugar-glider.jpg" alt="" /><span><h3>Сахарный поссум</h3><span class="latin">petaurus breviceps</span></span><span class="code">см-061</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/sugar-glider.jpg" alt="Сахарный поссум" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Австралия и&nbsp;Новая Гвинея</dd><dt>вес</dt><dd>100–160 г</dd><dt>активен</dt><dd>ночью</dd><dt>характер</dt><dd>общительный, живёт в&nbsp;группе</dd></dl>
+              <div class="pcard__note"><p class="prose">Заводить лучше сразу пару: один поссум тоскует</p></div>
+            </div></div></div>
+          </article>
+          <article class="pcard" style="--t: 143, 180, 232">
+            <button class="pcard__toggle" type="button" aria-expanded="false"><img class="pcard__thumb" src="../images/species/opossum.jpg" alt="" /><span><h3>Короткохвостый опоссум</h3><span class="latin">monodelphis domestica</span></span><span class="code">см-062</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/opossum.jpg" alt="Короткохвостый опоссум" loading="lazy" /></div>
+              <dl><dt>родина</dt><dd>Бразилия, Боливия</dd><dt>живёт</dt><dd>4–5 лет</dd><dt>активен</dt><dd>ночью</dd><dt>характер</dt><dd>тихий, любит прятаться</dd></dl>
+              <div class="pcard__note"><p class="prose">Живёт один, не&nbsp;пахнет и&nbsp;помещается в&nbsp;небольшом террариуме</p></div>
+            </div></div></div>
+          </article>
+        </div>
+        <p class="mt"><a class="btn btn--ghost" href="articles/saharnyy-possum.html">читать статью про&nbsp;поссума</a></p>
+      </section>
+
+      <section class="section wrap" id="abonement">
+        <div class="abonement">
+          <div>
+            <h2 class="title">Новые карточки&nbsp;— на&nbsp;почту</h2>
+            <p class="aside mt">Справочник пополняется. Напишем, когда появятся новые виды</p>
+          </div>
+          <div class="libstack"><div class="ticket">
+            <img class="sticker" src="../images/stickers/lizard.svg" alt="" />
+            <div class="ticket__head"><b>читательский билет</b><span class="code">№&nbsp;0001</span></div>
+            <form id="my-form" class="form">
+              <label for="email">почта читателя</label>
+              <input class="form__field" type="email" id="email" name="email" placeholder="you@mail.ru" required data-fs-field />
+              <span class="form__note" data-fs-error="email"></span>
+              <button class="btn btn--dark" type="submit" data-fs-submit-btn>выдать абонемент</button>
+              <p class="form__note" data-fs-success></p>
+              <p class="form__note" data-fs-error></p>
+            </form>
+          </div></div>
+        </div>
+      </section>
+    </main>
+    <footer class="O_footer">
+      <div class="W_footer__top">
+        <nav class="C_footer__nav" aria-label="Разделы">
+          <a class="A_footer__link" href="../index.html">главная</a>
+          <a class="A_footer__link" href="../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
+          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
+          <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
+          <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>
+        </nav>
+        <div class="C_footer__nav">
+          <a class="A_footer__link" href="https://t.me/yashrc_media" target="_blank" rel="noopener">telegram ↗</a>
+          <a class="A_footer__link" href="https://www.instagram.com/yashrc_media" target="_blank" rel="noopener">instagram* ↗</a>
+          <a class="A_footer__link" href="#top">наверх ↑</a>
+        </div>
+      </div>
+      <a class="A_footer__word A_logo" href="../index.html" aria-label="на главную"><span class="Q_logo__word"><span class="A_footer__letter" style="--i: 0">я</span><span class="A_footer__letter" style="--i: 1">щ</span><span class="A_footer__letter" style="--i: 2">р</span><span class="A_footer__letter" style="--i: 3">ц</span></span><i class="Q_logo__mark"></i></a>
+      <div class="M_footer__bottom">
+        <span>@yashrc_media</span>
+        <span>*Instagram запрещён в&nbsp;РФ</span>
+      </div>
+    </footer>
+    <script type="module" src="../javascripts/exo.js"></script>
+    <script type="module" src="../javascripts/motion.js"></script>
+    <script>
+      window.formspree =
+        window.formspree ||
+        function () {
+          ;(formspree.q = formspree.q || []).push(arguments)
+        }
+      formspree('initForm', { formElement: '#my-form', formId: 'mbglqzwl' })
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
   </body>
 </html>

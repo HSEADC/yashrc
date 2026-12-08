@@ -11,12 +11,28 @@ const pages = {
     file: 'index.html',
     chunks: ['/javascripts/index.js', '/javascripts/allStyles.js']
   },
+  styleguide: {
+    file: 'pages/styleguide.html',
+    chunks: ['/javascripts/allStyles.js']
+  },
+  stub: {
+    file: 'zaglushka.html',
+    chunks: ['/javascripts/allStyles.js']
+  },
   about: {
     file: 'pages/about.html',
     chunks: ['/javascripts/allStyles.js']
   },
   articles: {
     file: 'pages/articles.html',
+    chunks: ['/javascripts/allStyles.js']
+  },
+  test: {
+    file: 'pages/test.html',
+    chunks: ['/javascripts/allStyles.js']
+  },
+  checklists: {
+    file: 'pages/checklists.html',
     chunks: ['/javascripts/allStyles.js']
   },
   dictionary: {

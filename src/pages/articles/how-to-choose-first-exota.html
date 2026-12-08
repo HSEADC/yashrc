@@ -1,16 +1,115 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Как выбрать первого экзота</title>
-    <link rel="stylesheet" href="../../stylesheets/style.css" />
+    <title>Как выбрать первого экзота — Ящрц</title>
+    <meta name="description" content="Ящрц — медиа об экзотических животных для тех, кто только начинает. Картотека видов: каждый вид — карточка" />
+    <meta name="theme-color" content="#1e1e21" />
+    <link rel="stylesheet" href="../../stylesheets/exo.css" />
+    <link rel="stylesheet" href="../../stylesheets/motion.css" />
+    <link rel="stylesheet" href="../../stylesheets/footer.css" />
     <link rel="icon" href="../../images/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg" />
     <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png" />
   </head>
-  <body>
-    <h1>Как выбрать первого экзота</h1>
-    <a href="../articles.html">Все статьи</a>
+  <body id="top">
+    <input class="menu-toggle" type="checkbox" id="menu" />
+
+    <header class="header">
+      <a href="../../index.html" aria-label="ящрц — на главную"><span class="logo" aria-label="ящрц!">ящрц<i class="logo__bm"></i></span></a>
+      <nav class="header__nav" aria-label="Разделы">
+        <a href="../../pages/articles.html" aria-current="page">статьи</a>
+        <a href="../../pages/dictionary.html">справочник</a>
+        <a href="../../pages/test.html">тест</a>
+        <a href="../../pages/checklists.html">чек-листы</a>
+        <a href="../../pages/about.html">о&nbsp;нас</a>
+      </nav>
+      <a class="btn btn--pink" href="../../index.html#abonement">подписаться</a>
+      <label class="header__burger" for="menu" aria-label="Открыть меню"><span></span><span></span><span></span></label>
+    </header>
+
+    <nav class="menu" aria-label="Меню">
+      <a href="../../index.html">главная</a>
+      <a href="../../pages/articles.html">статьи</a>
+      <a href="../../pages/dictionary.html">справочник</a>
+      <a href="../../pages/test.html">тест</a>
+      <a href="../../pages/checklists.html">чек-листы</a>
+      <a href="../../pages/about.html">о&nbsp;нас</a>
+      <a class="btn btn--pink" href="../../index.html#abonement">подписаться</a>
+    </nav>
+
+    <main>
+      <section class="page-head wrap">
+        <div class="crumbs"><a class="chip" href="../articles.html">статьи</a><span class="chip">в&nbsp;работе</span></div>
+        <h1 class="page-title">Как выбрать <em>первого экзота</em></h1>
+        <p class="lead">Статья в&nbsp;работе. Собираем вопросы, которые стоит задать себе до&nbsp;покупки</p>
+        <div class="actions"><a class="btn btn--pink" href="#abonement">узнать первым</a><a class="btn btn--ghost" href="saharnyy-possum.html">читать про&nbsp;поссума</a></div>
+        <div class="soon"><a class="gf" href="../../pages/articles.html" style="--t: 224, 120, 74">
+            <span class="gf__back"></span><span class="gf__photo"><img src="../../images/articles/first.jpg" alt="" /></span><span class="gf__photo"><img src="../../images/species/tortoise.jpg" alt="" /></span>
+            <span class="gf__front"><img class="sticker" src="../../images/stickers/frog.svg" alt="" /><span class="gf__title">Статья скоро</span><span class="gf__meta"><span>пишем</span><span>↗</span></span></span>
+          </a></div>
+      </section>
+
+      <section class="qa wrap">
+        <h2 class="qa__q">-Что будет внутри?</h2>
+        <ol class="outline"><li>Сколько времени вы готовы уделять питомцу</li><li>Сколько он проживёт и&nbsp;что будет через 10 лет</li><li>Есть ли рядом ветеринар для&nbsp;экзотов</li><li>Сова вы или жаворонок</li></ol>
+      </section>
+
+      <section class="section wrap" id="abonement">
+        <div class="abonement">
+          <div>
+            <h2 class="title">Напишем, когда выйдет</h2>
+            <p class="aside mt">Оставьте почту&nbsp;— пришлём статью, как только она будет готова</p>
+          </div>
+          <div class="libstack"><div class="ticket">
+            <img class="sticker" src="../../images/stickers/lizard.svg" alt="" />
+            <div class="ticket__head"><b>читательский билет</b><span class="code">№&nbsp;0001</span></div>
+            <form id="my-form" class="form">
+              <label for="email">почта читателя</label>
+              <input class="form__field" type="email" id="email" name="email" placeholder="you@mail.ru" required data-fs-field />
+              <span class="form__note" data-fs-error="email"></span>
+              <button class="btn btn--dark" type="submit" data-fs-submit-btn>выдать абонемент</button>
+              <p class="form__note" data-fs-success></p>
+              <p class="form__note" data-fs-error></p>
+            </form>
+          </div></div>
+        </div>
+      </section>
+    </main>
+    <footer class="O_footer">
+      <div class="W_footer__top">
+        <nav class="C_footer__nav" aria-label="Разделы">
+          <a class="A_footer__link" href="../../index.html">главная</a>
+          <a class="A_footer__link" href="../../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../../pages/dictionary.html">справочник</a>
+          <a class="A_footer__link" href="../../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../../pages/checklists.html">чек-листы</a>
+          <a class="A_footer__link" href="../../pages/about.html">о&nbsp;нас</a>
+          <a class="A_footer__link A_footer__link--accent" href="../../pages/styleguide.html">стайлгайд</a>
+        </nav>
+        <div class="C_footer__nav">
+          <a class="A_footer__link" href="https://t.me/yashrc_media" target="_blank" rel="noopener">telegram ↗</a>
+          <a class="A_footer__link" href="https://www.instagram.com/yashrc_media" target="_blank" rel="noopener">instagram* ↗</a>
+          <a class="A_footer__link" href="#top">наверх ↑</a>
+        </div>
+      </div>
+      <a class="A_footer__word A_logo" href="../../index.html" aria-label="на главную"><span class="Q_logo__word"><span class="A_footer__letter" style="--i: 0">я</span><span class="A_footer__letter" style="--i: 1">щ</span><span class="A_footer__letter" style="--i: 2">р</span><span class="A_footer__letter" style="--i: 3">ц</span></span><i class="Q_logo__mark"></i></a>
+      <div class="M_footer__bottom">
+        <span>@yashrc_media</span>
+        <span>*Instagram запрещён в&nbsp;РФ</span>
+      </div>
+    </footer>
+    <script type="module" src="../../javascripts/exo.js"></script>
+    <script type="module" src="../../javascripts/motion.js"></script>
+    <script>
+      window.formspree =
+        window.formspree ||
+        function () {
+          ;(formspree.q = formspree.q || []).push(arguments)
+        }
+      formspree('initForm', { formElement: '#my-form', formId: 'mbglqzwl' })
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
   </body>
 </html>
