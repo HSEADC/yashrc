@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тест: какой экзот вам подходит — Ящрц</title>
+    <meta name="description" content="Ящрц — медиа об экзотических животных для тех, кто только начинает. Картотека видов: каждый вид — карточка" />
+    <meta name="theme-color" content="#1e1e21" />
+    <link rel="stylesheet" href="../stylesheets/exo.css" />
+    <link rel="stylesheet" href="../stylesheets/motion.css" />
+    <link rel="stylesheet" href="../stylesheets/footer.css" />
+    <link rel="icon" href="../images/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
+  </head>
+  <body id="top">
+    <input class="menu-toggle" type="checkbox" id="menu" />
+
+    <header class="header">
+      <a href="../index.html" aria-label="ящрц — на главную"><span class="logo" aria-label="ящрц!">ящрц<i class="logo__bm"></i></span></a>
+      <nav class="header__nav" aria-label="Разделы">
+        <a href="../pages/articles.html">статьи</a>
+        <a href="../pages/dictionary.html">справочник</a>
+        <a href="../pages/test.html" aria-current="page">тест</a>
+        <a href="../pages/checklists.html">чек-листы</a>
+        <a href="../pages/about.html">о&nbsp;нас</a>
+      </nav>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+      <label class="header__burger" for="menu" aria-label="Открыть меню"><span></span><span></span><span></span></label>
+    </header>
+
+    <nav class="menu" aria-label="Меню">
+      <a href="../index.html">главная</a>
+      <a href="../pages/articles.html">статьи</a>
+      <a href="../pages/dictionary.html">справочник</a>
+      <a href="../pages/test.html">тест</a>
+      <a href="../pages/checklists.html">чек-листы</a>
+      <a href="../pages/about.html">о&nbsp;нас</a>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+    </nav>
+
+    <main>
+      <section class="page-head wrap">
+        <div class="crumbs"><a class="chip" href="../index.html">главная</a><span class="chip">тест</span></div>
+        <h1 class="page-title">Какой экзот <em>вам подходит?</em></h1>
+        <p class="lead">Пять вопросов&nbsp;— и&nbsp;мы достанем из&nbsp;картотеки подходящую карточку</p>
+      </section>
+      <section class="section wrap" style="padding-top: 80px">
+        <div class="qcard qcard--dark" data-quiz style="max-width: 820px; margin: 0 auto">
+          <img class="sticker" src="../images/stickers/frog.svg" alt="" />
+          <div class="qcard__progress"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <div class="quiz-step on"><span class="code">вопрос 1 из&nbsp;5</span><h3 class="mt">Сколько времени в&nbsp;день вы готовы уделять питомцу?</h3><div class="options"><button class="opt" type="button" data-score="snake spider"><b>а</b>минут десять</button><button class="opt" type="button" data-score="gecko axo turtle"><b>б</b>около получаса</button><button class="opt" type="button" data-score="possum"><b>в</b>час и&nbsp;больше</button></div></div>
+          <div class="quiz-step"><span class="code">вопрос 2 из&nbsp;5</span><h3 class="mt">Вы сова или жаворонок?</h3><div class="options"><button class="opt" type="button" data-score="turtle"><b>а</b>жаворонок, вечером сплю</button><button class="opt" type="button" data-score="possum gecko"><b>б</b>сова, ночью не&nbsp;сплю</button><button class="opt" type="button" data-score="snake axo"><b>в</b>как получится</button></div></div>
+          <div class="quiz-step"><span class="code">вопрос 3 из&nbsp;5</span><h3 class="mt">Хочется брать питомца на&nbsp;руки?</h3><div class="options"><button class="opt" type="button" data-score="possum turtle"><b>а</b>да, обязательно</button><button class="opt" type="button" data-score="gecko snake"><b>б</b>иногда</button><button class="opt" type="button" data-score="axo spider"><b>в</b>мне достаточно смотреть</button></div></div>
+          <div class="quiz-step"><span class="code">вопрос 4 из&nbsp;5</span><h3 class="mt">Сколько места дома?</h3><div class="options"><button class="opt" type="button" data-score="spider gecko"><b>а</b>полка или стол</button><button class="opt" type="button" data-score="snake axo turtle"><b>б</b>угол комнаты</button><button class="opt" type="button" data-score="possum"><b>в</b>много, хоть вольер</button></div></div>
+          <div class="quiz-step"><span class="code">вопрос 5 из&nbsp;5</span><h3 class="mt">Готовы кормить насекомыми?</h3><div class="options"><button class="opt" type="button" data-score="gecko spider possum"><b>а</b>да, без проблем</button><button class="opt" type="button" data-score="turtle axo"><b>б</b>лучше без них</button><button class="opt" type="button" data-score="snake"><b>в</b>не&nbsp;знаю</button></div></div>
+          <div class="quiz-step"><span class="code">результат</span><div class="result" data-id="gecko"><figure class="polaroid polaroid--result"><img src="../images/species/gecko.jpg" alt="Леопардовый геккон" /></figure><div><span class="code">ваша карточка</span><h3 class="mt">Леопардовый геккон</h3><p class="mt muted">Тихий, неприхотливый и&nbsp;живёт до&nbsp;20 лет. Подходит тем, кто вечером дома и&nbsp;не&nbsp;боится сверчков</p><div class="actions" style="justify-content: flex-start"><a class="btn btn--pink" href="dictionary.html#lizards">открыть паспорт</a><button class="btn btn--ghost" type="button" data-restart>ещё раз</button></div></div></div><div class="result" data-id="snake" hidden><figure class="polaroid polaroid--result"><img src="../images/species/corn-snake.jpg" alt="Маисовый полоз" /></figure><div><span class="code">ваша карточка</span><h3 class="mt">Маисовый полоз</h3><p class="mt muted">Ест раз в&nbsp;1–2 недели и&nbsp;не&nbsp;требует много времени. Спокойный и&nbsp;неядовитый</p><div class="actions" style="justify-content: flex-start"><a class="btn btn--pink" href="dictionary.html#snakes">открыть паспорт</a><button class="btn btn--ghost" type="button" data-restart>ещё раз</button></div></div></div><div class="result" data-id="axo" hidden><figure class="polaroid polaroid--result"><img src="../images/species/axolotl.jpg" alt="Аксолотль" /></figure><div><span class="code">ваша карточка</span><h3 class="mt">Аксолотль</h3><p class="mt muted">Питомец, чтобы смотреть: живёт в&nbsp;прохладной воде и&nbsp;умеет отращивать лапы</p><div class="actions" style="justify-content: flex-start"><a class="btn btn--pink" href="dictionary.html#amphibians">открыть паспорт</a><button class="btn btn--ghost" type="button" data-restart>ещё раз</button></div></div></div><div class="result" data-id="turtle" hidden><figure class="polaroid polaroid--result"><img src="../images/species/tortoise.jpg" alt="Среднеазиатская черепаха" /></figure><div><span class="code">ваша карточка</span><h3 class="mt">Среднеазиатская черепаха</h3><p class="mt muted">Активна днём, ест зелень и&nbsp;живёт больше 40 лет. Это надолго</p><div class="actions" style="justify-content: flex-start"><a class="btn btn--pink" href="dictionary.html#turtles">открыть паспорт</a><button class="btn btn--ghost" type="button" data-restart>ещё раз</button></div></div></div><div class="result" data-id="spider" hidden><figure class="polaroid polaroid--result"><img src="../images/species/tarantula.jpg" alt="Красноколенный птицеед" /></figure><div><span class="code">ваша карточка</span><h3 class="mt">Красноколенный птицеед</h3><p class="mt muted">Почти не&nbsp;требует места и&nbsp;времени, но&nbsp;это питомец для&nbsp;наблюдения</p><div class="actions" style="justify-content: flex-start"><a class="btn btn--pink" href="dictionary.html#spiders">открыть паспорт</a><button class="btn btn--ghost" type="button" data-restart>ещё раз</button></div></div></div><div class="result" data-id="possum" hidden><figure class="polaroid polaroid--result"><img src="../images/species/sugar-glider.jpg" alt="Сахарный поссум" /></figure><div><span class="code">ваша карточка</span><h3 class="mt">Сахарный поссум</h3><p class="mt muted">Общительный и&nbsp;ночной. Нужно много внимания и&nbsp;сразу пара зверьков</p><div class="actions" style="justify-content: flex-start"><a class="btn btn--pink" href="dictionary.html#marsupials">открыть паспорт</a><button class="btn btn--ghost" type="button" data-restart>ещё раз</button></div></div></div></div>
+        </div>
+      </section>
+
+      <section class="section wrap" id="abonement">
+        <div class="abonement">
+          <div>
+            <h2 class="title">Оформите абонемент</h2>
+            <p class="aside mt">Раз в&nbsp;неделю пришлём новую карточку вида и&nbsp;статью. Бесплатно и&nbsp;без штрафов за&nbsp;просрочку</p>
+          </div>
+          <div class="libstack"><div class="ticket">
+            <img class="sticker" src="../images/stickers/lizard.svg" alt="" />
+            <div class="ticket__head"><b>читательский билет</b><span class="code">№&nbsp;0001</span></div>
+            <form id="my-form" class="form">
+              <label for="email">почта читателя</label>
+              <input class="form__field" type="email" id="email" name="email" placeholder="you@mail.ru" required data-fs-field />
+              <span class="form__note" data-fs-error="email"></span>
+              <button class="btn btn--dark" type="submit" data-fs-submit-btn>выдать абонемент</button>
+              <p class="form__note" data-fs-success></p>
+              <p class="form__note" data-fs-error></p>
+            </form>
+          </div></div>
+        </div>
+      </section>
+    </main>
+    <footer class="O_footer">
+      <div class="W_footer__top">
+        <nav class="C_footer__nav" aria-label="Разделы">
+          <a class="A_footer__link" href="../index.html">главная</a>
+          <a class="A_footer__link" href="../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
+          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
+          <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
+          <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>
+        </nav>
+        <div class="C_footer__nav">
+          <a class="A_footer__link" href="https://t.me/yashrc_media" target="_blank" rel="noopener">telegram ↗</a>
+          <a class="A_footer__link" href="https://www.instagram.com/yashrc_media" target="_blank" rel="noopener">instagram* ↗</a>
+          <a class="A_footer__link" href="#top">наверх ↑</a>
+        </div>
+      </div>
+      <a class="A_footer__word A_logo" href="../index.html" aria-label="на главную"><span class="Q_logo__word"><span class="A_footer__letter" style="--i: 0">я</span><span class="A_footer__letter" style="--i: 1">щ</span><span class="A_footer__letter" style="--i: 2">р</span><span class="A_footer__letter" style="--i: 3">ц</span></span><i class="Q_logo__mark"></i></a>
+      <div class="M_footer__bottom">
+        <span>@yashrc_media</span>
+        <span>*Instagram запрещён в&nbsp;РФ</span>
+      </div>
+    </footer>
+    <script type="module" src="../javascripts/exo.js"></script>
+    <script type="module" src="../javascripts/motion.js"></script>
+    <script>
+      window.formspree =
+        window.formspree ||
+        function () {
+          ;(formspree.q = formspree.q || []).push(arguments)
+        }
+      formspree('initForm', { formElement: '#my-form', formId: 'mbglqzwl' })
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+  </body>
+</html>

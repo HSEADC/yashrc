@@ -1,23 +1,208 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>статьи</title>
-    <link rel="stylesheet" href="../stylesheets/style.css" />
+    <title>Статьи — Ящрц</title>
+    <meta name="description" content="Ящрц — медиа об экзотических животных для тех, кто только начинает. Картотека видов: каждый вид — карточка" />
+    <meta name="theme-color" content="#1e1e21" />
+    <link rel="stylesheet" href="../stylesheets/exo.css" />
+    <link rel="stylesheet" href="../stylesheets/motion.css" />
+    <link rel="stylesheet" href="../stylesheets/footer.css" />
     <link rel="icon" href="../images/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
   </head>
-  <body>
-    <h1>Статьи</h1>
-    <li><a href="../index.html">На главную</a></li>
-    <li><a href="articles/saharnyy-possum.html">Сахарный поссум</a></li>
-    <li><a href="articles/yascheritsy.html">Ящерицы</a></li>
-    <li>
-      <a href="articles/how-to-choose-first-exota.html"
-        >Как выбрать первого экзота</a
-      >
-    </li>
+  <body id="top">
+    <input class="menu-toggle" type="checkbox" id="menu" />
+
+    <header class="header">
+      <a href="../index.html" aria-label="ящрц — на главную"><span class="logo" aria-label="ящрц!">ящрц<i class="logo__bm"></i></span></a>
+      <nav class="header__nav" aria-label="Разделы">
+        <a href="../pages/articles.html" aria-current="page">статьи</a>
+        <a href="../pages/dictionary.html">справочник</a>
+        <a href="../pages/test.html">тест</a>
+        <a href="../pages/checklists.html">чек-листы</a>
+        <a href="../pages/about.html">о&nbsp;нас</a>
+      </nav>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+      <label class="header__burger" for="menu" aria-label="Открыть меню"><span></span><span></span><span></span></label>
+    </header>
+
+    <nav class="menu" aria-label="Меню">
+      <a href="../index.html">главная</a>
+      <a href="../pages/articles.html">статьи</a>
+      <a href="../pages/dictionary.html">справочник</a>
+      <a href="../pages/test.html">тест</a>
+      <a href="../pages/checklists.html">чек-листы</a>
+      <a href="../pages/about.html">о&nbsp;нас</a>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+    </nav>
+
+    <main>
+      <section class="page-head wrap">
+        <div class="crumbs"><a class="chip" href="../index.html">главная</a><span class="chip">статьи</span></div>
+        <h1 class="page-title">Статьи <em>для&nbsp;новичков</em></h1>
+        <p class="lead">Как выбрать экзотического питомца и&nbsp;жить с&nbsp;ним долго и&nbsp;счастливо</p>
+        <div class="tabs" role="toolbar" aria-label="Фильтр статей">
+          <button type="button" data-filter="all" aria-pressed="true" style="--tc: #f4ecee; --tt: #1e1e21">все</button>
+          <button type="button" data-filter="mammals" aria-pressed="false" style="--tc: #8fb4e8; --tt: #1e1e21">млекопитающие</button>
+          <button type="button" data-filter="reptiles" aria-pressed="false" style="--tc: #4e6b4a; --tt: #fff">рептилии</button>
+          <button type="button" data-filter="amphibians" aria-pressed="false" style="--tc: #e0784a; --tt: #fff">амфибии</button>
+          <button type="button" data-filter="spiders" aria-pressed="false" style="--tc: #f0a8c4; --tt: #1e1e21">пауки</button>
+          <button type="button" data-filter="guides" aria-pressed="false" style="--tc: #ff4d77; --tt: #fff">гайды</button>
+        </div>
+        <div class="tabs-line"></div>
+      </section>
+      <section class="section wrap" id="list" style="padding-top: 64px">
+        <div class="grid-3" style="row-gap: 40px">
+          <a class="card" href="../pages/articles/saharnyy-possum.html" data-cat="mammals">
+            <span class="bookmark bookmark--pink"></span>
+            <div class="card__img"><img src="../images/articles/possum.jpg" alt="" loading="lazy" /><span class="chip">млекопитающие</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Сахарный поссум: что нужно знать до&nbsp;покупки</h3>
+              <p class="card__text">Весит как одно яблоко, умеет планировать с&nbsp;дерева на&nbsp;дерево и&nbsp;не&nbsp;выносит одиночества</p>
+              <p class="card__foot"><span>8&nbsp;минут</span><span>взять почитать ↗</span></p>
+            </div>
+          </a>
+          <a class="card" href="../pages/articles/yascheritsy.html" data-cat="reptiles">
+            <span class="bookmark bookmark--lav"></span>
+            <div class="card__img"><img src="../images/articles/lizards.jpg" alt="" loading="lazy" /><span class="chip">рептилии</span><span class="stamp">пишем</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Ящерицы: с&nbsp;кого начать</h3>
+              <p class="card__text">Гекконы, агамы и&nbsp;сцинки: кто спокойнее и&nbsp;проще в&nbsp;уходе</p>
+              <p class="card__foot"><span>в&nbsp;работе</span><span>скоро</span></p>
+            </div>
+          </a>
+          <a class="card" href="../pages/articles/how-to-choose-first-exota.html" data-cat="guides">
+            <span class="bookmark bookmark--lime"></span>
+            <div class="card__img"><img src="../images/articles/first.jpg" alt="" loading="lazy" /><span class="chip">гайд</span><span class="stamp">пишем</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Как выбрать первого экзота</h3>
+              <p class="card__text">Вопросы, которые стоит задать себе до&nbsp;похода в&nbsp;зоомагазин</p>
+              <p class="card__foot"><span>в&nbsp;работе</span><span>скоро</span></p>
+            </div>
+          </a>
+          <a class="card" href="../pages/articles/soon.html" data-cat="mammals">
+            <span class="bookmark bookmark--blue"></span>
+            <div class="card__img"><img src="../images/articles/opossum.jpg" alt="" loading="lazy" /><span class="chip">млекопитающие</span><span class="stamp">пишем</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Короткохвостый опоссум: дом и&nbsp;еда</h3>
+              <p class="card__text">Маленький, тихий и&nbsp;любит прятаться: какой домик ему нужен</p>
+              <p class="card__foot"><span>6&nbsp;минут</span><span>скоро</span></p>
+            </div>
+          </a>
+          <a class="card" href="../pages/articles/soon.html" data-cat="guides">
+            <span class="bookmark bookmark--pink"></span>
+            <div class="card__img"><img src="../images/articles/vet.jpg" alt="" loading="lazy" /><span class="chip">гайд</span><span class="stamp">пишем</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Как найти ветеринара для&nbsp;экзота</h3>
+              <p class="card__text">Врачей для экзотов мало&nbsp;— лучше найти заранее</p>
+              <p class="card__foot"><span>5&nbsp;минут</span><span>скоро</span></p>
+            </div>
+          </a>
+          <a class="card" href="../pages/articles/soon.html" data-cat="amphibians">
+            <span class="bookmark bookmark--lime"></span>
+            <div class="card__img"><img src="../images/articles/axolotl.jpg" alt="" loading="lazy" /><span class="chip">амфибии</span><span class="stamp">пишем</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Аксолотль: вода, температура, аквариум</h3>
+              <p class="card__text">Что нужно подготовить до&nbsp;того, как он появится дома</p>
+              <p class="card__foot"><span>5&nbsp;минут</span><span>скоро</span></p>
+            </div>
+          </a>
+          <a class="card" href="../pages/articles/soon.html" data-cat="reptiles">
+            <span class="bookmark bookmark--lav"></span>
+            <div class="card__img"><img src="../images/articles/cornsnake.jpg" alt="" loading="lazy" /><span class="chip">рептилии</span><span class="stamp">пишем</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Маисовый полоз: первая змея</h3>
+              <p class="card__text">Спокойный, неядовитый и&nbsp;ест раз в&nbsp;неделю</p>
+              <p class="card__foot"><span>7&nbsp;минут</span><span>скоро</span></p>
+            </div>
+          </a>
+          <a class="card" href="../pages/articles/soon.html" data-cat="amphibians">
+            <span class="bookmark bookmark--pink"></span>
+            <div class="card__img"><img src="../images/articles/pacman.jpg" alt="" loading="lazy" /><span class="chip">амфибии</span><span class="stamp">пишем</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Рогатка: лягушка, которая любит поесть</h3>
+              <p class="card__text">Почему её нельзя перекармливать и&nbsp;какой нужен грунт</p>
+              <p class="card__foot"><span>4&nbsp;минуты</span><span>скоро</span></p>
+            </div>
+          </a>
+          <a class="card" href="../pages/articles/soon.html" data-cat="reptiles">
+            <span class="bookmark bookmark--lav"></span>
+            <div class="card__img"><img src="../images/articles/crested.jpg" alt="" loading="lazy" /><span class="chip">рептилии</span><span class="stamp">пишем</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Геккон-бананоед: с&nbsp;чего начать</h3>
+              <p class="card__text">Высокий террариум, ветки и&nbsp;фруктовое пюре</p>
+              <p class="card__foot"><span>7&nbsp;минут</span><span>скоро</span></p>
+            </div>
+          </a>
+          <a class="card" href="../pages/articles/soon.html" data-cat="spiders">
+            <span class="bookmark bookmark--lime"></span>
+            <div class="card__img"><img src="../images/articles/tarantula.jpg" alt="" loading="lazy" /><span class="chip">пауки</span><span class="stamp">пишем</span></div>
+            <div class="card__body">
+              <h3 class="card__title">Птицеед дома: спокойно и&nbsp;безопасно</h3>
+              <p class="card__text">Почему его не&nbsp;берут в&nbsp;руки и&nbsp;сколько ему нужно места</p>
+              <p class="card__foot"><span>6&nbsp;минут</span><span>скоро</span></p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="section wrap" id="abonement">
+        <div class="abonement">
+          <div>
+            <h2 class="title">Оформите абонемент</h2>
+            <p class="aside mt">Раз в&nbsp;неделю пришлём новую карточку вида и&nbsp;статью. Бесплатно и&nbsp;без штрафов за&nbsp;просрочку</p>
+          </div>
+          <div class="libstack"><div class="ticket">
+            <img class="sticker" src="../images/stickers/lizard.svg" alt="" />
+            <div class="ticket__head"><b>читательский билет</b><span class="code">№&nbsp;0001</span></div>
+            <form id="my-form" class="form">
+              <label for="email">почта читателя</label>
+              <input class="form__field" type="email" id="email" name="email" placeholder="you@mail.ru" required data-fs-field />
+              <span class="form__note" data-fs-error="email"></span>
+              <button class="btn btn--dark" type="submit" data-fs-submit-btn>выдать абонемент</button>
+              <p class="form__note" data-fs-success></p>
+              <p class="form__note" data-fs-error></p>
+            </form>
+          </div></div>
+        </div>
+      </section>
+    </main>
+    <footer class="O_footer">
+      <div class="W_footer__top">
+        <nav class="C_footer__nav" aria-label="Разделы">
+          <a class="A_footer__link" href="../index.html">главная</a>
+          <a class="A_footer__link" href="../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
+          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
+          <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
+          <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>
+        </nav>
+        <div class="C_footer__nav">
+          <a class="A_footer__link" href="https://t.me/yashrc_media" target="_blank" rel="noopener">telegram ↗</a>
+          <a class="A_footer__link" href="https://www.instagram.com/yashrc_media" target="_blank" rel="noopener">instagram* ↗</a>
+          <a class="A_footer__link" href="#top">наверх ↑</a>
+        </div>
+      </div>
+      <a class="A_footer__word A_logo" href="../index.html" aria-label="на главную"><span class="Q_logo__word"><span class="A_footer__letter" style="--i: 0">я</span><span class="A_footer__letter" style="--i: 1">щ</span><span class="A_footer__letter" style="--i: 2">р</span><span class="A_footer__letter" style="--i: 3">ц</span></span><i class="Q_logo__mark"></i></a>
+      <div class="M_footer__bottom">
+        <span>@yashrc_media</span>
+        <span>*Instagram запрещён в&nbsp;РФ</span>
+      </div>
+    </footer>
+    <script type="module" src="../javascripts/exo.js"></script>
+    <script type="module" src="../javascripts/motion.js"></script>
+    <script>
+      window.formspree =
+        window.formspree ||
+        function () {
+          ;(formspree.q = formspree.q || []).push(arguments)
+        }
+      formspree('initForm', { formElement: '#my-form', formId: 'mbglqzwl' })
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
   </body>
 </html>

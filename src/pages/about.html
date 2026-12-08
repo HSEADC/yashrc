@@ -3,169 +3,132 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ящрц — о&nbsp;нас</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../stylesheets/style.css" />
+    <title>Ящрц — о нас</title>
+    <meta name="description" content="Ящрц — медиа об экзотических животных для тех, кто только начинает. Картотека видов: каждый вид — карточка" />
+    <meta name="theme-color" content="#1e1e21" />
+    <link rel="stylesheet" href="../stylesheets/exo.css" />
+    <link rel="stylesheet" href="../stylesheets/motion.css" />
+    <link rel="stylesheet" href="../stylesheets/footer.css" />
     <link rel="icon" href="../images/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
   </head>
-  <body>
-    <div class="stack" id="top">
-      <input class="menu-toggle" type="checkbox" id="menu" />
-      <header class="header">
-        <a class="header__logo" href="../index.html"
-          ><img src="../images/logo.svg" alt="ящрц"
-        /></a>
-        <nav class="header__nav">
-          <a href="../pages/about.html">о&nbsp;нас</a>
-          <a href="../pages/articles/saharnyy-possum.html">статья</a>
-        </nav>
-        <a class="header__cta" href="../index.html#my-form">оставить заявку</a>
-        <label class="header__burger" for="menu" aria-label="Открыть меню">
-          <span></span><span></span><span></span>
-        </label>
-      </header>
+  <body id="top">
+    <input class="menu-toggle" type="checkbox" id="menu" />
 
-      <label class="menu-backdrop" for="menu" aria-hidden="true"></label>
-      <nav class="menu" aria-label="Меню">
-        <div class="menu__top">
-          <a class="menu__logo" href="../index.html"><img src="../images/logo.svg" alt="ящрц" /></a>
-          <label class="menu__close" for="menu" aria-label="Закрыть меню"></label>
-        </div>
-        <a class="menu__link" href="../pages/about.html">о&nbsp;нас</a>
-        <a class="menu__link" href="../pages/articles/saharnyy-possum.html">статья</a>
-        <a class="menu__link" href="../index.html#my-form">оставить заявку</a>
-        <div class="socials__links">
-          <a class="button button--light" href="https://t.me/yashrc_media" target="_blank">telegram</a>
-          <a class="button button--light" href="https://www.instagram.com/yashrc_media" target="_blank">instagram*</a>
-        </div>
-        <p class="note">*Instagram запрещен в&nbsp;РФ</p>
+    <header class="header">
+      <a href="../index.html" aria-label="ящрц — на главную"><span class="logo" aria-label="ящрц!">ящрц<i class="logo__bm"></i></span></a>
+      <nav class="header__nav" aria-label="Разделы">
+        <a href="../pages/articles.html">статьи</a>
+        <a href="../pages/dictionary.html">справочник</a>
+        <a href="../pages/test.html">тест</a>
+        <a href="../pages/checklists.html">чек-листы</a>
+        <a href="../pages/about.html" aria-current="page">о&nbsp;нас</a>
       </nav>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+      <label class="header__burger" for="menu" aria-label="Открыть меню"><span></span><span></span><span></span></label>
+    </header>
 
-      <main class="stack">
-        <section class="about-hero block block--green">
-          <h1 class="about-hero__question display">-Кто вы такие?<br />Чем занимаетесь?<br />И&nbsp;зачем это всё?</h1>
-          <p class="about-hero__answer giant c-pink logo-word" aria-label="-ящрц!">-<svg class="logo-letters" viewBox="0 0 427 127" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M402.333 82.8783V0.649536H426.873C426.873 0.649536 426.442 45.6385 407.93 82.8783H402.333ZM416.54 88.0445C418.478 89.1208 419.339 106.772 416.756 107.418V107.633C415.034 108.279 402.333 108.279 400.396 107.418C398.459 106.341 397.598 88.6903 400.181 87.8292C401.903 87.1834 414.603 86.9682 416.54 88.0445Z"/><path d="M333.783 99.2379C348.851 99.2379 370.161 0.649536 370.161 0.649536H378.987C378.772 1.51057 361.121 108.279 333.783 108.925C316.132 109.786 307.521 96.4396 307.521 81.1562C307.306 36.813 325.172 0.649536 325.172 0.649536H352.295C352.295 0.649536 318.93 99.2379 333.783 99.2379ZM361.121 108.064L378.987 0.649536V105.911C410.415 102.897 386.306 125.715 386.306 125.715L369.946 125.93C382.001 115.167 381.785 108.925 376.189 108.279L361.121 108.064Z"/><path d="M265.05 23.6822C259.453 13.9956 250.843 6.03099 239.434 6.03099H238.573C239.434 21.5296 251.919 57.693 264.835 52.3116C272.799 49.2979 271.723 35.0909 265.05 23.6822ZM287.437 68.8864C271.077 75.7747 254.502 66.5186 243.524 50.3742L258.807 108.279H230.393V0.649536H283.132C283.132 0.649536 314.559 57.4777 287.437 68.8864Z"/><path d="M207.413 105.911C238.626 102.682 214.301 125.93 214.301 125.93L198.157 126.36C210.427 115.167 210.212 109.14 204.615 108.279H152.522C137.885 108.925 129.92 100.314 127.122 88.9055C121.525 100.314 115.067 108.064 107.964 108.279C90.3126 109.14 81.7022 96.009 81.7022 80.9409C81.487 36.3824 96.5551 0.649536 96.5551 0.649536H123.678C123.678 0.649536 91.8194 104.835 106.887 104.835C119.803 104.835 141.759 0.649536 141.759 0.649536H166.729C166.729 0.649536 154.029 55.5404 149.724 84.8156C148.002 96.6548 150.8 104.835 156.182 104.835H177.707V0.649536H204.615V106.341L207.413 105.911Z"/><path d="M58.1198 40.2597C68.2369 23.4695 61.1334 4.95731 60.2724 3.66576C43.6975 16.1507 28.1989 38.1071 29.9209 50.8074C32.2888 66.0907 50.5857 53.6057 58.1198 40.2597ZM61.1334 0.0063689L73.1879 0.652147V108.281H55.5367L64.147 56.6193C43.2669 113.448 0 108.497 0 108.497V77.2841C36.3787 79.2215 50.5857 62.8618 59.4113 47.148C56.8282 50.8074 54.2451 54.0363 51.2315 56.4041C40.4686 65.6602 23.0327 73.6248 11.624 61.7856C-2.5831 48.009 20.6648 -0.639411 61.1334 0.0063689Z"/></svg></p>
-          <div class="about-hero__side">
-            <p>Ящрц — медиа про экзотических животных и&nbsp;людей, которые их заводят. Рассказываем, как выбрать питомца, ухаживать за ним и&nbsp;не верить мифам</p>
-            <a class="button" href="articles/saharnyy-possum.html">Читать статью</a>
-          </div>
-        </section>
+    <nav class="menu" aria-label="Меню">
+      <a href="../index.html">главная</a>
+      <a href="../pages/articles.html">статьи</a>
+      <a href="../pages/dictionary.html">справочник</a>
+      <a href="../pages/test.html">тест</a>
+      <a href="../pages/checklists.html">чек-листы</a>
+      <a href="../pages/about.html">о&nbsp;нас</a>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+    </nav>
 
-        <div class="photos">
-          <div class="block"><img loading="lazy" decoding="async" src="../images/about-01.jpg" alt="Среднеазиатская черепаха" /></div>
-          <div class="block"><img loading="lazy" decoding="async" src="../images/about-02.jpg" alt="Леопардовый геккон" /></div>
-          <div class="block"><img loading="lazy" decoding="async" src="../images/about-03.jpg" alt="Сахарный поссум" /></div>
+    <main>
+      <section class="page-head wrap">
+        <div class="crumbs"><a class="chip" href="../index.html">главная</a><span class="chip">о&nbsp;нас</span></div>
+        <h1 class="page-title">-Кто вы такие? <em>-Библиотекари живой природы</em></h1>
+        <p class="lead">Ящрц&nbsp;— медиа про экзотических животных и&nbsp;людей, которые их заводят. Рассказываем, как выбрать питомца, ухаживать за&nbsp;ним и&nbsp;не&nbsp;верить мифам</p>
+        <div class="grid-3" style="max-width: 1000px; margin: 80px auto 0">
+          <a class="gf" href="../pages/dictionary.html#turtles" style="--t: 255, 110, 145">
+            <span class="gf__back"></span><span class="gf__photo"><img src="../images/species/tortoise.jpg" alt="" /></span><span class="gf__photo"><img src="../images/species/red-eared-slider.jpg" alt="" /></span>
+            <span class="gf__front"><img class="sticker" src="../images/stickers/turtle.svg" alt="" /><span class="gf__title">Черепахи</span><span class="gf__meta"><span>чр-04</span><span>↗</span></span></span>
+          </a>
+          <a class="gf" href="../pages/dictionary.html#lizards" style="--t: 142, 163, 138">
+            <span class="gf__back"></span><span class="gf__photo"><img src="../images/species/gecko.jpg" alt="" /></span><span class="gf__photo"><img src="../images/species/bearded-dragon.jpg" alt="" /></span>
+            <span class="gf__front"><img class="sticker" src="../images/stickers/lizard.svg" alt="" /><span class="gf__title">Ящерицы</span><span class="gf__meta"><span>ящ-01</span><span>↗</span></span></span>
+          </a>
+          <a class="gf" href="../pages/dictionary.html#marsupials" style="--t: 143, 180, 232">
+            <span class="gf__back"></span><span class="gf__photo"><img src="../images/species/sugar-glider.jpg" alt="" /></span><span class="gf__photo"><img src="../images/articles/possum-owner.jpg" alt="" /></span>
+            <span class="gf__front"><img class="sticker" src="../images/stickers/spray.svg" alt="" /><span class="gf__title">Сумчатые</span><span class="gf__meta"><span>см-06</span><span>↗</span></span></span>
+          </a>
         </div>
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee__track"><span>геккон живёт до 20 лет</span><span>черепаха — больше 40</span><span>аксолотль отращивает лапы</span><span>геккон живёт до 20 лет</span><span>черепаха — больше 40</span><span>аксолотль отращивает лапы</span></div>
-        <div class="marquee__track"><span>геккон живёт до 20 лет</span><span>черепаха — больше 40</span><span>аксолотль отращивает лапы</span><span>геккон живёт до 20 лет</span><span>черепаха — больше 40</span><span>аксолотль отращивает лапы</span></div>
-      </div>
+      </section>
 
-        <section>
-          <h2 class="facts-title title-xl c-green">-Сколько живут экзоты?<br /><span class="c-pink">-Дольше, чем вы думаете</span></h2>
-          <div class="lifespan">
-            <article class="lifespan__card block block--green">
-              <h3 class="title-m">Среднеазиатская черепаха</h3>
-              <p>Её часто передают по наследству</p>
-              <span class="lifespan__num">40+</span>
-            </article>
-            <article class="lifespan__card block block--pink">
-              <h3 class="title-m">Леопардовый геккон</h3>
-              <p>Столько длится учёба от первого класса до диплома</p>
-              <span class="lifespan__num">20+</span>
-            </article>
-            <article class="lifespan__card block block--light">
-              <h3 class="title-m">Сахарный поссум</h3>
-              <p>И&nbsp;всё это время хочет компании</p>
-              <span class="lifespan__num">15+</span>
-            </article>
-          </div>
-        </section>
+      <div class="marquee" aria-hidden="true"><div class="marquee__track"><span>геккон живёт до&nbsp;20&nbsp;лет</span><span>черепаха&nbsp;— больше 40</span><span>аксолотль отращивает лапы</span><span>геккон живёт до&nbsp;20&nbsp;лет</span><span>черепаха&nbsp;— больше 40</span><span>аксолотль отращивает лапы</span></div></div>
 
-        <section class="how">
-          <h2 class="title-xl c-green">-А откуда вы всё знаете?</h2>
-          <div class="how__item">
-            <h3 class="title-l c-pink">-Спрашиваем ветеринаров</h3>
-            <p>Каждый совет об уходе сверяем с&nbsp;врачом, который лечит экзотов</p>
+      <section class="section--light life">
+        <div class="wrap">
+          <h2 class="qa__q">-Сколько живут экзоты?<br /><span style="color: var(--pink)">-Дольше, чем вы&nbsp;думаете</span></h2>
+          <div class="grid-3">
+            <article class="panel panel--sage"><div><h3>Среднеазиатская черепаха</h3><p class="mt">Её часто передают по&nbsp;наследству</p></div><span class="num">40+</span></article>
+            <article class="panel panel--pink"><div><h3>Леопардовый геккон</h3><p class="mt">Столько длится учёба от&nbsp;первого класса до&nbsp;диплома</p></div><span class="num">20+</span></article>
+            <article class="panel panel--lav"><div><h3>Сахарный поссум</h3><p class="mt">И&nbsp;всё это время хочет компании</p></div><span class="num">15+</span></article>
           </div>
-          <div class="how__item">
-            <h3 class="title-l c-light">-Говорим с&nbsp;владельцами</h3>
-            <p>Записываем, как на самом деле живётся с&nbsp;питомцем, без глянца</p>
-          </div>
-          <div class="how__item">
-            <h3 class="title-l c-green">-Сравниваем виды</h3>
-            <p>Помогаем выбрать животное до покупки, а&nbsp;не после</p>
-          </div>
-        </section>
-
-        <section class="intro block block--light">
-          <div class="intro__text">
-            <p class="label">Первая статья уже вышла</p>
-            <h2 class="title-xl">-Знакомьтесь: сахарный поссум!</h2>
-            <p>Весит как одно яблоко, умеет планировать с&nbsp;дерева на дерево и&nbsp;не выносит одиночества</p>
-            <a class="button" href="articles/saharnyy-possum.html">Читать статью</a>
-          </div>
-          <div class="passport block block--green">
-            <p class="passport__label">Паспорт питомца</p>
-            <div class="passport__photo"><img loading="lazy" decoding="async" src="../images/about-04.jpg" alt="Сахарный поссум" /></div>
-            <div>
-              <h3 class="title-m">Сахарный поссум</h3>
-              <p class="passport__latin">petaurus breviceps</p>
-            </div>
-            <dl class="passport__list">
-              <dt>вид</dt><dd>сумчатое</dd>
-              <dt>родина</dt><dd>Австралия и&nbsp;Новая Гвинея</dd>
-              <dt>вес</dt><dd>100–160 г</dd>
-              <dt>активен</dt><dd>ночью</dd>
-              <dt>характер</dt><dd>общительный, живёт в&nbsp;группе</dd>
-            </dl>
-            <span class="sticker passport-sticker">статья 1</span>
-          </div>
-        </section>
-
-        <section class="write block block--pink">
-          <h2 class="write__title title-xl">-Есть история про своего экзота?</h2>
-          <p class="write__giant giant">-Пишите!</p>
-          <div class="write__side">
-            <p>Расскажите, как живёте со своим питомцем — мы прочитаем каждую историю</p>
-            <a class="button" href="../index.html#my-form">написать на почту</a>
-          </div>
-        </section>
-      </main>
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee__track"><span>медиа об экзотических животных</span><span>медиа об экзотических животных</span><span>медиа об экзотических животных</span><span>медиа об экзотических животных</span></div>
-        <div class="marquee__track"><span>медиа об экзотических животных</span><span>медиа об экзотических животных</span><span>медиа об экзотических животных</span><span>медиа об экзотических животных</span></div>
-      </div>
-      <footer class="footer block block--green">
-        <p class="title-m">-А где вас искать?</p>
-        <div class="footer__logo">
-          <img src="../images/logo-big.svg" alt="ящрц" />
-          <span class="sticker">до встречи!</span>
         </div>
-        <nav class="footer__nav">
-          <a href="../pages/about.html">о&nbsp;нас</a>
-          <a href="../pages/articles/saharnyy-possum.html">статья</a>
-          <a href="../index.html#my-form">оставить заявку</a>
-          <a href="#top">наверх ↑</a>
+      </section>
+
+      <section class="section wrap">
+        <h2 class="qa__q">-А&nbsp;откуда вы всё знаете?</h2>
+        <div class="grid-3">
+          <div class="panel panel--glass" style="--t: 142, 163, 138"><img class="sticker" src="../images/stickers/spray.svg" alt="" /><div><h3>Спрашиваем ветеринаров</h3><p class="mt muted">Каждый совет об&nbsp;уходе сверяем с&nbsp;врачом, который лечит экзотов</p></div></div>
+          <div class="panel panel--glass" style="--t: 185, 166, 245"><img class="sticker" src="../images/stickers/lizard.svg" alt="" /><div><h3>Говорим с&nbsp;владельцами</h3><p class="mt muted">Записываем, как на&nbsp;самом деле живётся с&nbsp;питомцем, без глянца</p></div></div>
+          <div class="panel panel--glass" style="--t: 255, 110, 145"><img class="sticker" src="../images/stickers/frog.svg" alt="" /><div><h3>Сравниваем виды</h3><p class="mt muted">Помогаем выбрать животное до&nbsp;покупки, а&nbsp;не&nbsp;после</p></div></div>
+        </div>
+      </section>
+
+      <section class="section wrap">
+        <h2 class="qa__q">-Знакомьтесь: сахарный поссум!</h2>
+        <div class="drawer">
+          <article class="pcard open" style="--t: 143, 180, 232">
+            <button class="pcard__toggle" type="button" aria-expanded="true"><span class="pcard__pic" style="width: 56px; padding: 3px; transform: rotate(-4deg)"><img src="../images/species/sugar-glider.jpg" alt="" /></span><span><h3>Сахарный поссум</h3><span class="latin">petaurus breviceps</span></span><span class="code">см-061</span><span class="pcard__arrow">+</span></button>
+            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
+              <div class="pcard__pic"><img src="../images/species/sugar-glider.jpg" alt="Сахарный поссум" loading="lazy" /></div>
+              <dl><dt>вид</dt><dd>сумчатое</dd><dt>родина</dt><dd>Австралия и&nbsp;Новая Гвинея</dd><dt>вес</dt><dd>100–160 г</dd><dt>активен</dt><dd>ночью</dd></dl>
+              <div class="pcard__note"><p class="prose">Первая статья уже вышла: поссум весит как одно яблоко и&nbsp;не&nbsp;выносит одиночества</p></div>
+            </div></div></div>
+          </article>
+        </div>
+        <div class="actions"><a class="btn btn--pink" href="articles/saharnyy-possum.html">читать статью</a></div>
+      </section>
+
+      <section class="section--pink">
+        <div class="wrap center">
+          <h2 class="title" style="max-width: 12ch; margin: 0 auto">-Есть история про своего экзота?</h2>
+          <p class="mt" style="max-width: 480px; margin-inline: auto; font-size: 21px">Расскажите, как живёте со&nbsp;своим питомцем&nbsp;— мы прочитаем каждую историю и&nbsp;заведём на&nbsp;неё карточку</p>
+          <div class="actions"><a class="btn btn--dark" href="https://t.me/yashrc_media" target="_blank" rel="noopener">написать нам</a></div>
+        </div>
+      </section>
+    </main>
+    <footer class="O_footer">
+      <div class="W_footer__top">
+        <nav class="C_footer__nav" aria-label="Разделы">
+          <a class="A_footer__link" href="../index.html">главная</a>
+          <a class="A_footer__link" href="../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
+          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
+          <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
+          <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>
         </nav>
-      </footer>
-
-      <div class="socials">
-        <p class="socials__text">А&nbsp;пока следите за нами в&nbsp;социальных сетях</p>
-        <div class="socials__links">
-          <a class="button" href="https://t.me/yashrc_media" target="_blank">telegram</a>
-          <a class="button" href="https://www.instagram.com/yashrc_media" target="_blank">instagram*</a>
+        <div class="C_footer__nav">
+          <a class="A_footer__link" href="https://t.me/yashrc_media" target="_blank" rel="noopener">telegram ↗</a>
+          <a class="A_footer__link" href="https://www.instagram.com/yashrc_media" target="_blank" rel="noopener">instagram* ↗</a>
+          <a class="A_footer__link" href="#top">наверх ↑</a>
         </div>
-        <a class="socials__nick" href="https://t.me/yashrc_media" target="_blank">@yashrc_media</a>
-        <p class="note socials__note">*Instagram запрещен в&nbsp;РФ</p>
       </div>
-    </div>
+      <a class="A_footer__word A_logo" href="../index.html" aria-label="на главную"><span class="Q_logo__word"><span class="A_footer__letter" style="--i: 0">я</span><span class="A_footer__letter" style="--i: 1">щ</span><span class="A_footer__letter" style="--i: 2">р</span><span class="A_footer__letter" style="--i: 3">ц</span></span><i class="Q_logo__mark"></i></a>
+      <div class="M_footer__bottom">
+        <span>@yashrc_media</span>
+        <span>*Instagram запрещён в&nbsp;РФ</span>
+      </div>
+    </footer>
+    <script type="module" src="../javascripts/exo.js"></script>
+    <script type="module" src="../javascripts/motion.js"></script>
   </body>
 </html>

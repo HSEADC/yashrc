@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Чек-листы — Ящрц</title>
+    <meta name="description" content="Ящрц — медиа об экзотических животных для тех, кто только начинает. Картотека видов: каждый вид — карточка" />
+    <meta name="theme-color" content="#1e1e21" />
+    <link rel="stylesheet" href="../stylesheets/exo.css" />
+    <link rel="stylesheet" href="../stylesheets/motion.css" />
+    <link rel="stylesheet" href="../stylesheets/footer.css" />
+    <link rel="icon" href="../images/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
+  </head>
+  <body id="top">
+    <input class="menu-toggle" type="checkbox" id="menu" />
+
+    <header class="header">
+      <a href="../index.html" aria-label="ящрц — на главную"><span class="logo" aria-label="ящрц!">ящрц<i class="logo__bm"></i></span></a>
+      <nav class="header__nav" aria-label="Разделы">
+        <a href="../pages/articles.html">статьи</a>
+        <a href="../pages/dictionary.html">справочник</a>
+        <a href="../pages/test.html">тест</a>
+        <a href="../pages/checklists.html" aria-current="page">чек-листы</a>
+        <a href="../pages/about.html">о&nbsp;нас</a>
+      </nav>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+      <label class="header__burger" for="menu" aria-label="Открыть меню"><span></span><span></span><span></span></label>
+    </header>
+
+    <nav class="menu" aria-label="Меню">
+      <a href="../index.html">главная</a>
+      <a href="../pages/articles.html">статьи</a>
+      <a href="../pages/dictionary.html">справочник</a>
+      <a href="../pages/test.html">тест</a>
+      <a href="../pages/checklists.html">чек-листы</a>
+      <a href="../pages/about.html">о&nbsp;нас</a>
+      <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
+    </nav>
+
+    <main>
+      <section class="page-head wrap">
+        <div class="crumbs"><a class="chip" href="../index.html">главная</a><span class="chip">чек-листы</span></div>
+        <h1 class="page-title">Чек-листы <em>на&nbsp;каждый день</em></h1>
+        <p class="lead">Отмечайте пункты прямо здесь: мы запомним, что уже сделано. Как формуляр в&nbsp;библиотеке, только для питомца</p>
+      </section>
+      <section class="section wrap" style="padding-top: 90px">
+        <div class="checklists" style="grid-template-columns: repeat(2, 1fr); row-gap: 70px">
+          <article class="cl" id="do-pokupki"><span class="cl__tab" style="--tc: #4e6b4a; ">6 пунктов</span><img class="sticker" src="../images/stickers/lizard.svg" alt="" />
+            <div class="cl__head"><h3>До покупки</h3><span class="code">формуляр</span></div>
+            <ul><li data-id="do-pokupki-0">Прочитать карточку вида в&nbsp;справочнике</li><li data-id="do-pokupki-1">Узнать, сколько он живёт, и&nbsp;честно прикинуть</li><li data-id="do-pokupki-2">Найти ветеринара, который лечит экзотов</li><li data-id="do-pokupki-3">Посчитать бюджет на&nbsp;год: корм, лампы, врач</li><li data-id="do-pokupki-4">Собрать террариум заранее и&nbsp;прогреть его</li><li data-id="do-pokupki-5">Спросить у&nbsp;продавца возраст и&nbsp;чем кормили</li></ul>
+            <span class="stamp">готово?</span>
+          </article>
+          <article class="cl" id="pervyy-den"><span class="cl__tab" style="--tc: #ff4d77; ">5 пунктов</span><img class="sticker" src="../images/stickers/turtle.svg" alt="" />
+            <div class="cl__head"><h3>Первый день дома</h3><span class="code">формуляр</span></div>
+            <ul><li data-id="pervyy-den-0">Проверить температуру и&nbsp;влажность</li><li data-id="pervyy-den-1">Поставить поилку и&nbsp;укрытие</li><li data-id="pervyy-den-2">Не&nbsp;брать на&nbsp;руки первые дни</li><li data-id="pervyy-den-3">Выключить яркий свет к&nbsp;вечеру</li><li data-id="pervyy-den-4">Записать вес в&nbsp;формуляр питомца</li></ul>
+            <span class="stamp">готово?</span>
+          </article>
+          <article class="cl" id="kazhduyu-nedelyu"><span class="cl__tab" style="--tc: #b9a6f5; color:#1e1e21">5 пунктов</span><img class="sticker" src="../images/stickers/spray.svg" alt="" />
+            <div class="cl__head"><h3>Каждую неделю</h3><span class="code">формуляр</span></div>
+            <ul><li data-id="kazhduyu-nedelyu-0">Взвесить и&nbsp;записать вес</li><li data-id="kazhduyu-nedelyu-1">Убрать террариум и&nbsp;сменить воду</li><li data-id="kazhduyu-nedelyu-2">Проверить лампы и&nbsp;термометр</li><li data-id="kazhduyu-nedelyu-3">Отметить кормления</li><li data-id="kazhduyu-nedelyu-4">Посмотреть на&nbsp;кожу, глаза и&nbsp;линьку</li></ul>
+            <span class="stamp">готово?</span>
+          </article>
+          <article class="cl" id="k-veterinaru"><span class="cl__tab" style="--tc: #e0784a; ">4 пункта</span><img class="sticker" src="../images/stickers/frog.svg" alt="" />
+            <div class="cl__head"><h3>К ветеринару</h3><span class="code">формуляр</span></div>
+            <ul><li data-id="k-veterinaru-0">Переноска с&nbsp;тёплой подложкой</li><li data-id="k-veterinaru-1">Формуляр: вес и&nbsp;кормления за&nbsp;месяц</li><li data-id="k-veterinaru-2">Фото террариума и&nbsp;ламп</li><li data-id="k-veterinaru-3">Список вопросов врачу</li></ul>
+            <span class="stamp">готово?</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wrap" id="abonement">
+        <div class="abonement">
+          <div>
+            <h2 class="title">Новые списки&nbsp;— на&nbsp;почту</h2>
+            <p class="aside mt">Пришлём чек-лист, когда выйдет новый. Например, «перед отпуском»</p>
+          </div>
+          <div class="libstack"><div class="ticket">
+            <img class="sticker" src="../images/stickers/lizard.svg" alt="" />
+            <div class="ticket__head"><b>читательский билет</b><span class="code">№&nbsp;0001</span></div>
+            <form id="my-form" class="form">
+              <label for="email">почта читателя</label>
+              <input class="form__field" type="email" id="email" name="email" placeholder="you@mail.ru" required data-fs-field />
+              <span class="form__note" data-fs-error="email"></span>
+              <button class="btn btn--dark" type="submit" data-fs-submit-btn>выдать абонемент</button>
+              <p class="form__note" data-fs-success></p>
+              <p class="form__note" data-fs-error></p>
+            </form>
+          </div></div>
+        </div>
+      </section>
+    </main>
+    <footer class="O_footer">
+      <div class="W_footer__top">
+        <nav class="C_footer__nav" aria-label="Разделы">
+          <a class="A_footer__link" href="../index.html">главная</a>
+          <a class="A_footer__link" href="../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
+          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
+          <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
+          <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>
+        </nav>
+        <div class="C_footer__nav">
+          <a class="A_footer__link" href="https://t.me/yashrc_media" target="_blank" rel="noopener">telegram ↗</a>
+          <a class="A_footer__link" href="https://www.instagram.com/yashrc_media" target="_blank" rel="noopener">instagram* ↗</a>
+          <a class="A_footer__link" href="#top">наверх ↑</a>
+        </div>
+      </div>
+      <a class="A_footer__word A_logo" href="../index.html" aria-label="на главную"><span class="Q_logo__word"><span class="A_footer__letter" style="--i: 0">я</span><span class="A_footer__letter" style="--i: 1">щ</span><span class="A_footer__letter" style="--i: 2">р</span><span class="A_footer__letter" style="--i: 3">ц</span></span><i class="Q_logo__mark"></i></a>
+      <div class="M_footer__bottom">
+        <span>@yashrc_media</span>
+        <span>*Instagram запрещён в&nbsp;РФ</span>
+      </div>
+    </footer>
+    <script type="module" src="../javascripts/exo.js"></script>
+    <script type="module" src="../javascripts/motion.js"></script>
+    <script>
+      window.formspree =
+        window.formspree ||
+        function () {
+          ;(formspree.q = formspree.q || []).push(arguments)
+        }
+      formspree('initForm', { formElement: '#my-form', formId: 'mbglqzwl' })
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+  </body>
+</html>

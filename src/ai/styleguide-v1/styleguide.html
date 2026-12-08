@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Стайлгайд — ящрц</title>
+    <meta name="description" content="Стайлгайд медиа «ящрц»: константы, переменные и компоненты по методологии UDF" />
+    <meta name="theme-color" content="#1e1e21" />
+    <link rel="stylesheet" href="../stylesheets/main.css" />
+    <link rel="stylesheet" href="../stylesheets/styleguide.css" />
+    <link rel="icon" href="../images/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  </head>
+  <body id="top" class="styleguide">
+    <div class="Q_dots" aria-hidden="true"></div>
+    <div class="Q_scroll-progress" aria-hidden="true"></div>
+    <div class="A_cursor" aria-hidden="true"><span class="Q_cursor__label"></span></div>
+    <input class="Q_menu-toggle" type="checkbox" id="menu" hidden />
+
+    <header class="O_header" data-header>
+      <a class="A_logo" href="../index.html" aria-label="ящрц — на главную"><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></a>
+      <nav class="C_nav" aria-label="Разделы">
+        <a class="A_nav__link" href="../pages/articles.html" data-magnet>статьи</a>
+        <a class="A_nav__link" href="../pages/dictionary.html" data-magnet>справочник</a>
+        <a class="A_nav__link" href="../pages/test.html" data-magnet>тест</a>
+        <a class="A_nav__link" href="../pages/checklists.html" data-magnet>чек-листы</a>
+        <a class="A_nav__link" href="../pages/about.html" data-magnet>о&nbsp;нас</a>
+      </nav>
+      <a class="A_button A_button--pink A_button--small" href="../index.html#abonement" data-magnet>подписаться <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
+      <label class="A_burger" for="menu" aria-label="Открыть меню"><span class="Q_burger__line"></span><span class="Q_burger__line"></span><span class="Q_burger__line"></span></label>
+    </header>
+
+    <nav class="O_menu" aria-label="Меню">
+      <a class="A_menu__link" href="../index.html" style="--i: 0">главная</a>
+      <a class="A_menu__link" href="../pages/articles.html" style="--i: 1">статьи</a>
+      <a class="A_menu__link" href="../pages/dictionary.html" style="--i: 2">справочник</a>
+      <a class="A_menu__link" href="../pages/test.html" style="--i: 3">тест</a>
+      <a class="A_menu__link" href="../pages/checklists.html" style="--i: 4">чек-листы</a>
+      <a class="A_menu__link" href="../pages/about.html" style="--i: 5">о&nbsp;нас</a>
+      <a class="A_button A_button--pink" href="../index.html#abonement">подписаться <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
+    </nav>
+
+    <main>
+      <section class="O_sg-hero W_container">
+        <span class="A_chip">правила картотеки · методология UDF</span>
+        <h1 class="A_hero__title"><span class="Q_word" style="--i: 0">Стайлгайд</span> <span class="Q_pill" style="--i: 1"><img src="../images/art-07.jpg" alt="" /></span> <em><span class="Q_word" style="--i: 2">ящрц</span></em></h1>
+        <p class="A_lead">Из&nbsp;чего собраны страницы медиа и&nbsp;как называются их&nbsp;части: от&nbsp;кварка-закладки до&nbsp;доски с&nbsp;карточками видов. Всё на&nbsp;этой странице&nbsp;— живые компоненты главной: их&nbsp;можно трогать.</p>
+        <div class="W_actions">
+          <button class="A_button A_button--pink" type="button" data-xray data-magnet>включить рентген UDF <span class="Q_button__arrow" aria-hidden="true">↗</span></button>
+          <a class="A_button A_button--ghost" href="../index.html" data-magnet>на главную <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="C_sg-legend" aria-label="Уровни UDF">
+          <span class="A_sg-level" style="--lc: #d2f58a">Q_ кварк</span><span class="A_sg-level" style="--lc: #8fb4e8">A_ атом</span><span class="A_sg-level" style="--lc: #b9a6f5">M_ молекула</span><span class="A_sg-level" style="--lc: #ff4d77">O_ организм</span><span class="A_sg-level" style="--lc: #e0784a">S_ суперорганизм</span><span class="A_sg-level" style="--lc: #f7f2f3">W_ обёртка</span><span class="A_sg-level" style="--lc: #8ea38a">C_ коллекция</span>
+        </div>
+      </section>
+
+      <div class="W_sg-layout W_container">
+        <nav class="C_sg-nav" aria-label="Разделы стайлгайда">
+          <a class="A_sg-nav__link" href="#pravila">правила</a>
+          <a class="A_sg-nav__link" href="#konstanty">константы</a>
+          <a class="A_sg-nav__link" href="#peremennye">переменные</a>
+          <a class="A_sg-nav__link" href="#kvarki">кварки · Q_</a>
+          <a class="A_sg-nav__link" href="#atomy">атомы · A_</a>
+          <a class="A_sg-nav__link" href="#molekuly">молекулы · M_</a>
+          <a class="A_sg-nav__link" href="#organizmy">организмы · O_</a>
+          <a class="A_sg-nav__link" href="#superorganizmy">суперорганизмы · S_</a>
+          <a class="A_sg-nav__link" href="#obertki">обёртки · W_</a>
+          <a class="A_sg-nav__link" href="#kollekcii">коллекции · C_</a>
+          <a class="A_sg-nav__link" href="#dvizhenie">движение</a>
+        </nav>
+        <div class="W_sg-content">
+      <section class="O_sg-section" id="pravila" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">00</span>
+          <h2 class="A_title">Правила</h2>
+          <span class="A_sg-prefix">голос</span>
+          <p class="A_note">Пять договорённостей, на&nbsp;которых держится вся картотека</p>
+        </header>
+        <div class="C_sg-rules">
+          <div class="M_sg-rule" data-reveal style="--i: 0"><span class="Q_bookmark Q_bookmark--lime"></span><h3 class="A_sg-motion__title">пишем строчными</h3><p class="A_sg-small">меню, кнопки, подписи и&nbsp;чипы — без капса. С&nbsp;большой буквы только заголовки и&nbsp;названия видов</p></div>
+          <div class="M_sg-rule" data-reveal style="--i: 1"><span class="Q_bookmark Q_bookmark--lav"></span><h3 class="A_sg-motion__title">не рвём слова</h3><p class="A_sg-small">неразрывные пробелы после предлогов и&nbsp;перед тире: «в&amp;nbsp;картотеке»</p></div>
+          <div class="M_sg-rule" data-reveal style="--i: 2"><span class="Q_bookmark Q_bookmark--blue"></span><h3 class="A_sg-motion__title">закладка = важное</h3><p class="A_sg-small">после заголовка секции, на&nbsp;карточке, в&nbsp;логотипе. Одна закладка на&nbsp;блок</p></div>
+          <div class="M_sg-rule" data-reveal style="--i: 3"><span class="Q_bookmark Q_bookmark--sage"></span><h3 class="A_sg-motion__title">у каждого вида свой цвет</h3><p class="A_sg-small">ящерицы — шалфей, змеи — лаванда, амфибии — оранжевый, черепахи — розовый, сумчатые — голубой</p></div>
+          <div class="M_sg-rule" data-reveal style="--i: 4"><span class="Q_bookmark Q_bookmark--lime"></span><h3 class="A_sg-motion__title">один уровень — один префикс</h3><p class="A_sg-small">Q_, A_, M_, O_, S_, W_, C_ и&nbsp;блок__элемент--модификатор. Модификатор никогда не&nbsp;живёт без основного класса</p></div>
+        </div>
+      </section>
+      <section class="O_sg-section" id="konstanty" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">01</span>
+          <h2 class="A_title">Константы</h2>
+          <span class="A_sg-prefix">const</span>
+          <p class="A_note">Постоянные свойства айдентики: шрифт, цвета разделов, брейкпоинты, радиусы и&nbsp;форма закладки. Не&nbsp;меняются ни&nbsp;на&nbsp;одном экране.</p>
+        </header>
+        <div class="C_sg-demos">
+          <div class="M_sg-demo M_sg-demo--wide"><div class="C_sg-swatches">
+            <button class="M_sg-swatch" type="button" style="--sw: #1e1e21" data-copy="#1e1e21"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-graphite</span><span class="A_sg-swatch__hex">#1e1e21 · фон сайта</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #27272b" data-copy="#27272b"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-graphite-2</span><span class="A_sg-swatch__hex">#27272b · карточки на тёмном</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #f7f2f3" data-copy="#f7f2f3"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-ink</span><span class="A_sg-swatch__hex">#f7f2f3 · текст</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #f4ecee" data-copy="#f4ecee"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-paper</span><span class="A_sg-swatch__hex">#f4ecee · бумага: светлые секции, чек-листы</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #ff4d77" data-copy="#ff4d77"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-pink</span><span class="A_sg-swatch__hex">#ff4d77 · главный акцент, закладки</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #f0a8c4" data-copy="#f0a8c4"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-blush</span><span class="A_sg-swatch__hex">#f0a8c4 · выделение в заголовке</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #b9a6f5" data-copy="#b9a6f5"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-lav</span><span class="A_sg-swatch__hex">#b9a6f5 · змеи, стекло</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #4e6b4a" data-copy="#4e6b4a"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-sage</span><span class="A_sg-swatch__hex">#4e6b4a · ящерицы</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #e0784a" data-copy="#e0784a"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-orange</span><span class="A_sg-swatch__hex">#e0784a · амфибии</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #8fb4e8" data-copy="#8fb4e8"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-blue</span><span class="A_sg-swatch__hex">#8fb4e8 · сумчатые</span></button>
+            <button class="M_sg-swatch" type="button" style="--sw: #d2f58a" data-copy="#d2f58a"><span class="Q_sg-swatch__chip"></span><span class="A_sg-swatch__name">--c-lime</span><span class="A_sg-swatch__hex">#d2f58a · закладка билета, фокус</span></button>
+          </div><p class="W_sg-demo__caption"><span class="A_sg-note">нажмите на цвет — hex скопируется</span></p></div>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage W_sg-demo__stage--col">
+              <p class="A_sg-big">Аа Яя 0123</p>
+              <p class="A_sg-small">YFF Zusker VF, ширина 75% (condensed). Заголовки 400, текст 300. Только строчные в&nbsp;навигации и&nbsp;кнопках, без капса.</p>
+            </div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="--font">--font</button><span class="A_sg-note">шрифт айдентики</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage W_sg-demo__stage--col">
+              <div class="C_sg-bp"><span style="--w: 100%">1440 · десктоп</span><span style="--w: 71%">1024 · планшет</span><span style="--w: 44%">640 · телефон</span><span style="--w: 27%">390 · макет</span></div>
+            </div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="@media">@media</button><span class="A_sg-note">брейкпоинты</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><div class="C_sg-radii"><i style="--r: 12px"></i><i style="--r: 22px"></i><i style="--r: 30px"></i><i style="--r: 99px"></i></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="--r-s / --r-m / --r-l / --r-pill">--r-s / --r-m / --r-l / --r-pill</button><span class="A_sg-note">12 · 22 · 30 · 99</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><span class="Q_sg-bookmark-big"></span><span class="A_logo A_sg-logo-big"><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></span></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="--bookmark">--bookmark</button><span class="A_sg-note">закладка с вырезом-галочкой: знак логотипа и метка «важное»</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="O_sg-section" id="peremennye" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">02</span>
+          <h2 class="A_title">Переменные</h2>
+          <span class="A_sg-prefix">var</span>
+          <p class="A_note">Меняются вместе с&nbsp;экраном: кегли, поля, отступы секций, высота кнопки. Десктоп 1440 → телефон 390.</p>
+        </header>
+        <div class="C_sg-demos">
+          <div class="M_sg-demo M_sg-demo--wide"><div class="C_sg-types">
+            <div class="M_sg-type"><span class="A_sg-type__token">--fs-hero<br /><small>144 → 54px · A_hero__title</small></span><span class="A_sg-type__sample" style="font-size: var(--fs-hero)">Картотека</span></div>
+            <div class="M_sg-type"><span class="A_sg-type__token">--fs-h2<br /><small>92 → 48px · A_title</small></span><span class="A_sg-type__sample" style="font-size: var(--fs-h2)">Кого завести?</span></div>
+            <div class="M_sg-type"><span class="A_sg-type__token">--fs-h3<br /><small>38 → 28px · A_article-card__title</small></span><span class="A_sg-type__sample" style="font-size: var(--fs-h3)">Ящерицы: с&nbsp;кого начать</span></div>
+            <div class="M_sg-type"><span class="A_sg-type__token">--fs-lead<br /><small>21 → 18px · A_lead</small></span><span class="A_sg-type__sample" style="font-size: var(--fs-lead)">Каждый вид&nbsp;— карточка в&nbsp;картотеке</span></div>
+            <div class="M_sg-type"><span class="A_sg-type__token">--fs-body<br /><small>20 → 17px · текст</small></span><span class="A_sg-type__sample" style="font-size: var(--fs-body)">Самый частый первый экзот: тихий и&nbsp;живёт в&nbsp;небольшом террариуме</span></div>
+            <div class="M_sg-type"><span class="A_sg-type__token">--fs-small<br /><small>15px · A_code, A_chip</small></span><span class="A_sg-type__sample" style="font-size: var(--fs-small)">ящ-01 · 2 карточки</span></div>
+          </div><p class="W_sg-demo__caption"><span class="A_sg-note">кегли заданы через clamp(): между 390 и&nbsp;1440 меняются плавно. Потяните окно&nbsp;— увидите</span></p></div>
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage W_sg-demo__stage--col">
+              <div class="C_sg-space"><span style="--v: var(--side)">--side · поля страницы 56 → 16</span><span style="--v: var(--gap)">--gap · между карточками 22</span><span style="--v: var(--btn-h)">--btn-h · высота кнопки 54 → 50</span><span style="--v: calc(var(--section) / 1.5)">--section · отступ секций 150 → 84</span></div>
+            </div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="--side · --gap · --btn-h · --section">--side · --gap · --btn-h · --section</button><span class="A_sg-note">отступы</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="O_sg-section" id="kvarki" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">03</span>
+          <h2 class="A_title">Кварки</h2>
+          <span class="A_sg-prefix">Q_</span>
+          <p class="A_note">Мельчайшие детали, которые сами по&nbsp;себе не&nbsp;живут: знак логотипа, закладки, стикеры, фото-таблетка, деление прогресса.</p>
+        </header>
+        <div class="C_sg-demos">
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage"><div class="C_sg-row"><img class="Q_sticker" src="../images/stickers/lizard.svg" alt="" /><img class="Q_sticker" src="../images/stickers/snake.svg" alt="" /><img class="Q_sticker" src="../images/stickers/frog.svg" alt="" /><img class="Q_sticker" src="../images/stickers/turtle.svg" alt="" /><img class="Q_sticker" src="../images/stickers/spider.svg" alt="" /><img class="Q_sticker" src="../images/stickers/spray.svg" alt="" /></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="Q_sticker">Q_sticker</button><span class="A_sg-note">стикеры видов: белая обводка и&nbsp;тень. На&nbsp;наведении крутятся</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><span class="A_logo A_sg-logo-big" style="color: var(--c-pink)"><i class="Q_logo__mark"></i></span></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="Q_logo__mark">Q_logo__mark</button><span class="A_sg-note">знак-закладка из логотипа</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><div class="C_sg-row"><span class="Q_sg-bm-wrap"><span class="Q_bookmark"></span></span><span class="Q_sg-bm-wrap"><span class="Q_bookmark Q_bookmark--lav"></span></span><span class="Q_sg-bm-wrap"><span class="Q_bookmark Q_bookmark--lime"></span></span><span class="Q_sg-bm-wrap"><span class="Q_bookmark Q_bookmark--blue"></span></span></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="Q_bookmark">Q_bookmark</button><span class="A_sg-note">--lav, --lime, --sage, --blue</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><span class="A_sg-big"><span class="Q_pill"><img src="../images/art-09.jpg" alt="" /></span></span></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="Q_pill">Q_pill</button><span class="A_sg-note">фото-таблетка в заголовке</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--pink">
+            <div class="W_sg-demo__stage"><div class="M_progress" style="width: 100%; margin: 0"><i class="Q_progress__bar Q_progress__bar--on"></i><i class="Q_progress__bar Q_progress__bar--on"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="Q_progress__bar">Q_progress__bar</button><span class="A_sg-note">--on — пройдено</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--pink">
+            <div class="W_sg-demo__stage"><div class="C_sg-row"><span class="Q_option__letter">а</span><span class="Q_option__letter">б</span><span class="Q_option__letter">в</span></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="Q_option__letter">Q_option__letter</button></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><span class="Q_checklist__tab" style="position: relative; top: 0; left: 0; --tc: #4e6b4a">6 пунктов</span></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="Q_checklist__tab">Q_checklist__tab</button><span class="A_sg-note">таб формуляра, цвет через --tc</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><span class="A_sg-big"><span class="Q_button__arrow">↗</span></span></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="Q_button__arrow">Q_button__arrow</button><span class="A_sg-note">стрелка поворачивается на&nbsp;45° при наведении на&nbsp;кнопку</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="O_sg-section" id="atomy" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">04</span>
+          <h2 class="A_title">Атомы</h2>
+          <span class="A_sg-prefix">A_</span>
+          <p class="A_note">Простейшие рабочие элементы: логотип, кнопки, ссылки, чип, штамп, заголовки, поле, вариант ответа, пункт чек-листа.</p>
+        </header>
+        <div class="C_sg-demos">
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><a class="A_logo A_sg-logo-big" href="#top"><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></a></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_logo">A_logo</button><span class="A_sg-note">наведите: закладка качнётся</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage"><div class="C_sg-row"><a class="A_button A_button--pink" href="#atomy" data-magnet>пройти тест <span class="Q_button__arrow" aria-hidden="true">↗</span></a><a class="A_button A_button--ghost" href="#atomy" data-magnet>все статьи <span class="Q_button__arrow" aria-hidden="true">↗</span></a><a class="A_button" href="#atomy" data-magnet>весь справочник <span class="Q_button__arrow" aria-hidden="true">↗</span></a><a class="A_button A_button--small A_button--pink" href="#atomy" data-magnet>подписаться <span class="Q_button__arrow" aria-hidden="true">↗</span></a></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_button / --pink / --ghost / --dark / --small">A_button / --pink / --ghost / --dark / --small</button><span class="A_sg-note">наведение: перелив градиента, кнопка тянется за курсором, клик — волна</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--pink">
+            <div class="W_sg-demo__stage"><a class="A_button A_button--dark" href="#atomy" data-magnet>пройти тест <span class="Q_button__arrow" aria-hidden="true">↗</span></a></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_button--dark">A_button--dark</button><span class="A_sg-note">на розовом фоне</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><nav class="C_nav"><a class="A_nav__link" href="#atomy">статьи</a><a class="A_nav__link" href="#atomy">справочник</a><a class="A_nav__link" href="#atomy">тест</a></nav></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_nav__link">A_nav__link</button><span class="A_sg-note">сверху выпадает закладка</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><div class="C_sg-row"><span class="A_chip">рептилии</span><span class="A_code">ящ-01</span><a class="A_stamp" href="#atomy">весь список</a></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_chip · A_code · A_stamp">A_chip · A_code · A_stamp</button></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><h3 class="A_title is-visible" style="font-size: 64px">Свежие статьи</h3></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_title">A_title</button><span class="A_sg-note">после заголовка всегда закладка</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><p class="A_lead">Каждый вид&nbsp;— карточка в&nbsp;картотеке: характер, уход и&nbsp;сколько живёт.</p></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_lead · A_note">A_lead · A_note</button></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--pink">
+            <div class="W_sg-demo__stage"><div class="C_options" style="margin: 0; width: 100%"><button class="A_option" type="button"><span class="Q_option__letter">а</span>минут десять</button><button class="A_option A_option--picked" type="button"><span class="Q_option__letter">б</span>около получаса (--picked)</button></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_option">A_option</button></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--paper">
+            <div class="W_sg-demo__stage"><ul class="C_checklist__items" style="width: 100%"><li class="A_checklist__item" data-sg-check><span>Поставить поилку и&nbsp;укрытие</span></li><li class="A_checklist__item A_checklist__item--done" data-sg-check><span>Проверить температуру (--done)</span></li></ul></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_checklist__item">A_checklist__item</button><span class="A_sg-note">нажмите&nbsp;— зачеркнётся</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--glass">
+            <div class="W_sg-demo__stage"><div style="width: 100%"><label class="A_form__label" for="sg-mail">почта читателя</label><input class="A_input" id="sg-mail" type="email" placeholder="you@mail.ru" /></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="A_input · A_form__label">A_input · A_form__label</button><span class="A_sg-note">в фокусе снизу бежит салатовая линия</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="O_sg-section" id="molekuly" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">05</span>
+          <h2 class="A_title">Молекулы</h2>
+          <span class="A_sg-prefix">M_</span>
+          <p class="A_note">Связка атомов с&nbsp;одним смыслом: папка раздела, карточка статьи, чек-лист, шапка секции, прогресс, форма.</p>
+        </header>
+        <div class="C_sg-demos">
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><a class="M_folder" href="../pages/dictionary.html" style="--t: 142, 163, 138; width: 300px" data-tilt><span class="Q_folder__back"></span><span class="Q_folder__photo"><img src="../images/art-09.jpg" alt="" /></span><span class="Q_folder__photo"><img src="../images/art-07.jpg" alt="" /></span><img class="Q_sticker" src="../images/stickers/lizard.svg" alt="" /><span class="W_folder__front"><span class="A_folder__title">Справочник</span><span class="A_folder__meta"><span>8 видов</span><span>↗</span></span></span></a></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="M_folder">M_folder</button><span class="A_sg-note">задник + два фото + стеклянная крышка + стикер. Наведите: фото разлетаются, по стеклу бежит блик</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><a class="M_article-card" href="../pages/articles/saharnyy-possum.html" style="width: 360px" data-tilt><span class="Q_bookmark"></span><div class="W_article-card__media"><img src="../images/art-02.jpg" alt="" /><span class="A_chip">млекопитающие</span></div><div class="W_article-card__body"><h3 class="A_article-card__title">Сахарный поссум: что нужно знать до&nbsp;покупки</h3><p class="A_article-card__text">Весит как одно яблоко, умеет планировать с&nbsp;дерева на&nbsp;дерево и&nbsp;не&nbsp;выносит одиночества</p><p class="M_article-card__foot"><span class="A_meta">8&nbsp;минут</span><span class="A_meta">взять почитать ↗</span></p></div></a></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="M_article-card">M_article-card</button><span class="A_sg-note">наклоняется за курсором, фото приближается, закладка растёт</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--tall">
+            <div class="W_sg-demo__stage"><article class="M_checklist" style="width: 360px" data-checklist><span class="Q_checklist__tab" style="--tc: #ff4d77">5 пунктов</span><span class="Q_bookmark Q_bookmark--lav"></span><img class="Q_sticker" src="../images/stickers/turtle.svg" alt="" /><div class="M_checklist__head"><h3 class="A_checklist__title">Первый день дома</h3><span class="A_code">формуляр</span></div><ul class="C_checklist__items"><li class="A_checklist__item" data-id="sg-0"><span>Проверить температуру и&nbsp;влажность</span></li><li class="A_checklist__item" data-id="sg-1"><span>Поставить поилку и&nbsp;укрытие</span></li><li class="A_checklist__item" data-id="sg-2"><span>Не&nbsp;брать на&nbsp;руки первые дни</span></li><li class="A_checklist__item" data-id="sg-3"><span>Выключить яркий свет к&nbsp;вечеру</span></li></ul><a class="A_stamp" href="../pages/checklists.html">весь список</a></article></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="M_checklist">M_checklist</button><span class="A_sg-note">отметьте все пункты&nbsp;— вылетят стикеры</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage"><div class="M_section-head" style="width: 100%; margin: 0"><h3 class="A_title is-visible" style="font-size: 56px">Чек-листы</h3><a class="A_button A_button--ghost" href="#molekuly">все чек-листы <span class="Q_button__arrow" aria-hidden="true">↗</span></a></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="M_section-head">M_section-head</button><span class="A_sg-note">заголовок секции и кнопка</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--pink">
+            <div class="W_sg-demo__stage"><div class="M_progress" style="width: 100%; margin: 0"><i class="Q_progress__bar Q_progress__bar--on"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="M_progress">M_progress</button><span class="A_sg-note">вопрос 1 из&nbsp;5</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--glass">
+            <div class="W_sg-demo__stage"><form class="M_form" style="margin: 0; width: 100%" onsubmit="return false"><label class="A_form__label" for="sg-mail2">почта читателя</label><input class="A_input" id="sg-mail2" type="email" placeholder="you@mail.ru" /><button class="A_button" type="submit">выдать абонемент <span class="Q_button__arrow" aria-hidden="true">↗</span></button></form></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="M_form">M_form</button></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="O_sg-section" id="organizmy" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">06</span>
+          <h2 class="A_title">Организмы</h2>
+          <span class="A_sg-prefix">O_</span>
+          <p class="A_note">Самостоятельные блоки страницы: карточка вида, карточка теста, читательский билет, бегущая строка, шапка и&nbsp;подвал.</p>
+        </header>
+        <div class="C_sg-demos">
+          <figure class="M_sg-demo M_sg-demo--paper">
+            <div class="W_sg-demo__stage"><div class="O_flip-card" style="--c: #4e6b4a; width: 280px" tabindex="0" role="button" aria-pressed="false" data-tilt-light><div class="W_flip-card__inner"><div class="M_flip-card__front"><div><p class="A_species__name">Ящерицы</p><p class="A_species__latin">леопардовый геккон</p></div><img class="Q_sticker" src="../images/stickers/lizard.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div><div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Леопардовый геккон</h3><span class="A_code">ящ-01</span></div><img class="Q_sticker" src="../images/stickers/lizard.svg" alt="" /></div><dl class="C_passport"><dt class="A_passport__term">живёт</dt><dd class="A_passport__value">20+ лет</dd><dt class="A_passport__term">активен</dt><dd class="A_passport__value">в&nbsp;сумерках и&nbsp;ночью</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">спокойный, подходит новичкам</dd></dl><a class="A_link" href="../pages/dictionary.html#lizards">весь паспорт ↗</a></div></div></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="O_flip-card">O_flip-card</button><span class="A_sg-note">нажмите&nbsp;— перевернётся паспортом. --dark для светлых цветов</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--pink">
+            <div class="W_sg-demo__stage"><div class="O_quiz-card" style="width: 100%" data-tilt><img class="Q_sticker" src="../images/stickers/frog.svg" alt="" /><div class="M_progress"><i class="Q_progress__bar Q_progress__bar--on"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i><i class="Q_progress__bar"></i></div><span class="A_code">вопрос 1 из&nbsp;5</span><h3 class="A_quiz__question">Сколько времени в&nbsp;день вы готовы уделять питомцу?</h3><div class="C_options"><button class="A_option" type="button"><span class="Q_option__letter">а</span>минут десять</button><button class="A_option" type="button"><span class="Q_option__letter">б</span>около получаса</button></div></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="O_quiz-card">O_quiz-card</button><span class="A_sg-note">стеклянная карточка теста</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage"><div class="W_ticket-stack" style="width: 100%"><span class="Q_stack-card" style="--sc: #b9a6f5; --sr: -8deg; --sx: -30px; --sy: 24px"></span><span class="Q_stack-card" style="--sc: #ff4d77; --sr: 6deg; --sx: 30px; --sy: -18px"></span><div class="O_ticket" data-tilt><img class="Q_sticker" src="../images/stickers/lizard.svg" alt="" /><span class="Q_bookmark"></span><div class="M_ticket__head"><b class="A_ticket__title">читательский билет</b><span class="A_code">№&nbsp;0001</span></div><form class="M_form" onsubmit="return false"><label class="A_form__label" for="sg-mail3">почта читателя</label><input class="A_input" id="sg-mail3" type="email" placeholder="you@mail.ru" /><button class="A_button" type="submit">выдать абонемент <span class="Q_button__arrow" aria-hidden="true">↗</span></button></form></div></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="O_ticket">O_ticket</button><span class="A_sg-note">читательский билет: стопка разлетается при наведении</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage"><div class="O_marquee" style="width: 100%; margin: 0"><div class="M_marquee__track"><span class="A_marquee__item">геккон живёт до&nbsp;20&nbsp;лет</span><span class="A_marquee__item">черепаха&nbsp;— больше 40</span><span class="A_marquee__item">аксолотль отращивает лапы</span><span class="A_marquee__item">поссум весит как яблоко</span><span class="A_marquee__item">геккон живёт до&nbsp;20&nbsp;лет</span><span class="A_marquee__item">черепаха&nbsp;— больше 40</span><span class="A_marquee__item">аксолотль отращивает лапы</span><span class="A_marquee__item">поссум весит как яблоко</span></div></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="O_marquee">O_marquee</button><span class="A_sg-note">бегущая строка ускоряется, когда листаете страницу</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage"><p class="A_sg-small">Шапка и&nbsp;подвал этой страницы&nbsp;— те&nbsp;же организмы, что на&nbsp;главной. Шапка прячется при прокрутке вниз и&nbsp;возвращается при прокрутке вверх.</p></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="O_header · O_footer">O_header · O_footer</button></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="O_sg-section" id="superorganizmy" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">07</span>
+          <h2 class="A_title">Суперорганизмы</h2>
+          <span class="A_sg-prefix">S_</span>
+          <p class="A_note">Организм из&nbsp;организмов: доска «Определи вид» собирает шапку доски и&nbsp;коллекцию карточек видов.</p>
+        </header>
+        <div class="C_sg-demos">
+          <figure class="M_sg-demo M_sg-demo--wide M_sg-demo--paper">
+            <div class="W_sg-demo__stage"><div class="S_picker" style="width: 100%"><div class="M_picker__head"><h3 class="A_picker__title">Определи вид</h3><a class="A_button A_button--small" href="../pages/dictionary.html">весь справочник <span class="Q_button__arrow" aria-hidden="true">↗</span></a></div><div class="C_species"><div class="O_flip-card" style="--c: #4e6b4a" tabindex="0" role="button" aria-pressed="false"><div class="W_flip-card__inner"><div class="M_flip-card__front"><div><p class="A_species__name">Ящерицы</p><p class="A_species__latin">леопардовый геккон</p></div><img class="Q_sticker" src="../images/stickers/lizard.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div><div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Леопардовый геккон</h3><span class="A_code">ящ-01</span></div></div><dl class="C_passport"><dt class="A_passport__term">живёт</dt><dd class="A_passport__value">20+ лет</dd><dt class="A_passport__term">активен</dt><dd class="A_passport__value">в&nbsp;сумерках и&nbsp;ночью</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">спокойный, подходит новичкам</dd></dl></div></div></div><div class="O_flip-card O_flip-card--dark" style="--c: #b9a6f5" tabindex="0" role="button" aria-pressed="false"><div class="W_flip-card__inner"><div class="M_flip-card__front"><div><p class="A_species__name">Змеи</p><p class="A_species__latin">маисовый полоз</p></div><img class="Q_sticker" src="../images/stickers/snake.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div><div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Маисовый полоз</h3><span class="A_code">зм-02</span></div></div><dl class="C_passport"><dt class="A_passport__term">живёт</dt><dd class="A_passport__value">15–20 лет</dd><dt class="A_passport__term">активен</dt><dd class="A_passport__value">в&nbsp;сумерках</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">неядовитый, спокойный</dd></dl></div></div></div><div class="O_flip-card" style="--c: #e0784a" tabindex="0" role="button" aria-pressed="false"><div class="W_flip-card__inner"><div class="M_flip-card__front"><div><p class="A_species__name">Амфибии</p><p class="A_species__latin">аксолотль</p></div><img class="Q_sticker" src="../images/stickers/frog.svg" alt="" /><span class="A_species__hint">открыть карточку</span></div><div class="M_flip-card__back"><div class="M_passport__head"><div><h3 class="A_passport__title">Аксолотль</h3><span class="A_code">ам-03</span></div></div><dl class="C_passport"><dt class="A_passport__term">живёт</dt><dd class="A_passport__value">10–15 лет</dd><dt class="A_passport__term">вода</dt><dd class="A_passport__value">прохладная</dd><dt class="A_passport__term">характер</dt><dd class="A_passport__value">умеет отращивать лапы</dd></dl></div></div></div></div></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="S_picker">S_picker</button><span class="A_sg-note">M_picker__head + C_species из&nbsp;O_flip-card. На&nbsp;главной&nbsp;— шесть видов</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="O_sg-section" id="obertki" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">08</span>
+          <h2 class="A_title">Обёртки</h2>
+          <span class="A_sg-prefix">W_</span>
+          <p class="A_note">Невидимые контейнеры: только раскладывают содержимое и&nbsp;ничего не&nbsp;рисуют. На&nbsp;этой странице обведены пунктиром.</p>
+        </header>
+        <div class="C_sg-demos">
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage"><div class="Q_sg-frame" style="width: 100%">ширина min(1328px, 100% − 2 × --side), по центру</div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="W_container">W_container</button></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><div class="W_actions Q_sg-outline" style="margin: 0"><a class="A_button A_button--pink" href="#obertki">пройти тест <span class="Q_button__arrow" aria-hidden="true">↗</span></a><a class="A_button A_button--ghost" href="#obertki">открыть справочник <span class="Q_button__arrow" aria-hidden="true">↗</span></a></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="W_actions">W_actions</button><span class="A_sg-note">ряд кнопок, --left прижимает влево</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><div class="W_split Q_sg-outline" style="width: 100%; gap: 16px"><div class="Q_sg-frame">текст</div><div class="Q_sg-frame">карточка</div></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="W_split">W_split</button><span class="A_sg-note">две колонки → одна на&nbsp;планшете</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><div class="Q_sg-frame" style="width: 100%">держит стопку Q_stack-card под O_ticket</div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="W_ticket-stack">W_ticket-stack</button></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><div class="Q_sg-frame" style="width: 100%">обёртки внутри компонентов: только раскладывают детали</div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="W_folder__front · W_article-card__media · W_flip-card__inner">W_folder__front · W_article-card__media · W_flip-card__inner</button></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="O_sg-section" id="kollekcii" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">09</span>
+          <h2 class="A_title">Коллекции</h2>
+          <span class="A_sg-prefix">C_</span>
+          <p class="A_note">Повторяющиеся одинаковые элементы: веер папок, сетки видов, статей и&nbsp;чек-листов, пункты меню, варианты ответа.</p>
+        </header>
+        <div class="C_sg-demos">
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage"><span class="Q_sg-mini" style="--t: 143, 180, 232">Статьи</span><span class="Q_sg-mini" style="--t: 142, 163, 138">Справочник</span><span class="Q_sg-mini" style="--t: 255, 110, 145">Тест: кто вам подходит?</span><span class="Q_sg-mini" style="--t: 185, 166, 245">Чек-листы</span><span class="Q_sg-mini" style="--t: 224, 120, 74">О&nbsp;нас</span></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="C_fan">C_fan</button><span class="A_sg-note">пять M_folder веером, на&nbsp;телефоне сетка 2 колонки</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><span class="Q_sg-mini Q_sg-mini--sq" style="background: #4e6b4a">Ящерицы</span><span class="Q_sg-mini Q_sg-mini--sq" style="background: #b9a6f5">Змеи</span><span class="Q_sg-mini Q_sg-mini--sq" style="background: #e0784a">Амфибии</span><span class="Q_sg-mini Q_sg-mini--sq" style="background: #ff4d77">Черепахи</span><span class="Q_sg-mini Q_sg-mini--sq" style="background: #f0a8c4">Пауки</span><span class="Q_sg-mini Q_sg-mini--sq" style="background: #8fb4e8">Сумчатые</span></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="C_species">C_species</button><span class="A_sg-note">O_flip-card в&nbsp;сетке 3 × 2</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo">
+            <div class="W_sg-demo__stage"><div class="C_sg-row"><span class="Q_sg-mini Q_sg-mini--tall">1.35fr</span><span class="Q_sg-mini Q_sg-mini--tall">1fr</span><span class="Q_sg-mini Q_sg-mini--tall">1fr</span></div></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="C_articles · C_checklists">C_articles · C_checklists</button><span class="A_sg-note">сетки карточек: 3 → 2 → 1 колонка</span></figcaption>
+          </figure>
+          <figure class="M_sg-demo M_sg-demo--wide">
+            <div class="W_sg-demo__stage"><p class="A_sg-small">Списки одинаковых атомов: пункты меню, разделы в&nbsp;подвале, варианты ответа, пункты чек-листа, строки паспорта.</p></div>
+            <figcaption class="W_sg-demo__caption"><button class="A_sg-name" type="button" data-copy="C_nav · C_footer__nav · C_options · C_checklist__items · C_passport">C_nav · C_footer__nav · C_options · C_checklist__items · C_passport</button></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="O_sg-section" id="dvizhenie" data-spy>
+        <header class="M_sg-section__head" data-reveal>
+          <span class="A_sg-index">10</span>
+          <h2 class="A_title">Движение</h2>
+          <span class="A_sg-prefix">motion</span>
+          <p class="A_note">Анимации выключаются, если в&nbsp;системе включено «уменьшить движение»</p>
+        </header>
+        <div class="C_sg-motion">
+          <div class="M_sg-motion" data-reveal style="--i: 0"><span class="A_sg-index">01</span><h3 class="A_sg-motion__title">появление</h3><button class="A_sg-name" type="button" data-copy="[data-reveal] → .is-visible">[data-reveal] → .is-visible</button><p class="A_sg-small">блоки выезжают снизу по очереди, когда доходят до экрана</p></div>
+          <div class="M_sg-motion" data-reveal style="--i: 1"><span class="A_sg-index">02</span><h3 class="A_sg-motion__title">заголовок</h3><button class="A_sg-name" type="button" data-copy="Q_word, Q_pill">Q_word, Q_pill</button><p class="A_sg-small">слова первого экрана поднимаются из размытия, фото-таблетки выпрыгивают</p></div>
+          <div class="M_sg-motion" data-reveal style="--i: 2"><span class="A_sg-index">03</span><h3 class="A_sg-motion__title">кнопки</h3><button class="A_sg-name" type="button" data-copy="A_button">A_button</button><p class="A_sg-small">перелив градиента, стрелка поворачивается, кнопка тянется за курсором, клик — волна</p></div>
+          <div class="M_sg-motion" data-reveal style="--i: 3"><span class="A_sg-index">04</span><h3 class="A_sg-motion__title">карточки</h3><button class="A_sg-name" type="button" data-copy="[data-tilt]">[data-tilt]</button><p class="A_sg-small">папки, статьи, тест и билет наклоняются за мышью, по стеклу бежит блик</p></div>
+          <div class="M_sg-motion" data-reveal style="--i: 4"><span class="A_sg-index">05</span><h3 class="A_sg-motion__title">курсор</h3><button class="A_sg-name" type="button" data-copy="A_cursor">A_cursor</button><p class="A_sg-small">розовая точка; над карточкой растёт и пишет, что будет: «читать», «перевернуть»</p></div>
+          <div class="M_sg-motion" data-reveal style="--i: 5"><span class="A_sg-index">06</span><h3 class="A_sg-motion__title">шапка</h3><button class="A_sg-name" type="button" data-copy="O_header--hidden">O_header--hidden</button><p class="A_sg-small">прячется при прокрутке вниз, возвращается вверх; справа растёт закладка-прогресс</p></div>
+          <div class="M_sg-motion" data-reveal style="--i: 6"><span class="A_sg-index">07</span><h3 class="A_sg-motion__title">чек-лист</h3><button class="A_sg-name" type="button" data-copy="M_checklist--done">M_checklist--done</button><p class="A_sg-small">пункт зачёркивается линией, весь список — штамп подпрыгивает, вылетают стикеры</p></div>
+          <div class="M_sg-motion" data-reveal style="--i: 7"><span class="A_sg-index">08</span><h3 class="A_sg-motion__title">подвал</h3><button class="A_sg-name" type="button" data-copy="A_footer__word">A_footer__word</button><p class="A_sg-small">буквы большого «ящрц» прыгают волной, закладка качается</p></div>
+        </div>
+      </section>
+        </div>
+      </div>
+    </main>
+    <div class="A_sg-toast" role="status" aria-live="polite"></div>
+
+    <footer class="O_footer">
+      <div class="W_footer__top">
+        <nav class="C_footer__nav" aria-label="Разделы">
+          <a class="A_footer__link" href="../index.html">главная</a>
+          <a class="A_footer__link" href="../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
+          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
+          <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
+          <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>
+        </nav>
+        <div class="C_footer__nav">
+          <a class="A_footer__link" href="https://t.me/yashrc_media" target="_blank" rel="noopener">telegram ↗</a>
+          <a class="A_footer__link" href="https://www.instagram.com/yashrc_media" target="_blank" rel="noopener">instagram* ↗</a>
+          <a class="A_footer__link" href="#top">наверх ↑</a>
+        </div>
+      </div>
+      <a class="A_footer__word A_logo" href="../index.html" aria-label="на главную"><span class="Q_logo__word"><span class="A_footer__letter" style="--i: 0">я</span><span class="A_footer__letter" style="--i: 1">щ</span><span class="A_footer__letter" style="--i: 2">р</span><span class="A_footer__letter" style="--i: 3">ц</span></span><i class="Q_logo__mark"></i></a>
+      <div class="M_footer__bottom">
+        <span>@yashrc_media</span>
+        <span>*Instagram запрещён в&nbsp;РФ</span>
+      </div>
+    </footer>
+
+    <script type="module" src="../javascripts/main.js"></script>
+    <script type="module" src="../javascripts/styleguide.js"></script>
+  </body>
+</html>
