@@ -304,3 +304,12 @@ input, textarea { cursor: text; }
 .tabs button:hover { transform: translateY(-4px); opacity: 0.85; }
 .tabs button[aria-pressed="true"] { opacity: 1; transform: translateY(-8px); }
 .m-empty { grid-column: 1 / -1; padding: 40px 0; text-align: center; color: var(--muted); font-size: 22px; }
+
+/* чек-листы: две колонки на десктопе, одна на телефоне */
+.checklists--two { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 640px) {
+  .checklists--two { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .cl::after { right: 100px; }
+}

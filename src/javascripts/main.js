@@ -284,7 +284,7 @@ if (!reduce) $$('.A_title, .A_picker__title, .A_sg-motion__title').forEach(split
 
 // ---------- Q_sticker: стикер можно утащить, он пружинит назад; двойной клик — всплеск ----------
 $$('.Q_sticker').forEach((s) => {
-  if (s.closest('a, button') || reduce) return
+  if (s.closest('a, button, .O_flip-card') || reduce) return
   s.classList.add('Q_sticker--drag')
   let sx = 0
   let sy = 0
