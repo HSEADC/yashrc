@@ -1,3 +1,4 @@
+@import "./navigation.css";
 /* ЯЩРЦ · подвал с главной для внутренних страниц (те же классы UDF, что в main.css) */
 .O_footer, .A_logo {
   --c-graphite: #1e1e21;
@@ -78,26 +79,12 @@
 .A_logo:hover .Q_logo__mark {
   transform: rotate(14deg);
 }
-.A_footer__link {
-  position: relative;
-  transition: color 0.25s;
-}
-.A_footer__link:hover {
-  color: var(--c-blush);
-}
-.A_footer__link--accent {
-  color: var(--c-lime);
-}
 .A_footer__word {
   display: flex;
   justify-content: center;
   margin-top: 30px;
   font-size: clamp(120px, 26vw, 400px);
-  color: rgba(247, 242, 243, 0.1);
-  transition: color 0.5s;
-}
-.A_footer__word:hover {
-  color: rgba(247, 242, 243, 0.22);
+  color: var(--c-pink);
 }
 .A_footer__letter {
   display: inline-block;
@@ -105,9 +92,6 @@
 }
 .A_footer__word:hover .A_footer__letter {
   transform: translateY(calc(var(--i) * -6px - 8px));
-}
-.A_footer__word:hover .A_footer__letter:nth-child(odd) {
-  color: rgba(240, 168, 196, 0.35);
 }
 .A_footer__word:hover .Q_logo__mark {
   animation: swing 1.2s var(--ease) infinite;
@@ -141,7 +125,7 @@
   font-weight: 400;
 }
 @media (max-width: 640px) {
-  .A_logo { font-size: 30px; }
+  .A_logo:not(.A_footer__word) { font-size: 30px; }
   .M_footer__bottom { flex-direction: column; }
 }
 @keyframes swing {

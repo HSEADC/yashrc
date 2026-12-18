@@ -9,19 +9,21 @@
     <link rel="stylesheet" href="../stylesheets/exo.css" />
     <link rel="stylesheet" href="../stylesheets/motion.css" />
     <link rel="stylesheet" href="../stylesheets/footer.css" />
+    <link rel="stylesheet" href="../stylesheets/care.css" />
     <link rel="icon" href="../images/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
   </head>
   <body id="top">
+    <a class="Q_scroll-progress" href="#top" aria-label="В начало страницы" title="Наверх"></a>
     <input class="menu-toggle" type="checkbox" id="menu" />
 
     <header class="header">
       <a href="../index.html" aria-label="ящрц — на главную"><span class="logo" aria-label="ящрц!">ящрц<i class="logo__bm"></i></span></a>
       <nav class="header__nav" aria-label="Разделы">
-        <a href="../pages/articles.html">статьи</a>
+        <a href="../pages/articles.html">медиа</a>
         <a href="../pages/dictionary.html">справочник</a>
-        <a href="../pages/test.html">тест</a>
+        <a href="../pages/test.html">тесты</a>
         <a href="../pages/checklists.html" aria-current="page">чек-листы</a>
         <a href="../pages/about.html">о&nbsp;нас</a>
       </nav>
@@ -31,9 +33,9 @@
 
     <nav class="menu" aria-label="Меню">
       <a href="../index.html">главная</a>
-      <a href="../pages/articles.html">статьи</a>
+      <a href="../pages/articles.html">медиа</a>
       <a href="../pages/dictionary.html">справочник</a>
-      <a href="../pages/test.html">тест</a>
+      <a href="../pages/test.html">тесты</a>
       <a href="../pages/checklists.html">чек-листы</a>
       <a href="../pages/about.html">о&nbsp;нас</a>
       <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
@@ -42,32 +44,85 @@
     <main>
       <section class="page-head wrap">
         <div class="crumbs"><a class="chip" href="../index.html">главная</a><span class="chip">чек-листы</span></div>
-        <h1 class="page-title">Чек-листы <em>на&nbsp;каждый день</em></h1>
-        <p class="lead">Отмечайте пункты прямо здесь: мы запомним, что уже сделано. Как формуляр в&nbsp;библиотеке, только для питомца</p>
+        <h1 class="page-title">Чек-листы <em>по видам</em></h1>
+        <p class="lead">Выберите питомца. Для каждого вида мы отдельно сохраняем отметки в этом браузере.</p>
       </section>
-      <section class="section wrap" style="padding-top: 90px">
-        <div class="checklists checklists--two" style="row-gap: 70px">
-          <article class="cl" id="do-pokupki"><span class="cl__tab" style="--tc: #4e6b4a; ">6 пунктов</span><img class="sticker" src="../images/stickers/lizard.svg" alt="" />
-            <div class="cl__head"><h3>До покупки</h3><span class="code">формуляр</span></div>
-            <ul><li data-id="do-pokupki-0">Прочитать карточку вида в&nbsp;справочнике</li><li data-id="do-pokupki-1">Узнать, сколько он живёт, и&nbsp;честно прикинуть</li><li data-id="do-pokupki-2">Найти ветеринара, который лечит экзотов</li><li data-id="do-pokupki-3">Посчитать бюджет на&nbsp;год: корм, лампы, врач</li><li data-id="do-pokupki-4">Собрать террариум заранее и&nbsp;прогреть его</li><li data-id="do-pokupki-5">Спросить у&nbsp;продавца возраст и&nbsp;чем кормили</li></ul>
-            <span class="stamp">готово?</span>
+      <section class="care wrap" aria-label="Чек-листы питомца">
+        <div class="care-picker">
+          <img src="../images/species/gecko.jpg" data-portrait="gecko" alt="" hidden />
+          <img src="../images/species/crested-gecko.jpg" data-portrait="crested-gecko" alt="" hidden />
+          <img src="../images/species/bearded-dragon.jpg" data-portrait="bearded-dragon" alt="" hidden />
+          <img src="../images/species/corn-snake.jpg" data-portrait="corn-snake" alt="" hidden />
+          <img src="../images/species/ball-python.jpg" data-portrait="ball-python" alt="" hidden />
+          <img src="../images/species/milk-snake.jpg" data-portrait="milk-snake" alt="" hidden />
+          <img src="../images/species/axolotl.jpg" data-portrait="axolotl" alt="" hidden />
+          <img src="../images/species/horned-frog.jpg" data-portrait="horned-frog" alt="" hidden />
+          <img src="../images/species/tortoise.jpg" data-portrait="tortoise" alt="" hidden />
+          <img src="../images/species/red-eared-slider.jpg" data-portrait="red-eared-slider" alt="" hidden />
+          <img src="../images/species/tarantula.jpg" data-portrait="tarantula" alt="" hidden />
+          <img src="../images/species/rose-tarantula.jpg" data-portrait="rose-tarantula" alt="" hidden />
+          <img src="../images/species/sugar-glider.jpg" data-portrait="sugar-glider" alt="" hidden />
+          <img src="../images/species/opossum.jpg" data-portrait="opossum" alt="" hidden />
+          <div>
+            <label for="pet">ваш питомец</label>
+            <select id="pet">
+            <optgroup label="Ящерицы">
+              <option value="gecko" data-color="sage">Леопардовый геккон</option>
+              <option value="crested-gecko" data-color="sage">Реснитчатый геккон</option>
+              <option value="bearded-dragon" data-color="sage">Бородатая агама</option>
+            </optgroup>
+            <optgroup label="Змеи">
+              <option value="corn-snake" data-color="lav">Маисовый полоз</option>
+              <option value="ball-python" data-color="lav">Королевский питон</option>
+              <option value="milk-snake" data-color="lav">Молочная змея</option>
+            </optgroup>
+            <optgroup label="Амфибии">
+              <option value="axolotl" data-color="orange">Аксолотль</option>
+              <option value="horned-frog" data-color="orange">Рогатка</option>
+            </optgroup>
+            <optgroup label="Черепахи">
+              <option value="tortoise" data-color="pink">Среднеазиатская черепаха</option>
+              <option value="red-eared-slider" data-color="pink">Красноухая черепаха</option>
+            </optgroup>
+            <optgroup label="Пауки">
+              <option value="tarantula" data-color="blush">Красноколенный птицеед</option>
+              <option value="rose-tarantula" data-color="blush">Чилийский розовый птицеед</option>
+            </optgroup>
+            <optgroup label="Сумчатые">
+              <option value="sugar-glider" data-color="blue">Сахарный поссум</option>
+              <option value="opossum" data-color="blue">Короткохвостый опоссум</option>
+            </optgroup>
+            </select>
+          </div>
+          <a class="species-list" id="passport" href="dictionary.html#gecko">паспорт вида ↗</a>
+        </div>
+        <div class="checklists checklists--two">
+          <article class="cl" id="do-pokupki">
+            <span class="cl__tab"></span>
+            <div class="cl__head"><h3>До покупки</h3></div>
+            <ul></ul>
+            <div class="cl__foot"><button type="button" class="clear-list">снять отметки</button><span class="stamp" role="status"></span></div>
           </article>
-          <article class="cl" id="pervyy-den"><span class="cl__tab" style="--tc: #ff4d77; ">5 пунктов</span><img class="sticker" src="../images/stickers/turtle.svg" alt="" />
-            <div class="cl__head"><h3>Первый день дома</h3><span class="code">формуляр</span></div>
-            <ul><li data-id="pervyy-den-0">Проверить температуру и&nbsp;влажность</li><li data-id="pervyy-den-1">Поставить поилку и&nbsp;укрытие</li><li data-id="pervyy-den-2">Не&nbsp;брать на&nbsp;руки первые дни</li><li data-id="pervyy-den-3">Выключить яркий свет к&nbsp;вечеру</li><li data-id="pervyy-den-4">Записать вес в&nbsp;формуляр питомца</li></ul>
-            <span class="stamp">готово?</span>
+          <article class="cl" id="pervyy-den">
+            <span class="cl__tab"></span>
+            <div class="cl__head"><h3>Первый день дома</h3></div>
+            <ul></ul>
+            <div class="cl__foot"><button type="button" class="clear-list">снять отметки</button><span class="stamp" role="status"></span></div>
           </article>
-          <article class="cl" id="kazhduyu-nedelyu"><span class="cl__tab" style="--tc: #b9a6f5; color:#1e1e21">5 пунктов</span><img class="sticker" src="../images/stickers/spray.svg" alt="" />
-            <div class="cl__head"><h3>Каждую неделю</h3><span class="code">формуляр</span></div>
-            <ul><li data-id="kazhduyu-nedelyu-0">Взвесить и&nbsp;записать вес</li><li data-id="kazhduyu-nedelyu-1">Убрать террариум и&nbsp;сменить воду</li><li data-id="kazhduyu-nedelyu-2">Проверить лампы и&nbsp;термометр</li><li data-id="kazhduyu-nedelyu-3">Отметить кормления</li><li data-id="kazhduyu-nedelyu-4">Посмотреть на&nbsp;кожу, глаза и&nbsp;линьку</li></ul>
-            <span class="stamp">готово?</span>
+          <article class="cl" id="kazhduyu-nedelyu">
+            <span class="cl__tab"></span>
+            <div class="cl__head"><h3>На этой неделе</h3></div>
+            <ul></ul>
+            <div class="cl__foot"><button type="button" class="clear-list">снять отметки</button><span class="stamp" role="status"></span></div>
           </article>
-          <article class="cl" id="k-veterinaru"><span class="cl__tab" style="--tc: #e0784a; ">4 пункта</span><img class="sticker" src="../images/stickers/frog.svg" alt="" />
-            <div class="cl__head"><h3>К ветеринару</h3><span class="code">формуляр</span></div>
-            <ul><li data-id="k-veterinaru-0">Переноска с&nbsp;тёплой подложкой</li><li data-id="k-veterinaru-1">Формуляр: вес и&nbsp;кормления за&nbsp;месяц</li><li data-id="k-veterinaru-2">Фото террариума и&nbsp;ламп</li><li data-id="k-veterinaru-3">Список вопросов врачу</li></ul>
-            <span class="stamp">готово?</span>
+          <article class="cl" id="k-veterinaru">
+            <span class="cl__tab"></span>
+            <div class="cl__head"><h3>К ветеринару</h3></div>
+            <ul></ul>
+            <div class="cl__foot"><button type="button" class="clear-list">снять отметки</button><span class="stamp" role="status"></span></div>
           </article>
         </div>
+        <p class="muted care-note">Списки помогают подготовиться к уходу. Режим кормления и условия содержания уточните у специалиста с учётом возраста и здоровья питомца.</p>
       </section>
 
       <section class="section wrap" id="abonement">
@@ -95,9 +150,9 @@
       <div class="W_footer__top">
         <nav class="C_footer__nav" aria-label="Разделы">
           <a class="A_footer__link" href="../index.html">главная</a>
-          <a class="A_footer__link" href="../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../pages/articles.html">медиа</a>
           <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
-          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/test.html">тесты</a>
           <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
           <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
           <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>
@@ -115,6 +170,7 @@
       </div>
     </footer>
     <script type="module" src="../javascripts/exo.js"></script>
+    <script type="module" src="../javascripts/checklists.js"></script>
     <script type="module" src="../javascripts/motion.js"></script>
     <script>
       window.formspree =

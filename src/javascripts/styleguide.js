@@ -31,7 +31,13 @@ const spy = new IntersectionObserver(
     if (!e.isIntersecting) return
     links.forEach((a) => a.classList.remove('A_sg-nav__link--active'))
     const a = links.get(e.target.id)
-    if (a) { a.classList.add('A_sg-nav__link--active'); a.scrollIntoView({ block: 'nearest', inline: 'center' }) }
+    if (a) {
+      a.classList.add('A_sg-nav__link--active')
+      const nav = a.parentElement
+      if (nav.scrollWidth > nav.clientWidth) {
+        nav.scrollLeft = a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2
+      }
+    }
   }),
   { rootMargin: '-35% 0px -60% 0px' }
 )
@@ -41,6 +47,7 @@ $$('[data-spy]').forEach((s) => spy.observe(s))
 const stage = $('[data-logo-stage]')
 $('[data-guides]')?.addEventListener('click', (e) => {
   const on = stage.classList.toggle('O_sg-logo-stage--guides')
+  e.currentTarget.setAttribute('aria-pressed', on)
   e.currentTarget.firstChild.textContent = on ? 'спрятать построение ' : 'показать построение '
 })
 

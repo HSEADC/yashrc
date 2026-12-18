@@ -12,17 +12,17 @@
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
   </head>
   <body id="top" class="styleguide">
+    <a class="Q_scroll-progress" href="#top" aria-label="В начало страницы" title="Наверх"></a>
     <div class="Q_dots" aria-hidden="true"></div>
-    <div class="Q_scroll-progress" aria-hidden="true"></div>
     <div class="A_cursor" aria-hidden="true"><span class="Q_cursor__label"></span></div>
     <input class="Q_menu-toggle" type="checkbox" id="menu" hidden />
 
     <header class="O_header" data-header>
       <a class="A_logo" href="../index.html" aria-label="ящрц — на главную"><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></a>
       <nav class="C_nav" aria-label="Разделы">
-        <a class="A_nav__link" href="../pages/articles.html" data-magnet>статьи</a>
+        <a class="A_nav__link" href="../pages/articles.html" data-magnet>медиа</a>
         <a class="A_nav__link" href="../pages/dictionary.html" data-magnet>справочник</a>
-        <a class="A_nav__link" href="../pages/test.html" data-magnet>тест</a>
+        <a class="A_nav__link" href="../pages/test.html" data-magnet>тесты</a>
         <a class="A_nav__link" href="../pages/checklists.html" data-magnet>чек-листы</a>
         <a class="A_nav__link" href="../pages/about.html" data-magnet>о&nbsp;нас</a>
       </nav>
@@ -32,9 +32,9 @@
 
     <nav class="O_menu" aria-label="Меню">
       <a class="A_menu__link" href="../index.html" style="--i: 0">главная</a>
-      <a class="A_menu__link" href="../pages/articles.html" style="--i: 1">статьи</a>
+      <a class="A_menu__link" href="../pages/articles.html" style="--i: 1">медиа</a>
       <a class="A_menu__link" href="../pages/dictionary.html" style="--i: 2">справочник</a>
-      <a class="A_menu__link" href="../pages/test.html" style="--i: 3">тест</a>
+      <a class="A_menu__link" href="../pages/test.html" style="--i: 3">тесты</a>
       <a class="A_menu__link" href="../pages/checklists.html" style="--i: 4">чек-листы</a>
       <a class="A_menu__link" href="../pages/about.html" style="--i: 5">о&nbsp;нас</a>
       <a class="A_button A_button--pink" href="../index.html#abonement">подписаться <span class="Q_button__arrow" aria-hidden="true">↗</span></a>
@@ -110,7 +110,7 @@
         </div>
         <div class="O_sg-metaphor" data-reveal>
           <div class="W_sg-metaphor__text">
-            <span class="A_code">конечная метафора</span>
+            <span class="A_code">наша метафора</span>
             <h3 class="A_sg-metaphor__title">Картотека видов</h3>
             <p class="A_lead">Как библиотека живой природы: каждый вид&nbsp;— карточка в&nbsp;каталоге, всё проверено и&nbsp;разложено по&nbsp;папкам</p>
             <ul class="C_sg-reasons">
@@ -133,17 +133,27 @@
           <p class="A_lead">Слово «ящрц» и&nbsp;закладка вместо восклицательного знака. Знак без слова живёт на&nbsp;маленьких форматах</p>
         </header>
         <div class="O_sg-logo-stage" data-reveal data-logo-stage>
-          <div class="W_sg-logo-stage__canvas"><span class="A_logo A_sg-logo-xl"><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></span><span class="Q_sg-guides" aria-hidden="true"><i class="Q_sg-guide Q_sg-guide--x"></i><i class="Q_sg-guide Q_sg-guide--base"></i><i class="Q_sg-guide Q_sg-guide--mark"></i><i class="Q_sg-field"></i></span></div>
+          <div class="W_sg-logo-stage__canvas">
+            <span class="A_logo A_sg-logo-xl">
+              <span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i>
+              <span class="Q_sg-guides" aria-hidden="true">
+                <i class="Q_sg-axis"></i><i class="Q_sg-field"></i>
+                <span class="Q_sg-unit">x</span>
+                <span class="Q_sg-measure"><i class="Q_logo__mark"></i><i class="Q_logo__mark"></i></span>
+                <span class="Q_sg-label">2x</span>
+              </span>
+            </span>
+          </div>
           <div class="W_sg-logo-stage__side">
             <p class="A_sg-rule__text">«!» стал закладкой: отмечаем нужную карточку в&nbsp;картотеке</p>
-            <p class="A_sg-small">Слово набрано YFF Zusker Condensed. Знак&nbsp;— закладка шириной 0,12 кегля с&nbsp;вырезом-галочкой в&nbsp;20% высоты и&nbsp;точка 60% её ширины. Знак всегда того же цвета, что и&nbsp;слово.</p>
-            <div class="W_actions W_actions--left"><button class="A_button A_button--ghost" type="button" data-guides>показать построение <span class="Q_button__arrow" aria-hidden="true">↗</span></button></div>
+            <p class="A_sg-small">Ширина закладки — один модуль (x). Отступ от&nbsp;логотипа со&nbsp;всех сторон — две ширины закладки (2x). На&nbsp;сетке они показаны розовым. Диаметр точки — 60% ширины закладки.</p>
+            <div class="W_actions W_actions--left"><button class="A_button A_button--ghost" type="button" data-guides aria-pressed="false">показать построение <span class="Q_button__arrow" aria-hidden="true">↗</span></button></div>
           </div>
         </div>
         <div class="C_sg-tiles">
           <figure class="M_sg-tile" data-reveal><div class="W_sg-tile__stage"><span class="A_logo "><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></span></div><figcaption><b>полный логотип</b>шапка сайта, обложки, подвал, соцсети</figcaption></figure>
           <figure class="M_sg-tile" data-reveal><div class="W_sg-tile__stage"><span class="A_logo A_sg-logo-mark"><i class="Q_logo__mark"></i></span></div><figcaption><b>знак отдельно</b>фавикон, аватар, метка на&nbsp;носителе</figcaption></figure>
-          <figure class="M_sg-tile" data-reveal><div class="W_sg-tile__stage W_sg-tile__stage--field"><span class="Q_sg-fieldbox"><span class="A_logo "><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></span></span></div><figcaption><b>охранное поле</b>вокруг логотипа&nbsp;— ширина двух закладок, внутрь не&nbsp;заходит ничего</figcaption></figure>
+          <figure class="M_sg-tile" data-reveal><div class="W_sg-tile__stage W_sg-tile__stage--field"><span class="Q_sg-fieldbox"><span class="A_logo "><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></span></span></div><figcaption><b>охранное поле</b>с каждой стороны оставляем 2x. Здесь не размещаем текст или графику</figcaption></figure>
         </div>
         <div class="C_sg-tiles">
           <figure class="M_sg-tile" data-reveal><div class="W_sg-tile__stage"><span class="A_logo "><span class="Q_logo__word">ящрц</span><i class="Q_logo__mark"></i></span></div><figcaption><b>молоко на&nbsp;графите</b>основной вариант</figcaption></figure>
@@ -167,13 +177,6 @@
           <p class="A_lead">Графит и&nbsp;бумага&nbsp;— как полки и&nbsp;карточки. Розовая закладка отмечает главное, а&nbsp;у&nbsp;каждого вида свой цвет</p>
         </header>
         <div class="C_sg-colors"><button class="M_sg-color" type="button" style="--sw: #1e1e21; --fg: #f7f2f3" data-copy="#1e1e21" data-reveal><b>графит</b><span>#1e1e21</span><small>фон сайта и&nbsp;носителей</small></button><button class="M_sg-color" type="button" style="--sw: #f4ecee; --fg: #1e1e21" data-copy="#f4ecee" data-reveal><b>бумага</b><span>#f4ecee</span><small>светлые секции, формуляры</small></button><button class="M_sg-color" type="button" style="--sw: #f7f2f3; --fg: #1e1e21" data-copy="#f7f2f3" data-reveal><b>молоко</b><span>#f7f2f3</span><small>текст на&nbsp;тёмном</small></button><button class="M_sg-color" type="button" style="--sw: #ff4d77; --fg: #f7f2f3" data-copy="#ff4d77" data-reveal><b>закладка</b><span>#ff4d77</span><small>акцент: кнопки, закладки, черепахи</small></button><button class="M_sg-color" type="button" style="--sw: #d2f58a; --fg: #1e1e21" data-copy="#d2f58a" data-reveal><b>лайм</b><span>#d2f58a</span><small>закладка билета, фокус</small></button><button class="M_sg-color" type="button" style="--sw: #4e6b4a; --fg: #f7f2f3" data-copy="#4e6b4a" data-reveal><b>шалфей</b><span>#4e6b4a</span><small>ящерицы</small></button><button class="M_sg-color" type="button" style="--sw: #b9a6f5; --fg: #1e1e21" data-copy="#b9a6f5" data-reveal><b>лаванда</b><span>#b9a6f5</span><small>змеи, стекло</small></button><button class="M_sg-color" type="button" style="--sw: #e0784a; --fg: #f7f2f3" data-copy="#e0784a" data-reveal><b>апельсин</b><span>#e0784a</span><small>амфибии</small></button><button class="M_sg-color" type="button" style="--sw: #f0a8c4; --fg: #1e1e21" data-copy="#f0a8c4" data-reveal><b>румянец</b><span>#f0a8c4</span><small>пауки, выделение в&nbsp;заголовке</small></button><button class="M_sg-color" type="button" style="--sw: #8fb4e8; --fg: #1e1e21" data-copy="#8fb4e8" data-reveal><b>небо</b><span>#8fb4e8</span><small>сумчатые</small></button></div>
-        <div class="M_sg-card" data-reveal>
-          <span class="A_code">соотношение на&nbsp;одном экране</span>
-          <div class="C_sg-ratio">
-            <span style="--w: 58%; --c: #1e1e21">графит 58%</span><span style="--w: 20%; --c: #f4ecee; --t: #1e1e21">бумага 20%</span><span style="--w: 10%; --c: #ff4d77">закладка 10%</span><span style="--w: 9%; --c: linear-gradient(90deg, #4e6b4a, #b9a6f5, #e0784a, #f0a8c4, #8fb4e8)">виды 9%</span><span style="--w: 3%; --c: #d2f58a; --t: #1e1e21">лайм</span>
-          </div>
-          <p class="A_sg-small">Графит держит фон, бумага даёт паузы, закладка&nbsp;— один акцент на&nbsp;блок. Цвета видов появляются только там, где есть вид.</p>
-        </div>
         <h3 class="A_sg-h3" data-reveal>Цветовые пары</h3>
         <div class="C_sg-pairs"><div class="M_sg-pair" style="--bg: #4e6b4a; --fg: #f7f2f3" data-reveal><span class="A_sg-pair__aa">Аа</span><span class="A_sg-pair__name">молоко на&nbsp;шалфее</span></div><div class="M_sg-pair" style="--bg: #ff4d77; --fg: #ffffff" data-reveal><span class="A_sg-pair__aa">Аа</span><span class="A_sg-pair__name">белый на&nbsp;закладке</span></div><div class="M_sg-pair" style="--bg: #e0784a; --fg: #ffffff" data-reveal><span class="A_sg-pair__aa">Аа</span><span class="A_sg-pair__name">белый на&nbsp;апельсине</span></div><div class="M_sg-pair" style="--bg: #b9a6f5; --fg: #1e1e21" data-reveal><span class="A_sg-pair__aa">Аа</span><span class="A_sg-pair__name">графит на&nbsp;лаванде</span></div><div class="M_sg-pair" style="--bg: #f0a8c4; --fg: #1e1e21" data-reveal><span class="A_sg-pair__aa">Аа</span><span class="A_sg-pair__name">графит на&nbsp;румянце</span></div><div class="M_sg-pair" style="--bg: #8fb4e8; --fg: #1e1e21" data-reveal><span class="A_sg-pair__aa">Аа</span><span class="A_sg-pair__name">графит на&nbsp;небе</span></div><div class="M_sg-pair" style="--bg: #1e1e21; --fg: #d2f58a" data-reveal><span class="A_sg-pair__aa">Аа</span><span class="A_sg-pair__name">лайм на&nbsp;графите</span></div><div class="M_sg-pair" style="--bg: #f4ecee; --fg: #1e1e21" data-reveal><span class="A_sg-pair__aa">Аа</span><span class="A_sg-pair__name">графит на&nbsp;бумаге</span></div></div>
         <div class="C_sg-rules"><div class="M_sg-rule" data-reveal><span class="Q_bookmark Q_bookmark--lime"></span><p class="A_sg-rule__text">на&nbsp;шалфее, закладке и&nbsp;апельсине пишем светлым</p><p class="A_sg-rule__sub">на&nbsp;лаванде, румянце и&nbsp;небе&nbsp;— графитом</p></div><div class="M_sg-rule" data-reveal><span class="Q_bookmark Q_bookmark--lime"></span><p class="A_sg-rule__text">один акцентный цвет на&nbsp;блок</p><p class="A_sg-rule__sub">закладка розовая, а&nbsp;всё остальное спокойное</p></div><div class="M_sg-rule" data-reveal><span class="Q_bookmark Q_bookmark--lime"></span><p class="A_sg-rule__text">у&nbsp;каждого вида свой цвет и&nbsp;только он</p><p class="A_sg-rule__sub">ящерица не&nbsp;бывает лавандовой</p></div></div>
@@ -332,9 +335,9 @@
       <div class="W_footer__top">
         <nav class="C_footer__nav" aria-label="Разделы">
           <a class="A_footer__link" href="../index.html">главная</a>
-          <a class="A_footer__link" href="../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../pages/articles.html">медиа</a>
           <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
-          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/test.html">тесты</a>
           <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
           <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
           <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>

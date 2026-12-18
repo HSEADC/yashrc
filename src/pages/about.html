@@ -9,19 +9,21 @@
     <link rel="stylesheet" href="../stylesheets/exo.css" />
     <link rel="stylesheet" href="../stylesheets/motion.css" />
     <link rel="stylesheet" href="../stylesheets/footer.css" />
+    <link rel="stylesheet" href="../stylesheets/about.css" />
     <link rel="icon" href="../images/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
   </head>
   <body id="top">
+    <a class="Q_scroll-progress" href="#top" aria-label="В начало страницы" title="Наверх"></a>
     <input class="menu-toggle" type="checkbox" id="menu" />
 
     <header class="header">
       <a href="../index.html" aria-label="ящрц — на главную"><span class="logo" aria-label="ящрц!">ящрц<i class="logo__bm"></i></span></a>
       <nav class="header__nav" aria-label="Разделы">
-        <a href="../pages/articles.html">статьи</a>
+        <a href="../pages/articles.html">медиа</a>
         <a href="../pages/dictionary.html">справочник</a>
-        <a href="../pages/test.html">тест</a>
+        <a href="../pages/test.html">тесты</a>
         <a href="../pages/checklists.html">чек-листы</a>
         <a href="../pages/about.html" aria-current="page">о&nbsp;нас</a>
       </nav>
@@ -31,77 +33,80 @@
 
     <nav class="menu" aria-label="Меню">
       <a href="../index.html">главная</a>
-      <a href="../pages/articles.html">статьи</a>
+      <a href="../pages/articles.html">медиа</a>
       <a href="../pages/dictionary.html">справочник</a>
-      <a href="../pages/test.html">тест</a>
+      <a href="../pages/test.html">тесты</a>
       <a href="../pages/checklists.html">чек-листы</a>
       <a href="../pages/about.html">о&nbsp;нас</a>
       <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
     </nav>
 
-    <main>
-      <section class="page-head wrap">
-        <div class="crumbs"><a class="chip" href="../index.html">главная</a><span class="chip">о&nbsp;нас</span></div>
-        <h1 class="page-title">-Кто вы такие? <em>-Библиотекари живой природы</em></h1>
-        <p class="lead">Ящрц&nbsp;— медиа про экзотических животных и&nbsp;людей, которые их заводят. Рассказываем, как выбрать питомца, ухаживать за&nbsp;ним и&nbsp;не&nbsp;верить мифам</p>
-        <div class="grid-3" style="max-width: 1000px; margin: 80px auto 0">
-          <a class="gf" href="../pages/dictionary.html#turtles" style="--t: 255, 110, 145">
-            <span class="gf__back"></span><span class="gf__photo"><img src="../images/species/tortoise.jpg" alt="" /></span><span class="gf__photo"><img src="../images/species/red-eared-slider.jpg" alt="" /></span>
-            <span class="gf__front"><img class="sticker" src="../images/stickers/turtle.svg" alt="" /><span class="gf__title">Черепахи</span><span class="gf__meta"><span>чр-04</span><span>↗</span></span></span>
-          </a>
-          <a class="gf" href="../pages/dictionary.html#lizards" style="--t: 142, 163, 138">
-            <span class="gf__back"></span><span class="gf__photo"><img src="../images/species/gecko.jpg" alt="" /></span><span class="gf__photo"><img src="../images/species/bearded-dragon.jpg" alt="" /></span>
-            <span class="gf__front"><img class="sticker" src="../images/stickers/lizard.svg" alt="" /><span class="gf__title">Ящерицы</span><span class="gf__meta"><span>ящ-01</span><span>↗</span></span></span>
-          </a>
-          <a class="gf" href="../pages/dictionary.html#marsupials" style="--t: 143, 180, 232">
-            <span class="gf__back"></span><span class="gf__photo"><img src="../images/species/sugar-glider.jpg" alt="" /></span><span class="gf__photo"><img src="../images/articles/possum-owner.jpg" alt="" /></span>
-            <span class="gf__front"><img class="sticker" src="../images/stickers/spray.svg" alt="" /><span class="gf__title">Сумчатые</span><span class="gf__meta"><span>см-06</span><span>↗</span></span></span>
-          </a>
+    <main class="about">
+      <section class="about-intro wrap">
+        <div>
+          <div class="crumbs"><a class="chip" href="../index.html">главная</a><span class="chip">о&nbsp;нас</span></div>
+          <h1 class="page-title">Знакомьтесь, <em>мы ящрц</em></h1>
+          <p class="lead">Мы делаем медиа об экзотических питомцах. Помогаем понять, как изменится ваш день, если дома появится геккон, черепаха или пара сахарных поссумов.</p>
+          <div class="actions"><a class="btn btn--pink" href="dictionary.html">открыть картотеку</a></div>
         </div>
+        <a class="about-print" href="articles/saharnyy-possum.html">
+          <img src="../images/articles/possum-owner.jpg" alt="Сахарный поссум выглядывает из рукава" />
+          <span>см-061 &nbsp; / &nbsp; Сахарный поссум <b>↗</b></span>
+        </a>
       </section>
-
-      <div class="marquee" aria-hidden="true"><div class="marquee__track"><span>геккон живёт до&nbsp;20&nbsp;лет</span><span>черепаха&nbsp;— больше 40</span><span>аксолотль отращивает лапы</span><span>геккон живёт до&nbsp;20&nbsp;лет</span><span>черепаха&nbsp;— больше 40</span><span>аксолотль отращивает лапы</span></div></div>
-
-      <section class="section--light life">
-        <div class="wrap">
-          <h2 class="qa__q">-Сколько живут экзоты?<br /><span style="color: var(--pink)">-Дольше, чем вы&nbsp;думаете</span></h2>
-          <div class="grid-3">
-            <article class="panel panel--sage"><div><h3>Среднеазиатская черепаха</h3><p class="mt">Её часто передают по&nbsp;наследству</p></div><span class="num">40+</span></article>
-            <article class="panel panel--pink"><div><h3>Леопардовый геккон</h3><p class="mt">Столько длится учёба от&nbsp;первого класса до&nbsp;диплома</p></div><span class="num">20+</span></article>
-            <article class="panel panel--lav"><div><h3>Сахарный поссум</h3><p class="mt">И&nbsp;всё это время хочет компании</p></div><span class="num">15+</span></article>
+      <section class="section--light">
+        <div class="wrap about-story">
+          <div>
+            <h2 class="title">Зачем мы собираем картотеку</h2>
+            <img class="sticker" src="../images/stickers/lizard.svg" alt="" />
+          </div>
+          <div>
+            <p>В ленте вы видите, как поссум спит в гамаке. За кадром остаётся то, что происходит ночью, когда он просыпается, прыгает по веткам и зовёт соседа.</p>
+            <p>Мы хотим, чтобы вы узнали об этом до покупки. Спрашиваем владельцев, как устроен их быт, а вопросы об уходе разбираем с ветеринарами.</p>
+            <p>Если после знакомства с видом вы решите подождать, это тоже хороший результат.</p>
           </div>
         </div>
       </section>
-
       <section class="section wrap">
-        <h2 class="qa__q">-А&nbsp;откуда вы всё знаете?</h2>
-        <div class="grid-3">
-          <div class="panel panel--glass" style="--t: 142, 163, 138"><img class="sticker" src="../images/stickers/spray.svg" alt="" /><div><h3>Спрашиваем ветеринаров</h3><p class="mt muted">Каждый совет об&nbsp;уходе сверяем с&nbsp;врачом, который лечит экзотов</p></div></div>
-          <div class="panel panel--glass" style="--t: 185, 166, 245"><img class="sticker" src="../images/stickers/lizard.svg" alt="" /><div><h3>Говорим с&nbsp;владельцами</h3><p class="mt muted">Записываем, как на&nbsp;самом деле живётся с&nbsp;питомцем, без глянца</p></div></div>
-          <div class="panel panel--glass" style="--t: 255, 110, 145"><img class="sticker" src="../images/stickers/frog.svg" alt="" /><div><h3>Сравниваем виды</h3><p class="mt muted">Помогаем выбрать животное до&nbsp;покупки, а&nbsp;не&nbsp;после</p></div></div>
+        <h2 class="title">С чего начать</h2>
+        <div class="grid-3 about-folders">
+          <a class="gf" href="test.html" style="--t: 255, 77, 119">
+            <span class="gf__back"></span>
+            <span class="gf__photo"><img src="../images/articles/first.jpg" alt="" /></span>
+            <span class="gf__photo"><img src="../images/articles/axolotl.jpg" alt="" /></span>
+            <span class="gf__front">
+              <img class="sticker" src="../images/stickers/frog.svg" alt="" />
+              <span class="gf__title">Тесты</span>
+              <span class="gf__meta"><span>подобрать питомца</span><span>↗</span></span>
+            </span>
+          </a>
+          <a class="gf" href="dictionary.html" style="--t: 142, 163, 138">
+            <span class="gf__back"></span>
+            <span class="gf__photo"><img src="../images/species/gecko.jpg" alt="" /></span>
+            <span class="gf__photo"><img src="../images/articles/crested.jpg" alt="" /></span>
+            <span class="gf__front">
+              <img class="sticker" src="../images/stickers/lizard.svg" alt="" />
+              <span class="gf__title">Справочник</span>
+              <span class="gf__meta"><span>сравнить 14 видов</span><span>↗</span></span>
+            </span>
+          </a>
+          <a class="gf" href="checklists.html" style="--t: 185, 166, 245">
+            <span class="gf__back"></span>
+            <span class="gf__photo"><img src="../images/articles/cornsnake.jpg" alt="" /></span>
+            <span class="gf__photo"><img src="../images/articles/possum-cage.jpg" alt="" /></span>
+            <span class="gf__front">
+              <img class="sticker" src="../images/stickers/spray.svg" alt="" />
+              <span class="gf__title">Чек-листы</span>
+              <span class="gf__meta"><span>подготовить дом</span><span>↗</span></span>
+            </span>
+          </a>
         </div>
       </section>
-
-      <section class="section wrap">
-        <h2 class="qa__q">-Знакомьтесь: сахарный поссум!</h2>
-        <div class="drawer">
-          <article class="pcard open" style="--t: 143, 180, 232">
-            <button class="pcard__toggle" type="button" aria-expanded="true"><span class="pcard__pic" style="width: 56px; padding: 3px; transform: rotate(-4deg)"><img src="../images/species/sugar-glider.jpg" alt="" /></span><span><h3>Сахарный поссум</h3><span class="latin">petaurus breviceps</span></span><span class="code">см-061</span><span class="pcard__arrow">+</span></button>
-            <div class="pcard__body"><div class="pcard__inner"><div class="pcard__content">
-              <div class="pcard__pic"><img src="../images/species/sugar-glider.jpg" alt="Сахарный поссум" loading="lazy" /></div>
-              <dl><dt>вид</dt><dd>сумчатое</dd><dt>родина</dt><dd>Австралия и&nbsp;Новая Гвинея</dd><dt>вес</dt><dd>100–160 г</dd><dt>активен</dt><dd>ночью</dd></dl>
-              <div class="pcard__note"><p class="prose">Первая статья уже вышла: поссум весит как одно яблоко и&nbsp;не&nbsp;выносит одиночества</p></div>
-            </div></div></div>
-          </article>
-        </div>
-        <div class="actions"><a class="btn btn--pink" href="articles/saharnyy-possum.html">читать статью</a></div>
-      </section>
-
       <section class="section--pink">
         <div class="wrap center">
-          <h2 class="title" style="max-width: 12ch; margin: 0 auto">-Есть история про своего экзота?</h2>
-          <p class="mt" style="max-width: 480px; margin-inline: auto; font-size: 21px">Расскажите, как живёте со&nbsp;своим питомцем&nbsp;— мы прочитаем каждую историю и&nbsp;заведём на&nbsp;неё карточку</p>
-          <div class="actions"><a class="btn btn--dark" href="https://t.me/yashrc_media" target="_blank" rel="noopener">написать нам</a></div>
+          <h2 class="title">У вас живёт экзот?</h2>
+          <p class="mt">Чему вас научил питомец? Расскажите, что вы хотели бы знать до первой встречи с ним.</p>
+          <div class="actions"><a class="btn btn--dark" href="https://t.me/yashrc_media" target="_blank" rel="noopener">мы в Telegram</a></div>
         </div>
       </section>
     </main>
@@ -109,9 +114,9 @@
       <div class="W_footer__top">
         <nav class="C_footer__nav" aria-label="Разделы">
           <a class="A_footer__link" href="../index.html">главная</a>
-          <a class="A_footer__link" href="../pages/articles.html">статьи</a>
+          <a class="A_footer__link" href="../pages/articles.html">медиа</a>
           <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
-          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/test.html">тесты</a>
           <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
           <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
           <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>

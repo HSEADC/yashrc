@@ -980,6 +980,8 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
 /* ---------- телефон ---------- */
 @media (max-width: 640px) {
   body { font-size: 17px; }
+}
+@media (max-width: 1024px) {
   .header { gap: 12px; height: 56px; padding: 0 8px 0 18px; }
   .header .btn { display: none; }
   .logo { font-size: 30px; }
@@ -998,7 +1000,8 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
   .menu {
     position: fixed;
     inset: 0;
-    z-index: 45;
+    overflow-y: auto;
+    z-index: 35;
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -1011,6 +1014,8 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
   .menu a { font-stretch: 75%; font-size: 46px; line-height: 1.1; }
   .menu .btn { margin-top: auto; font-size: 18px; justify-content: space-between; }
   .menu-toggle:checked ~ .menu { opacity: 1; visibility: visible; }
+}
+@media (max-width: 640px) {
   .lead { font-size: 18px; }
   .fan { grid-template-columns: 1fr 1fr; gap: 40px 14px; }
   .fan .gf:nth-child(3) { grid-column: 1 / -1; width: 70% !important; justify-self: center; }
@@ -1185,3 +1190,7 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
 .logo__bm::before, .logo__bm::after { background: currentColor; }
 .logo__bm::before { height: 78%; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 89%, 0 100%); }
 .logo__bm::after { left: 50%; width: 60%; translate: -50% 0; }
+
+.pcard[id] { scroll-margin-top: 105px; }
+.species-list { color: var(--blush); font-weight: 400; }
+.species-list:hover { text-decoration: underline; }

@@ -187,17 +187,6 @@
 .m-cursor--big { width: 90px; height: 90px; }
 .m-cursor span { opacity: 0; transition: opacity 0.2s; }
 .m-cursor--big span { opacity: 1; }
-.m-progress {
-  position: fixed;
-  right: clamp(12px, 2vw, 28px);
-  top: 0;
-  z-index: 60;
-  width: 14px;
-  height: calc(var(--p, 0) * 160px + 24px);
-  background: var(--pink, #ff4d77);
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
-  pointer-events: none;
-}
 .header {
   transition: transform 0.5s var(--m-ease), background 0.4s;
 }
@@ -209,7 +198,7 @@
 }
 
 @media (hover: none), (max-width: 640px) {
-  .m-cursor, .m-progress { display: none; }
+  .m-cursor { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .m-reveal { opacity: 1; translate: 0 0; }

@@ -88,12 +88,12 @@ if (fine && !reduce) {
 }
 
 // ---------- закладка-прогресс и прячущаяся шапка ----------
-const bar = document.createElement('div'); bar.className = 'm-progress'; bar.setAttribute('aria-hidden', 'true'); document.body.appendChild(bar)
+const bar = document.querySelector('.Q_scroll-progress')
 const header = document.querySelector('.header'); const menu = document.getElementById('menu')
 let last = scrollY
 addEventListener('scroll', () => {
   const max = document.documentElement.scrollHeight - innerHeight
-  bar.style.setProperty('--p', max > 0 ? (scrollY / max).toFixed(3) : 0)
+  bar?.style.setProperty('--p', max > 0 ? (scrollY / max).toFixed(3) : 0)
   if (header) header.classList.toggle('header--hidden', !(menu && menu.checked) && scrollY > last && scrollY > 300)
   last = scrollY
 }, { passive: true })
