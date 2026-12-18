@@ -1,3 +1,4 @@
+import './typography.js'
 // ЯЩРЦ · движение для внутренних страниц: появление, буквы, кнопки,
 // наклон карточек, курсор, закладка-прогресс, стикеры, которые можно утащить.
 
@@ -24,7 +25,7 @@ function splitLetters(el) {
     ;[...node.childNodes].forEach((n) => {
       if (n.nodeType === 3 && n.textContent.trim()) {
         const frag = document.createDocumentFragment()
-        n.textContent.split(/(\s+)/).forEach((part) => {
+        n.textContent.split(/([ \t\r\n]+)/).forEach((part) => {
           if (/^\s+$/.test(part) || !part) { frag.appendChild(document.createTextNode(part)); return }
           const w = document.createElement('span')
           w.className = 'm-word'

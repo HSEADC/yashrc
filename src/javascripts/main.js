@@ -1,3 +1,4 @@
+import './typography.js'
 import { toggle } from './menu.js'
 import { care } from './care.js'
 import { bindList } from './marks.js'
@@ -239,7 +240,7 @@ function splitLetters(el) {
     [...node.childNodes].forEach((n) => {
       if (n.nodeType === 3 && n.textContent.trim()) {
         const frag = document.createDocumentFragment()
-        n.textContent.split(/(\s+)/).forEach((part) => {
+        n.textContent.split(/([ \t\r\n]+)/).forEach((part) => {
           if (!part || /^\s+$/.test(part)) return frag.appendChild(document.createTextNode(part))
           const w = document.createElement('span')
           w.className = 'Q_word-box'

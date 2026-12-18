@@ -657,8 +657,8 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  gap: 2px;
-  height: 200px;
+  gap: 4px;
+  min-height: 200px;
   padding: 16px;
   border: 0;
   border-radius: var(--r-m);
@@ -674,7 +674,7 @@
   transform: translateY(-10px) rotate(-2deg);
   border-radius: 40px 40px 12px 12px;
 }
-.M_sg-color b { font-weight: 400; font-size: 24px; }
+.M_sg-color b { font-weight: 400; font-size: clamp(20px, 1.65vw, 24px); line-height: 1.05; text-wrap: balance; }
 .M_sg-color span { font-size: 15px; opacity: 0.75; text-transform: lowercase; }
 .M_sg-color small { font-size: 14px; line-height: 1.2; opacity: 0.75; }
 .M_sg-color::after {
@@ -696,7 +696,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  height: 160px;
+  min-height: 160px;
   padding: 16px 18px;
   border-radius: var(--r-m);
   background: var(--bg);
@@ -1515,7 +1515,7 @@
   .C_sg-city { grid-template-columns: minmax(0, 1fr); }
   .C_sg-trio .M_sg-fact { rotate: 0deg; }
   .C_sg-colors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .M_sg-color { height: 150px; }
+  .M_sg-color { min-height: 162px; padding: 14px; }
   .C_sg-pairs,
   .C_sg-schemes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .C_sg-udf { grid-template-columns: repeat(2, minmax(0, 1fr)); }

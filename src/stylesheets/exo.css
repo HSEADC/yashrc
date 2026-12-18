@@ -1194,3 +1194,21 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
 .pcard[id] { scroll-margin-top: 105px; }
 .species-list { color: var(--blush); font-weight: 400; }
 .species-list:hover { text-decoration: underline; }
+
+.pcard:not(.open) .pcard__inner { visibility: hidden; transition: visibility 0s .55s; }
+.pcard__links { display: grid; justify-items: start; gap: 14px; }
+.pcard__read {
+  display: block;
+  width: 100%;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+.pcard__read small { display: block; margin-bottom: 5px; font-size: 16px; color: var(--muted); }
+.pcard__read:is(:hover, :focus-visible) { color: var(--blush); }
+.excerpt { max-width: 760px; }
+.excerpt, .excerpt section { scroll-margin-top: 126px; }
+.excerpt section { padding-block: clamp(32px, 5vw, 64px); border-bottom: 1px solid var(--line); }
+.excerpt h2 { font-size: clamp(36px, 4vw, 60px); line-height: 1; margin-block: 16px 22px; text-wrap: balance; }
+.excerpt p { font-size: clamp(21px, 2vw, 28px); line-height: 1.38; }

@@ -430,10 +430,11 @@ a.A_stamp:hover {
 .A_title.is-visible::after {
   transform: scaleY(1);
 }
+.hero-line { display: block; white-space: nowrap; }
 .A_hero__title {
-  max-width: 15ch;
+  max-width: 100%;
   margin-inline: auto;
-  font-size: var(--fs-hero);
+  font-size: min(var(--fs-hero), 13.6vw);
   line-height: 0.9;
   letter-spacing: -0.02em;
 }

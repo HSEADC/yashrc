@@ -47,3 +47,9 @@
   .Q_scroll-progress::before, .A_footer__link--accent::before { transition: none; }
 }
 li[role="checkbox"]:focus-visible { outline: 2px solid #4e6b4a; outline-offset: 3px; }
+
+.O_footer .A_footer__word {
+  opacity: .3;
+  transition: opacity .35s;
+}
+.O_footer .A_footer__word:is(:hover, :focus-visible) { opacity: .5; }
