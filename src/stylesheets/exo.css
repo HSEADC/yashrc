@@ -201,19 +201,14 @@ button {
 }
 .gf__back {
   position: absolute;
-  inset: 12% 0 0 0;
-  border-radius: var(--r);
-  background: rgba(var(--t), 0.34);
+  inset: 12% 0 0;
 }
 .gf__back::before {
   content: "";
   position: absolute;
-  left: 0;
-  top: -11%;
-  width: 40%;
-  height: 22%;
-  border-radius: 18px 18px 0 0;
-  background: rgba(var(--t), 0.34);
+  inset: -11% 0 0;
+  background: rgba(var(--t), .34);
+  mask: url("../images/folder-back.svg") center / 100% 100% no-repeat;
 }
 .gf__photo {
   position: absolute;
@@ -1212,3 +1207,16 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
 .excerpt section { padding-block: clamp(32px, 5vw, 64px); border-bottom: 1px solid var(--line); }
 .excerpt h2 { font-size: clamp(36px, 4vw, 60px); line-height: 1; margin-block: 16px 22px; text-wrap: balance; }
 .excerpt p { font-size: clamp(21px, 2vw, 28px); line-height: 1.38; }
+
+.cover { overflow: visible; }
+.cover > img { border-radius: inherit; }
+.cover .bookmark { top: -9px; width: clamp(26px, 4vw, 52px); height: clamp(72px, 11vw, 140px); right: 6%; }
+.cover img[alt="Сахарный поссум на ветке"] { object-position: center 26%; }
+#kletka::after { right: 84px; pointer-events: none; }
+#kletka .cl__head { padding-right: 100px; }
+#kletka .cage-link { display: block; margin-top: 24px; font-weight: 400; text-decoration: underline; text-underline-offset: 4px; }
+#kletka .cage-link:hover { color: #983553; }
+@media (max-width: 520px) {
+  #kletka .cl__head { padding-right: 0; padding-top: 28px; }
+  #kletka::after { height: 44px; }
+}

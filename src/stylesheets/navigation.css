@@ -53,3 +53,10 @@ li[role="checkbox"]:focus-visible { outline: 2px solid #4e6b4a; outline-offset: 
   transition: opacity .35s;
 }
 .O_footer .A_footer__word:is(:hover, :focus-visible) { opacity: .5; }
+
+/* Ссылки всегда выше анимированной надписи, включая область выноса букв. */
+.O_footer { position: relative; isolation: isolate; z-index: 1; }
+.O_footer .W_footer__top { position: relative; z-index: 2; }
+.O_footer .A_footer__link { display: inline-flex; align-items: center; min-height: 40px; }
+.O_footer .A_footer__link::before, .A_footer__word * { pointer-events: none; }
+.O_footer .A_footer__word { position: relative; z-index: 0; width: fit-content; margin-inline: auto; }

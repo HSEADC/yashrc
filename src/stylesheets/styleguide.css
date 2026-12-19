@@ -14,13 +14,13 @@
 }
 
 /* ================= раскладка: оглавление + главы ================= */
-.W_sg-layout {
+.W_sg-layout, .Q_sg-overlay .W_container {
   display: grid;
   grid-template-columns: 210px minmax(0, 1fr);
   gap: clamp(28px, 4vw, 72px);
   align-items: start;
-  padding-bottom: var(--section);
 }
+.W_sg-layout { padding-bottom: var(--section); }
 .C_sg-nav {
   position: sticky;
   top: 110px;
@@ -842,15 +842,11 @@
   opacity: 0;
   transition: opacity 0.4s;
 }
-.Q_sg-overlay .W_container {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: var(--gap);
-  height: 100%;
-}
-.Q_sg-overlay i {
-  background: rgba(255, 77, 119, 0.1);
-  box-shadow: inset 1px 0 0 rgba(255, 77, 119, 0.5), inset -1px 0 0 rgba(255, 77, 119, 0.5);
+.Q_sg-overlay .W_container { height: 100%; align-items: stretch; }
+.grid-lines { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap); }
+.grid-rail, .grid-lines i {
+  background: rgba(255, 77, 119, .09);
+  box-shadow: inset 1px 0 rgba(255, 77, 119, .5), inset -1px 0 rgba(255, 77, 119, .5);
 }
 .Q_sg-overlay--on { opacity: 1; }
 
@@ -1480,7 +1476,10 @@
 
 /* ================= адаптивы ================= */
 @media (max-width: 1100px) {
-  .W_sg-layout { grid-template-columns: minmax(0, 1fr); }
+  :root { --gap: 18px; }
+  .grid-rail, .grid-lines i:nth-child(n+7) { display: none; }
+  .grid-lines { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .W_sg-layout, .Q_sg-overlay .W_container { grid-template-columns: minmax(0, 1fr); }
   .C_sg-nav {
     top: 72px;
     z-index: 30;
@@ -1533,7 +1532,8 @@
   .M_sg-card, .M_sg-fact, .M_sg-tov, .W_sg-specimen__info { padding: 22px; }
   .O_sg-mission::before { right: 22px; width: 30px; height: 80px; }
   .M_sg-color:hover { transform: none; }
-  .Q_sg-overlay .W_container { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  :root { --gap: 12px; }
+  .grid-lines { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .Q_sg-overlay i:nth-child(n+5) { display: none; }
   .M_sg-story { border-radius: 14px; }
 }

@@ -46,3 +46,5 @@
 .about-folders .gf__photo:nth-child(3) { left: 42%; transform: rotate(7deg); }
 .about-folders .gf:hover .gf__photo:nth-child(2) { transform: translateY(-14%) rotate(-12deg); }
 .about-folders .gf:hover .gf__photo:nth-child(3) { transform: translateY(-12%) rotate(9deg); }
+.about-intro .page-title .logo { font-size: 1em; font-weight: 400; vertical-align: baseline; }
+.about-intro .logo .logo__bm { color: var(--pink); }

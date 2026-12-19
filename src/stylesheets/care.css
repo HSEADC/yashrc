@@ -96,3 +96,12 @@
 @media (max-width: 680px) {
   #pet-menu { width: 100%; left: 0; top: calc(100% + 4px); }
 }
+.care-picker { max-width: 760px; }
+.care-picker .care-links { flex: none; display: grid; gap: 8px; justify-items: start; font-size: 18px; }
+#care-pdf { display: block; background: var(--paper); color: var(--graphite); padding: 9px 16px; border-radius: 32px; font-weight: 400; }
+#care-pdf:is(:hover, :focus-visible) { background: var(--blush); }
+@media (max-width: 680px) {
+  .care-links { grid-column: 1 / -1; margin-top: 8px; }
+  .care-picker .care-links .species-list { grid-column: auto; }
+  .care-picker .care-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; font-size: 16px; }
+}

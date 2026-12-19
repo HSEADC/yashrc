@@ -33,7 +33,7 @@ function splitLetters(el) {
           frag.appendChild(w)
         })
         n.replaceWith(frag)
-      } else if (n.nodeType === 1 && !n.matches('img, .pill-img')) walk(n)
+      } else if (n.nodeType === 1 && !n.matches('img, .pill-img, .logo')) walk(n)
     })
   }
   walk(el)

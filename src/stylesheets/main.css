@@ -715,19 +715,14 @@ a.A_stamp:hover {
 }
 .Q_folder__back {
   position: absolute;
-  inset: 12% 0 0 0;
-  border-radius: 26px;
-  background: rgba(var(--t), 0.34);
+  inset: 12% 0 0;
 }
 .Q_folder__back::before {
   content: "";
   position: absolute;
-  left: 0;
-  top: -11%;
-  width: 40%;
-  height: 22%;
-  border-radius: 18px 18px 0 0;
-  background: rgba(var(--t), 0.34);
+  inset: -11% 0 0;
+  background: rgba(var(--t), .34);
+  mask: url("../images/folder-back.svg") center / 100% 100% no-repeat;
 }
 .Q_folder__back::after {
   content: "";

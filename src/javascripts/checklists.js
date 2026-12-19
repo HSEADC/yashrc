@@ -14,6 +14,7 @@ const shared = [
 ]
 function render() {
   const id = picker.value
+  document.querySelector('#care-pdf').href = '../checklists/' + id + '.pdf'
   const option = picker.selectedOptions[0]
   document.querySelector('#passport').href = 'dictionary.html#' + id
   document.querySelectorAll('[data-portrait]').forEach(img => { img.hidden = img.dataset.portrait !== id })

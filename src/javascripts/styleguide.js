@@ -56,7 +56,10 @@ const overlay = $('.Q_sg-overlay')
 $('[data-grid-toggle]')?.addEventListener('click', (e) => {
   const on = overlay.classList.toggle('Q_sg-overlay--on')
   e.currentTarget.firstChild.textContent = on ? 'убрать сетку ' : 'наложить сетку на страницу '
-  say(on ? '12 колонок, межколонник 22' : 'сетка убрана')
+  e.currentTarget.setAttribute('aria-pressed', String(on))
+  const grid = getComputedStyle(overlay.querySelector('.grid-lines'))
+  const n = grid.gridTemplateColumns.split(' ').length
+  say(on ? n + (n === 4 ? ' колонки' : ' колонок') + ' (интервал ' + grid.columnGap + ')' : 'сетка убрана')
 })
 addEventListener('keydown', (e) => { if (e.key === 'g' && !e.target.matches('input, textarea')) $('[data-grid-toggle]')?.click() })
 
