@@ -228,12 +228,6 @@ $$('[data-checklist]').forEach(list => {
   })
 })
 
-// ---------- O_ticket: после отправки формы закладка вытягивается ----------
-const form = document.getElementById('my-form')
-if (form) {
-  form.addEventListener('submit', () => form.closest('.O_ticket')?.classList.add('O_ticket--sent'))
-}
-
 // ---------- A_title: буквы подпрыгивают волной при наведении ----------
 function splitLetters(el) {
   const walk = (node) =>

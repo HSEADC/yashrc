@@ -243,7 +243,6 @@
         <div class="C_checklists">
           <article class="M_checklist" id="do-pokupki" style="--i: 0" data-reveal data-checklist="gecko" data-stage="0">
             <span class="Q_checklist__tab" style="--tc: #4e6b4a">Леопардовый геккон</span>
-            <span class="Q_bookmark Q_bookmark--pink"></span>
             <img class="Q_sticker" src="images/stickers/lizard.svg" alt="" />
             <div class="M_checklist__head"><h3 class="A_checklist__title">До покупки</h3></div>
             <ul class="C_checklist__items"></ul>
@@ -251,7 +250,6 @@
           </article>
           <article class="M_checklist" id="pervyy-den" style="--i: 1" data-reveal data-checklist="red-eared-slider" data-stage="1">
             <span class="Q_checklist__tab" style="--tc: #ff4d77">Красноухая черепаха</span>
-            <span class="Q_bookmark Q_bookmark--pink"></span>
             <img class="Q_sticker" src="images/stickers/turtle.svg" alt="" />
             <div class="M_checklist__head"><h3 class="A_checklist__title">Первый день дома</h3></div>
             <ul class="C_checklist__items"></ul>
@@ -259,7 +257,6 @@
           </article>
           <article class="M_checklist" id="kazhduyu-nedelyu" style="--i: 2" data-reveal data-checklist="axolotl" data-stage="2">
             <span class="Q_checklist__tab" style="--tc: #e0784a">Аксолотль</span>
-            <span class="Q_bookmark Q_bookmark--pink"></span>
             <img class="Q_sticker" src="images/stickers/frog.svg" alt="" />
             <div class="M_checklist__head"><h3 class="A_checklist__title">На этой неделе</h3></div>
             <ul class="C_checklist__items"></ul>
@@ -282,13 +279,11 @@
               <img class="Q_sticker" src="images/stickers/lizard.svg" alt="" />
               <span class="Q_bookmark"></span>
               <div class="M_ticket__head"><b class="A_ticket__title">читательский билет</b><span class="A_code">№&nbsp;0001</span></div>
-              <form id="my-form" class="M_form">
+              <form id="my-form" action="https://formspree.io/f/mbglqzwl" method="post" class="M_form">
                 <label class="A_form__label" for="email">почта читателя</label>
                 <input class="A_input" type="email" id="email" name="email" placeholder="you@mail.ru" required data-fs-field />
-                <span class="A_form__note" data-fs-error="email"></span>
                 <button class="A_button" type="submit" data-fs-submit-btn data-magnet>выдать абонемент <span class="Q_button__arrow" aria-hidden="true">↗</span></button>
                 <p class="A_form__note" data-fs-success></p>
-                <p class="A_form__note" data-fs-error></p>
               </form>
             </div>
           </div>
@@ -320,14 +315,6 @@
     </footer>
 
     <script type="module" src="javascripts/main.js"></script>
-    <script>
-      window.formspree =
-        window.formspree ||
-        function () {
-          ;(formspree.q = formspree.q || []).push(arguments)
-        }
-      formspree('initForm', { formElement: '#my-form', formId: 'mbglqzwl' })
-    </script>
-    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+    <script type="module" src="javascripts/subscription.js"></script>
   </body>
 </html>

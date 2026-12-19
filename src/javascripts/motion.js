@@ -146,16 +146,3 @@ if (tabs.length) {
     })
   )
 }
-
-// ---------- форма подписки: сообщения по-русски вместо стандартных англоязычных ----------
-const ruText = (el) => {
-  const t = el.textContent.trim()
-  if (!t) return
-  if (/thank/i.test(t)) el.textContent = 'Готово! Абонемент выдан — первая карточка придёт на почту'
-  else if (/email/i.test(t) && /valid|invalid|should/i.test(t)) el.textContent = 'Кажется, в почте опечатка — проверьте собачку'
-  else if (/required|missing/i.test(t)) el.textContent = 'Нужна почта, чтобы выдать абонемент'
-  else if (/[a-z]{4,}/i.test(t) && !/[а-я]/i.test(t)) el.textContent = 'Что-то пошло не так — попробуйте ещё раз чуть позже'
-}
-$$('[data-fs-success], [data-fs-error]').forEach((el) => {
-  new MutationObserver(() => ruText(el)).observe(el, { childList: true, characterData: true, subtree: true })
-})

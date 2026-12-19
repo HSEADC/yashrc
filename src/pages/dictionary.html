@@ -257,13 +257,11 @@
           <div class="libstack"><div class="ticket">
             <img class="sticker" src="../images/stickers/lizard.svg" alt="" />
             <div class="ticket__head"><b>читательский билет</b><span class="code">№&nbsp;0001</span></div>
-            <form id="my-form" class="form">
+            <form id="my-form" action="https://formspree.io/f/mbglqzwl" method="post" class="form">
               <label for="email">почта читателя</label>
               <input class="form__field" type="email" id="email" name="email" placeholder="you@mail.ru" required data-fs-field />
-              <span class="form__note" data-fs-error="email"></span>
               <button class="btn btn--dark" type="submit" data-fs-submit-btn>выдать абонемент</button>
               <p class="form__note" data-fs-success></p>
-              <p class="form__note" data-fs-error></p>
             </form>
           </div></div>
         </div>
@@ -293,14 +291,6 @@
     </footer>
     <script type="module" src="../javascripts/exo.js"></script>
     <script type="module" src="../javascripts/motion.js"></script>
-    <script>
-      window.formspree =
-        window.formspree ||
-        function () {
-          ;(formspree.q = formspree.q || []).push(arguments)
-        }
-      formspree('initForm', { formElement: '#my-form', formId: 'mbglqzwl' })
-    </script>
-    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+    <script type="module" src="../javascripts/subscription.js"></script>
   </body>
 </html>
