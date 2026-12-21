@@ -23,7 +23,7 @@
   background: var(--bg2);
   border: 0;
   width: 100%;
-  cursor: url(../images/cursor.svg) 5 3, auto;
+  cursor: default;
   font: inherit;
   font-weight: 400;
   font-size: clamp(20px, 2.2vw, 26px);
@@ -37,7 +37,7 @@
 .care .cl::after { right: 28px; }
 .care .cl__head { padding-right: 36px; }
 .cl__foot { display: flex; justify-content: space-between; align-items: end; margin-top: auto; }
-.clear-list { background: none; border: 0; padding: 6px 0; cursor: url(../images/cursor.svg) 5 3, auto; font-size: 17px; }
+.clear-list { background: none; border: 0; padding: 6px 0; cursor: default; font-size: 17px; }
 .clear-list:hover { text-decoration: underline; }
 .clear-list:disabled { visibility: hidden; }
 .care-note { max-width: 510px; margin: 50px auto 0; text-align: center; }
@@ -88,7 +88,7 @@
 #pet-menu input { background: var(--bg); margin-bottom: 6px; }
 #pet-menu input::placeholder { color: var(--muted); }
 .pet-results { max-height: min(210px, 32dvh); overflow-y: auto; overscroll-behavior: contain; }
-.pet-results button { cursor: url(../images/cursor.svg) 5 3, auto; }
+.pet-results button { cursor: default; }
 .pet-results button:is(:hover, :focus-visible) { background: var(--line); outline-offset: -2px; }
 .pet-results button[aria-pressed="true"] { color: var(--blush); }
 .pet-results button[aria-pressed="true"]::after { content: "✓"; float: right; }

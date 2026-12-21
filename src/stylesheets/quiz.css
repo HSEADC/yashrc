@@ -34,7 +34,7 @@
 .quiz-room .opt.chosen:not(.correct) { box-shadow: inset 0 0 0 2px var(--pink); }
 .quiz-feedback { margin-top: 24px; padding-bottom: 8px; scroll-margin-bottom: 30px; }
 .quiz-feedback p { margin-bottom: 18px; }
-#back { border: none; background: transparent; padding: 10px 0 0; margin-top: 12px; color: var(--muted); cursor: url(../images/cursor.svg) 5 3, auto; }
+#back { border: none; background: transparent; padding: 10px 0 0; margin-top: 12px; color: var(--muted); cursor: default; }
 #back:hover { color: var(--ink); }
 @media (max-width: 1000px) { .quiz-shelf { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 30px 16px; } }
 @media (max-width: 640px) {
