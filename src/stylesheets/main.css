@@ -312,7 +312,6 @@ input {
 }
 .A_button:hover {
   background-position: 100% 0;
-  transform: translateY(-3px);
   box-shadow: 0 16px 30px -14px var(--glow, rgba(210, 245, 138, 0.7));
 }
 .A_button:hover .Q_button__arrow {

@@ -77,19 +77,6 @@ $$('.A_button').forEach((btn) =>
   })
 )
 
-// ---------- [data-magnet]: кнопки и ссылки тянутся за курсором ----------
-if (finePointer && !reduce) {
-  $$('[data-magnet]').forEach((el) => {
-    el.addEventListener('pointermove', (e) => {
-      const r = el.getBoundingClientRect()
-      const x = (e.clientX - r.left - r.width / 2) * 0.25
-      const y = (e.clientY - r.top - r.height / 2) * 0.35
-      el.style.translate = `${x}px ${y}px`
-    })
-    el.addEventListener('pointerleave', () => (el.style.translate = ''))
-  })
-}
-
 // ---------- [data-tilt]: карточки наклоняются за курсором, по стеклу бежит блик ----------
 if (finePointer && !reduce) {
   $$('[data-tilt], [data-tilt-light]').forEach((el) => {
@@ -111,37 +98,6 @@ if (finePointer && !reduce) {
       el.style.removeProperty('--rx')
       el.style.removeProperty('--ry')
     })
-  })
-}
-
-// ---------- A_cursor: закладка, которая качается за мышью; над карточками превращается в бирку-подсказку ----------
-const cursor = document.querySelector('.A_cursor')
-if (cursor && finePointer && !reduce) {
-  const label = cursor.querySelector('.Q_cursor__label')
-  let cx = innerWidth / 2
-  let cy = innerHeight / 2
-  let tx = cx
-  let ty = cy
-  window.addEventListener('pointermove', (e) => {
-    tx = e.clientX
-    ty = e.clientY
-    cursor.classList.add('A_cursor--on')
-  })
-  document.addEventListener('pointerleave', () => cursor.classList.remove('A_cursor--on'))
-  const loop = () => {
-    cx += (tx - cx) * 0.18
-    cy += (ty - cy) * 0.18
-    cursor.style.transform = `translate(${cx}px, ${cy}px)`
-    cursor.style.setProperty('--tilt', Math.max(-35, Math.min(35, (tx - cx) * -0.9)).toFixed(1) + 'deg')
-    requestAnimationFrame(loop)
-  }
-  loop()
-  $$('[data-cursor]').forEach((el) => {
-    el.addEventListener('pointerenter', () => {
-      label.textContent = el.dataset.cursor
-      cursor.classList.add('A_cursor--big')
-    })
-    el.addEventListener('pointerleave', () => cursor.classList.remove('A_cursor--big'))
   })
 }
 

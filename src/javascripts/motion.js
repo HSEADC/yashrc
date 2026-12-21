@@ -53,10 +53,7 @@ $$('.btn').forEach((b) => {
     Object.assign(w.style, { width: size + 'px', height: size + 'px', left: e.clientX - r.left - size / 2 + 'px', top: e.clientY - r.top - size / 2 + 'px' })
     b.appendChild(w); w.addEventListener('animationend', () => w.remove())
   })
-  if (fine && !reduce) {
-    b.addEventListener('pointermove', (e) => { const r = b.getBoundingClientRect(); b.style.translate = `${(e.clientX - r.left - r.width / 2) * 0.22}px ${(e.clientY - r.top - r.height / 2) * 0.3}px` })
-    b.addEventListener('pointerleave', () => (b.style.translate = ''))
-  }
+
 })
 
 // ---------- наклон и блик ----------
@@ -71,21 +68,6 @@ if (fine && !reduce) {
     })
     el.addEventListener('pointerleave', () => { el.style.removeProperty('--rx'); el.style.removeProperty('--ry') })
   })
-}
-
-// ---------- курсор ----------
-if (fine && !reduce) {
-  const c = document.createElement('div'); c.className = 'm-cursor'; c.setAttribute('aria-hidden', 'true'); c.innerHTML = '<span></span>'
-  document.body.appendChild(c)
-  let x = innerWidth / 2, y = innerHeight / 2, tx = x, ty = y
-  addEventListener('pointermove', (e) => { tx = e.clientX; ty = e.clientY; c.classList.add('m-cursor--on') })
-  ;(function loop() { x += (tx - x) * 0.2; y += (ty - y) * 0.2; c.style.transform = `translate(${x}px, ${y}px)`; c.style.setProperty('--tilt', Math.max(-35, Math.min(35, (tx - x) * -0.9)).toFixed(1) + 'deg'); requestAnimationFrame(loop) })()
-  const label = c.querySelector('span')
-  const hints = [['.card', 'читать'], ['.pcard__toggle', 'выдвинуть'], ['.gf', 'открыть'], ['.opt', 'выбрать'], ['.cl li', 'отметить'], ['.sticker', 'утащить']]
-  hints.forEach(([sel, text]) => $$(sel).forEach((el) => {
-    el.addEventListener('pointerenter', () => { label.textContent = text; c.classList.add('m-cursor--big') })
-    el.addEventListener('pointerleave', () => c.classList.remove('m-cursor--big'))
-  }))
 }
 
 // ---------- закладка-прогресс и прячущаяся шапка ----------
