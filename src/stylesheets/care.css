@@ -1,0 +1,107 @@
+.care { max-width: 1130px; }
+.care-picker {
+  position: relative;
+  z-index: 3;
+  margin: 34px auto 80px;
+  max-width: 660px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-radius: 26px;
+  background: var(--bg2);
+  border: 1px solid var(--line);
+  padding: 14px 24px 14px 14px;
+}
+.care-picker img { width: 90px; height: 90px; border-radius: 16px; }
+.care-picker img[hidden] { display: none; }
+.care-picker > div { flex: 1; min-width: 0; }
+.care-picker label { display: block; font-size: 16px; color: var(--muted); }
+.care-picker select, #pet-trigger {
+  display: block;
+  color-scheme: dark;
+  color: var(--ink);
+  background: var(--bg2);
+  border: 0;
+  width: 100%;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 400;
+  font-size: clamp(20px, 2.2vw, 26px);
+  text-align: left;
+  padding: 5px 0;
+  border-bottom: 2px solid var(--pet-color);
+}
+.care .checklists { row-gap: 84px; }
+.care .cl { scroll-margin-top: 140px; min-width: 0; background: var(--paper); }
+.care .cl__tab { background: var(--pet-color); color: var(--pet-text); font-weight: 400; }
+.care .cl::after { right: 28px; }
+.care .cl__head { padding-right: 36px; }
+.cl__foot { display: flex; justify-content: space-between; align-items: end; margin-top: auto; }
+.clear-list { background: none; border: 0; padding: 6px 0; cursor: pointer; font-size: 17px; }
+.clear-list:hover { text-decoration: underline; }
+.clear-list:disabled { visibility: hidden; }
+.care-note { max-width: 510px; margin: 50px auto 0; text-align: center; }
+@media (max-width: 680px) {
+  .care-picker { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 8px 12px; padding: 12px; }
+  .care-picker img { width: 58px; height: 64px; }
+  .care-picker .species-list { grid-column: 2; font-size: 17px; }
+  .care-picker select, #pet-trigger { font-size: clamp(17px, 5vw, 24px); }
+  .care .cl { transform: none; padding: 18px; }
+  .care .cl__tab { left: 12px; font-size: 17px; padding-inline: 12px; }
+  .care .cl__head h3 { font-size: 28px; }
+}
+.care-picker [hidden], #pet-trigger[hidden] { display: none; }
+#pet-trigger { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+#pet-trigger::after {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border: solid var(--blush);
+  border-width: 0 2px 2px 0;
+  transform: translate(-4px, -2px) rotate(45deg);
+}
+#pet-trigger[aria-expanded="true"]::after { transform: translate(-4px, 2px) rotate(225deg); }
+#pet-menu {
+  position: absolute;
+  left: 124px;
+  top: calc(100% - 14px);
+  width: min(340px, 100% - 140px);
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--bg2);
+  box-shadow: 0 16px 42px #0007;
+  font-size: 18px;
+  scroll-margin-block: 16px;
+}
+#pet-menu input, .pet-results button {
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  border-radius: 10px;
+  padding: 9px 12px;
+}
+#pet-menu input { background: var(--bg); margin-bottom: 6px; }
+#pet-menu input::placeholder { color: var(--muted); }
+.pet-results { max-height: min(210px, 32dvh); overflow-y: auto; overscroll-behavior: contain; }
+.pet-results button { cursor: pointer; }
+.pet-results button:is(:hover, :focus-visible) { background: var(--line); outline-offset: -2px; }
+.pet-results button[aria-pressed="true"] { color: var(--blush); }
+.pet-results button[aria-pressed="true"]::after { content: "✓"; float: right; }
+#pet-menu p { padding: 10px 12px; }
+@media (max-width: 680px) {
+  #pet-menu { width: 100%; left: 0; top: calc(100% + 4px); }
+}
+.care-picker { max-width: 760px; }
+.care-picker .care-links { flex: none; display: grid; gap: 8px; justify-items: start; font-size: 18px; }
+#care-pdf { display: block; background: var(--paper); color: var(--graphite); padding: 9px 16px; border-radius: 32px; font-weight: 400; }
+#care-pdf:is(:hover, :focus-visible) { background: var(--blush); }
+@media (max-width: 680px) {
+  .care-links { grid-column: 1 / -1; margin-top: 8px; }
+  .care-picker .care-links .species-list { grid-column: auto; }
+  .care-picker .care-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; font-size: 16px; }
+}

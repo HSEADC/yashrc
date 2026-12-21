@@ -1,17 +1,13 @@
+import './typography.js'
+import { toggle } from './menu.js'
+import { care } from './care.js'
+import { bindList } from './marks.js'
 // ЯЩРЦ · главная. Интерактив и анимации по классам UDF.
 // Всё, что двигается, выключается при prefers-reduced-motion.
 
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)]
-
-// ---------- O_menu: закрываем мобильное меню по клику на пункт ----------
-const toggle = document.getElementById('menu')
-$$('.O_menu a').forEach((a) =>
-  a.addEventListener('click', () => {
-    if (toggle) toggle.checked = false
-  })
-)
 
 // ---------- появление при прокрутке: [data-reveal] → .is-visible ----------
 const revealer = new IntersectionObserver(
@@ -187,19 +183,12 @@ if (teaser) {
       $$('.A_option', teaser).forEach((o) => o.classList.remove('A_option--picked'))
       opt.classList.add('A_option--picked')
       bars[1]?.classList.add('Q_progress__bar--on')
-      setTimeout(() => (location.href = 'pages/test.html'), 650)
+      setTimeout(() => (location.href = 'pages/test.html?quiz=match&first=' + $$('.A_option', teaser).indexOf(opt)), 650)
     })
   )
 }
 
 // ---------- M_checklist: отметки запоминаются, полный список — всплеск стикеров ----------
-const KEY = 'yashrc-checklists'
-let saved = {}
-try {
-  saved = JSON.parse(localStorage.getItem(KEY) || '{}')
-} catch (e) {
-  saved = {}
-}
 function burst(x, y, src) {
   if (reduce) return
   for (let i = 0; i < 8; i++) {
@@ -218,35 +207,26 @@ function burst(x, y, src) {
     img.addEventListener('animationend', () => img.remove())
   }
 }
-$$('[data-checklist]').forEach((list) => {
-  const items = $$('.A_checklist__item', list)
-  const sticker = list.querySelector('.Q_sticker')
-  const check = () => {
-    const all = items.every((li) => li.classList.contains('A_checklist__item--done'))
-    list.classList.toggle('M_checklist--done', all)
-    return all
-  }
-  items.forEach((li) => {
-    if (saved[li.dataset.id]) li.classList.add('A_checklist__item--done')
-    li.addEventListener('click', (e) => {
-      li.classList.toggle('A_checklist__item--done')
-      saved[li.dataset.id] = li.classList.contains('A_checklist__item--done')
-      try {
-        localStorage.setItem(KEY, JSON.stringify(saved))
-      } catch (err) {
-        /* без хранилища просто не запоминаем */
-      }
-      if (check() && sticker) burst(e.clientX, e.clientY, sticker.src)
-    })
+$$('[data-checklist]').forEach(list => {
+  const pet = list.dataset.checklist
+  const offset = Number(list.dataset.stage) * 2
+  const items = care[pet].slice(offset, offset + 2).map((text, index) => {
+    const item = document.createElement('li')
+    item.className = 'A_checklist__item'
+    item.dataset.id = [pet, list.id, index].join(':')
+    item.appendChild(document.createElement('span')).textContent = text
+    list.querySelector('ul').appendChild(item)
+    return item
   })
-  check()
+  bindList(items, 'A_checklist__item--done', count => {
+    list.classList.toggle('M_checklist--done', count === items.length)
+  })
+  list.addEventListener('click', e => {
+    if (e.target.closest('li') && list.classList.contains('M_checklist--done')) {
+      burst(e.clientX, e.clientY, list.querySelector('.Q_sticker').src)
+    }
+  })
 })
-
-// ---------- O_ticket: после отправки формы закладка вытягивается ----------
-const form = document.getElementById('my-form')
-if (form) {
-  form.addEventListener('submit', () => form.closest('.O_ticket')?.classList.add('O_ticket--sent'))
-}
 
 // ---------- A_title: буквы подпрыгивают волной при наведении ----------
 function splitLetters(el) {
@@ -254,7 +234,7 @@ function splitLetters(el) {
     [...node.childNodes].forEach((n) => {
       if (n.nodeType === 3 && n.textContent.trim()) {
         const frag = document.createDocumentFragment()
-        n.textContent.split(/(\s+)/).forEach((part) => {
+        n.textContent.split(/([ \t\r\n]+)/).forEach((part) => {
           if (!part || /^\s+$/.test(part)) return frag.appendChild(document.createTextNode(part))
           const w = document.createElement('span')
           w.className = 'Q_word-box'

@@ -1,3 +1,4 @@
+@import "./navigation.css";
 /* ЯЩРЦ · «Картотека видов» — главная по методологии UDF
    Порядок файла повторяет уровни UDF:
    1. константы  2. переменные  3. кварки Q_  4. атомы A_  5. молекулы M_
@@ -256,18 +257,6 @@ input {
   transform: rotate(var(--sr)) translate(var(--sx), var(--sy));
   transition: transform 0.6s var(--ease-bounce);
 }
-.Q_scroll-progress {
-  position: fixed;
-  right: clamp(12px, 2vw, 28px);
-  top: 0;
-  z-index: 60;
-  width: 14px;
-  height: calc(var(--p, 0) * 160px + 24px);
-  background: var(--c-pink);
-  clip-path: var(--bookmark);
-  pointer-events: none;
-  transition: height 0.12s linear;
-}
 .Q_ripple {
   position: absolute;
   border-radius: 50%;
@@ -441,10 +430,11 @@ a.A_stamp:hover {
 .A_title.is-visible::after {
   transform: scaleY(1);
 }
+.hero-line { display: block; white-space: nowrap; }
 .A_hero__title {
-  max-width: 15ch;
+  max-width: 100%;
   margin-inline: auto;
-  font-size: var(--fs-hero);
+  font-size: min(var(--fs-hero), 13.6vw);
   line-height: 0.9;
   letter-spacing: -0.02em;
 }
@@ -648,26 +638,12 @@ a.A_stamp:hover {
   font-size: var(--fs-small);
   color: rgba(255, 255, 255, 0.75);
 }
-.A_footer__link {
-  position: relative;
-  transition: color 0.25s;
-}
-.A_footer__link:hover {
-  color: var(--c-blush);
-}
-.A_footer__link--accent {
-  color: var(--c-lime);
-}
 .A_footer__word {
   display: flex;
   justify-content: center;
   margin-top: 30px;
   font-size: clamp(120px, 26vw, 400px);
-  color: rgba(247, 242, 243, 0.1);
-  transition: color 0.5s;
-}
-.A_footer__word:hover {
-  color: rgba(247, 242, 243, 0.22);
+  color: var(--c-pink);
 }
 .A_footer__letter {
   display: inline-block;
@@ -675,9 +651,6 @@ a.A_stamp:hover {
 }
 .A_footer__word:hover .A_footer__letter {
   transform: translateY(calc(var(--i) * -6px - 8px));
-}
-.A_footer__word:hover .A_footer__letter:nth-child(odd) {
-  color: rgba(240, 168, 196, 0.35);
 }
 .A_footer__word:hover .Q_logo__mark {
   animation: swing 1.2s var(--ease) infinite;
@@ -742,19 +715,14 @@ a.A_stamp:hover {
 }
 .Q_folder__back {
   position: absolute;
-  inset: 12% 0 0 0;
-  border-radius: 26px;
-  background: rgba(var(--t), 0.34);
+  inset: 12% 0 0;
 }
 .Q_folder__back::before {
   content: "";
   position: absolute;
-  left: 0;
-  top: -11%;
-  width: 40%;
-  height: 22%;
-  border-radius: 18px 18px 0 0;
-  background: rgba(var(--t), 0.34);
+  inset: -11% 0 0;
+  background: rgba(var(--t), .34);
+  mask: url("../images/folder-back.svg") center / 100% 100% no-repeat;
 }
 .Q_folder__back::after {
   content: "";
@@ -1499,9 +1467,11 @@ a.A_stamp:hover {
     --fs-lead: 18px;
     --btn-h: 50px;
   }
+}
+@media (max-width: 1024px) {
   .O_header { gap: 12px; height: 56px; padding: 0 8px 0 18px; }
   .O_header .A_button { display: none; }
-  .A_logo { font-size: 30px; }
+  .A_logo:not(.A_footer__word) { font-size: 30px; }
   .A_burger {
     display: grid;
     gap: 5px;
@@ -1522,6 +1492,7 @@ a.A_stamp:hover {
   .O_menu {
     position: fixed;
     inset: 0;
+    overflow-y: auto;
     z-index: 35;
     display: flex;
     flex-direction: column;
@@ -1535,6 +1506,8 @@ a.A_stamp:hover {
   .Q_menu-toggle:checked ~ .O_menu { clip-path: circle(150% at calc(100% - 40px) 40px); }
   .Q_menu-toggle:checked ~ .O_menu .A_menu__link { opacity: 1; translate: 0 0; transition-delay: calc(var(--i) * 60ms + 0.2s); }
   .O_menu .A_button { margin-top: auto; justify-content: space-between; }
+}
+@media (max-width: 640px) {
   .C_fan { grid-template-columns: 1fr 1fr; gap: 40px 14px; }
   .C_fan .M_folder:nth-child(3) { grid-column: 1 / -1; width: 70% !important; justify-self: center; }
   .A_folder__title { font-size: 24px; }
@@ -1558,7 +1531,7 @@ a.A_stamp:hover {
   .W_ticket-stack { padding: 24px 12px; }
   .Q_stack-card { inset: 24px 12px; }
   .A_cursor { display: none; }
-  .Q_scroll-progress { display: none; }
+
 }
 @media (hover: none) {
   .A_cursor { display: none; }
@@ -1711,3 +1684,8 @@ input, textarea { cursor: text; }
 .A_cursor { display: none !important; }
 /* знак-закладка в логотипе шапки — розовый */
 .O_header .A_logo .Q_logo__mark, .O_menu .A_logo .Q_logo__mark { color: var(--c-pink); }
+.M_checklist__head { padding-right: 48px; }
+.M_checklist .Q_bookmark { right: 28px; height: 24px; }
+.M_checklist:hover .Q_bookmark { height: 32px; }
+.M_checklist .A_stamp { margin-top: auto; }
+.M_checklist .C_checklist__items { margin-bottom: 20px; }

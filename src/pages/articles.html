@@ -12,8 +12,15 @@
     <link rel="icon" href="../images/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
+    <meta property="og:title" content="Статьи — Ящрц" />
+    <meta property="og:image" content="https://hseadc.github.io/yashrc/yashrc-catalog.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="628" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://hseadc.github.io/yashrc/yashrc-catalog.png" />
   </head>
   <body id="top">
+    <a class="Q_scroll-progress" href="#top" aria-label="В начало страницы" title="Наверх"></a>
     <input class="menu-toggle" type="checkbox" id="menu" />
 
     <header class="header">
@@ -21,7 +28,7 @@
       <nav class="header__nav" aria-label="Разделы">
         <a href="../pages/articles.html" aria-current="page">статьи</a>
         <a href="../pages/dictionary.html">справочник</a>
-        <a href="../pages/test.html">тест</a>
+        <a href="../pages/test.html">тесты</a>
         <a href="../pages/checklists.html">чек-листы</a>
         <a href="../pages/about.html">о&nbsp;нас</a>
       </nav>
@@ -33,7 +40,7 @@
       <a href="../index.html">главная</a>
       <a href="../pages/articles.html">статьи</a>
       <a href="../pages/dictionary.html">справочник</a>
-      <a href="../pages/test.html">тест</a>
+      <a href="../pages/test.html">тесты</a>
       <a href="../pages/checklists.html">чек-листы</a>
       <a href="../pages/about.html">о&nbsp;нас</a>
       <a class="btn btn--pink" href="../index.html#abonement">подписаться</a>
@@ -50,7 +57,7 @@
           <button type="button" data-filter="reptiles" aria-pressed="false" style="--tc: #4e6b4a; --tt: #fff">рептилии</button>
           <button type="button" data-filter="amphibians" aria-pressed="false" style="--tc: #e0784a; --tt: #fff">амфибии</button>
           <button type="button" data-filter="spiders" aria-pressed="false" style="--tc: #f0a8c4; --tt: #1e1e21">пауки</button>
-          <button type="button" data-filter="guides" aria-pressed="false" style="--tc: #ff4d77; --tt: #fff">гайды</button>
+          <button type="button" data-filter="start" aria-pressed="false" style="--tc: #ff4d77; --tt: #fff">другое</button>
         </div>
         <div class="tabs-line"></div>
       </section>
@@ -71,16 +78,16 @@
             <div class="card__body">
               <h3 class="card__title">Ящерицы: с&nbsp;кого начать</h3>
               <p class="card__text">Гекконы, агамы и&nbsp;сцинки: кто спокойнее и&nbsp;проще в&nbsp;уходе</p>
-              <p class="card__foot"><span>в&nbsp;работе</span><span>скоро</span></p>
+              <p class="card__foot"><span>в&nbsp;работе</span><span>читать фрагмент ↗</span></p>
             </div>
           </a>
-          <a class="card" href="../pages/articles/how-to-choose-first-exota.html" data-cat="guides">
+          <a class="card" href="../pages/articles/how-to-choose-first-exota.html" data-cat="start">
             <span class="bookmark bookmark--lime"></span>
-            <div class="card__img"><img src="../images/articles/first.jpg" alt="" loading="lazy" /><span class="chip">гайд</span><span class="stamp">пишем</span></div>
+            <div class="card__img"><img src="../images/articles/first.jpg" alt="" loading="lazy" /><span class="chip">другое</span><span class="stamp">пишем</span></div>
             <div class="card__body">
               <h3 class="card__title">Как выбрать первого экзота</h3>
               <p class="card__text">Вопросы, которые стоит задать себе до&nbsp;похода в&nbsp;зоомагазин</p>
-              <p class="card__foot"><span>в&nbsp;работе</span><span>скоро</span></p>
+              <p class="card__foot"><span>в&nbsp;работе</span><span>читать фрагмент ↗</span></p>
             </div>
           </a>
           <a class="card" href="../pages/articles/soon.html" data-cat="mammals">
@@ -92,9 +99,9 @@
               <p class="card__foot"><span>6&nbsp;минут</span><span>скоро</span></p>
             </div>
           </a>
-          <a class="card" href="../pages/articles/soon.html" data-cat="guides">
+          <a class="card" href="../pages/articles/soon.html" data-cat="start">
             <span class="bookmark bookmark--pink"></span>
-            <div class="card__img"><img src="../images/articles/vet.jpg" alt="" loading="lazy" /><span class="chip">гайд</span><span class="stamp">пишем</span></div>
+            <div class="card__img"><img src="../images/articles/vet.jpg" alt="" loading="lazy" /><span class="chip">другое</span><span class="stamp">пишем</span></div>
             <div class="card__body">
               <h3 class="card__title">Как найти ветеринара для&nbsp;экзота</h3>
               <p class="card__text">Врачей для экзотов мало&nbsp;— лучше найти заранее</p>
@@ -158,13 +165,11 @@
           <div class="libstack"><div class="ticket">
             <img class="sticker" src="../images/stickers/lizard.svg" alt="" />
             <div class="ticket__head"><b>читательский билет</b><span class="code">№&nbsp;0001</span></div>
-            <form id="my-form" class="form">
+            <form id="my-form" action="https://formspree.io/f/mbglqzwl" method="post" class="form">
               <label for="email">почта читателя</label>
               <input class="form__field" type="email" id="email" name="email" placeholder="you@mail.ru" required data-fs-field />
-              <span class="form__note" data-fs-error="email"></span>
               <button class="btn btn--dark" type="submit" data-fs-submit-btn>выдать абонемент</button>
               <p class="form__note" data-fs-success></p>
-              <p class="form__note" data-fs-error></p>
             </form>
           </div></div>
         </div>
@@ -176,7 +181,7 @@
           <a class="A_footer__link" href="../index.html">главная</a>
           <a class="A_footer__link" href="../pages/articles.html">статьи</a>
           <a class="A_footer__link" href="../pages/dictionary.html">справочник</a>
-          <a class="A_footer__link" href="../pages/test.html">тест</a>
+          <a class="A_footer__link" href="../pages/test.html">тесты</a>
           <a class="A_footer__link" href="../pages/checklists.html">чек-листы</a>
           <a class="A_footer__link" href="../pages/about.html">о&nbsp;нас</a>
           <a class="A_footer__link A_footer__link--accent" href="../pages/styleguide.html">стайлгайд</a>
@@ -184,7 +189,6 @@
         <div class="C_footer__nav">
           <a class="A_footer__link" href="https://t.me/yashrc_media" target="_blank" rel="noopener">telegram ↗</a>
           <a class="A_footer__link" href="https://www.instagram.com/yashrc_media" target="_blank" rel="noopener">instagram* ↗</a>
-          <a class="A_footer__link" href="#top">наверх ↑</a>
         </div>
       </div>
       <a class="A_footer__word A_logo" href="../index.html" aria-label="на главную"><span class="Q_logo__word"><span class="A_footer__letter" style="--i: 0">я</span><span class="A_footer__letter" style="--i: 1">щ</span><span class="A_footer__letter" style="--i: 2">р</span><span class="A_footer__letter" style="--i: 3">ц</span></span><i class="Q_logo__mark"></i></a>
@@ -195,14 +199,6 @@
     </footer>
     <script type="module" src="../javascripts/exo.js"></script>
     <script type="module" src="../javascripts/motion.js"></script>
-    <script>
-      window.formspree =
-        window.formspree ||
-        function () {
-          ;(formspree.q = formspree.q || []).push(arguments)
-        }
-      formspree('initForm', { formElement: '#my-form', formId: 'mbglqzwl' })
-    </script>
-    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+    <script type="module" src="../javascripts/subscription.js"></script>
   </body>
 </html>

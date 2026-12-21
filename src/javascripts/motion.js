@@ -1,3 +1,4 @@
+import './typography.js'
 // ЯЩРЦ · движение для внутренних страниц: появление, буквы, кнопки,
 // наклон карточек, курсор, закладка-прогресс, стикеры, которые можно утащить.
 
@@ -24,7 +25,7 @@ function splitLetters(el) {
     ;[...node.childNodes].forEach((n) => {
       if (n.nodeType === 3 && n.textContent.trim()) {
         const frag = document.createDocumentFragment()
-        n.textContent.split(/(\s+)/).forEach((part) => {
+        n.textContent.split(/([ \t\r\n]+)/).forEach((part) => {
           if (/^\s+$/.test(part) || !part) { frag.appendChild(document.createTextNode(part)); return }
           const w = document.createElement('span')
           w.className = 'm-word'
@@ -32,7 +33,7 @@ function splitLetters(el) {
           frag.appendChild(w)
         })
         n.replaceWith(frag)
-      } else if (n.nodeType === 1 && !n.matches('img, .pill-img')) walk(n)
+      } else if (n.nodeType === 1 && !n.matches('img, .pill-img, .logo')) walk(n)
     })
   }
   walk(el)
@@ -88,12 +89,12 @@ if (fine && !reduce) {
 }
 
 // ---------- закладка-прогресс и прячущаяся шапка ----------
-const bar = document.createElement('div'); bar.className = 'm-progress'; bar.setAttribute('aria-hidden', 'true'); document.body.appendChild(bar)
+const bar = document.querySelector('.Q_scroll-progress')
 const header = document.querySelector('.header'); const menu = document.getElementById('menu')
 let last = scrollY
 addEventListener('scroll', () => {
   const max = document.documentElement.scrollHeight - innerHeight
-  bar.style.setProperty('--p', max > 0 ? (scrollY / max).toFixed(3) : 0)
+  bar?.style.setProperty('--p', max > 0 ? (scrollY / max).toFixed(3) : 0)
   if (header) header.classList.toggle('header--hidden', !(menu && menu.checked) && scrollY > last && scrollY > 300)
   last = scrollY
 }, { passive: true })
@@ -145,16 +146,3 @@ if (tabs.length) {
     })
   )
 }
-
-// ---------- форма подписки: сообщения по-русски вместо стандартных англоязычных ----------
-const ruText = (el) => {
-  const t = el.textContent.trim()
-  if (!t) return
-  if (/thank/i.test(t)) el.textContent = 'Готово! Абонемент выдан — первая карточка придёт на почту'
-  else if (/email/i.test(t) && /valid|invalid|should/i.test(t)) el.textContent = 'Кажется, в почте опечатка — проверьте собачку'
-  else if (/required|missing/i.test(t)) el.textContent = 'Нужна почта, чтобы выдать абонемент'
-  else if (/[a-z]{4,}/i.test(t) && !/[а-я]/i.test(t)) el.textContent = 'Что-то пошло не так — попробуйте ещё раз чуть позже'
-}
-$$('[data-fs-success], [data-fs-error]').forEach((el) => {
-  new MutationObserver(() => ruText(el)).observe(el, { childList: true, characterData: true, subtree: true })
-})
