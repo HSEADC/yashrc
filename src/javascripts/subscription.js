@@ -1,3 +1,4 @@
+import './brandCursor.js'
 const form = document.querySelector('#my-form')
 const email = form.querySelector('[name="email"]')
 const button = form.querySelector('[type="submit"]')

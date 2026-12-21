@@ -1,0 +1,26 @@
+#yashrc-pointer {
+  display: none;
+  position: fixed;
+  inset: 0 auto auto 0;
+  width: 32px;
+  height: 32px;
+  z-index: 2147483647;
+  pointer-events: none;
+  transition: none;
+  animation: none;
+  will-change: transform;
+}
+#yashrc-pointer svg { display: block; width: 32px; height: 32px; }
+#yashrc-pointer * { pointer-events: none !important; }
+@media (any-pointer: fine) {
+  html.has-yashrc-pointer #yashrc-pointer { display: block; }
+  html.has-yashrc-pointer, html.has-yashrc-pointer *,
+  html.has-yashrc-pointer *::before, html.has-yashrc-pointer *::after {
+    cursor: none !important;
+  }
+}
+#yashrc-pointer > svg { position:absolute; inset:0; display:none; }
+#yashrc-pointer[data-mode="arrow"] > svg:nth-child(1),
+#yashrc-pointer[data-mode="link"] > svg:nth-child(2),
+#yashrc-pointer[data-mode="paw"] > svg:nth-child(3) { display:block; }
+#yashrc-pointer > svg:nth-child(3) { width:36px; height:36px; left:1px; top:-7px; }
