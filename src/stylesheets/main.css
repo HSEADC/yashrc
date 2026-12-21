@@ -304,7 +304,7 @@ input {
   font-weight: 400;
   color: var(--fg);
   background: linear-gradient(110deg, var(--b1) 0 45%, var(--b2) 55% 100%) 0 0 / 230% 100%;
-  cursor: url(../images/cursor-link.svg) 5 3, pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   transition:
     background-position 0.6s var(--ease),
     transform 0.35s var(--ease-bounce),
@@ -537,7 +537,7 @@ a.A_stamp:hover {
   font-size: 19px;
   font-weight: 400;
   text-align: left;
-  cursor: url(../images/cursor-link.svg) 5 3, pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   transition: background 0.3s, transform 0.35s var(--ease-bounce);
 }
 .A_option:hover {
@@ -576,7 +576,7 @@ a.A_stamp:hover {
   border-bottom: 1px dashed rgba(30, 30, 33, 0.2);
   font-size: 18px;
   line-height: 1.2;
-  cursor: url(../images/cursor-link.svg) 5 3, pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   transition: color 0.3s, transform 0.3s var(--ease);
 }
 .A_checklist__item:hover {
@@ -706,7 +706,7 @@ a.A_stamp:hover {
   display: block;
   aspect-ratio: 1.18;
   isolation: isolate;
-  transform: rotate(var(--r, 0deg)) translateY(var(--lift, 0));
+  transform: rotate(var(--r, 0deg));
   transition: transform 0.6s var(--ease-bounce);
 }
 .M_folder:hover {
@@ -754,19 +754,19 @@ a.A_stamp:hover {
   object-fit: cover;
   border-radius: 8px;
 }
-.Q_folder__photo:nth-of-type(1) {
+.Q_folder__photo:nth-child(2) {
   left: 12%;
   transform: rotate(-8deg);
 }
-.Q_folder__photo:nth-of-type(2) {
+.Q_folder__photo:nth-child(3) {
   left: 42%;
   top: 5%;
   transform: rotate(7deg);
 }
-.M_folder:hover .Q_folder__photo:nth-of-type(1) {
+.M_folder:hover .Q_folder__photo:nth-child(2) {
   transform: translate(-10px, -26px) rotate(-16deg);
 }
-.M_folder:hover .Q_folder__photo:nth-of-type(2) {
+.M_folder:hover .Q_folder__photo:nth-child(3) {
   transform: translate(12px, -32px) rotate(15deg);
 }
 .W_folder__front {
@@ -1057,7 +1057,7 @@ a.A_stamp:hover {
   position: relative;
   aspect-ratio: 1.02;
   perspective: 1400px;
-  cursor: url(../images/cursor-link.svg) 5 3, pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   transform: rotate(var(--r, 0deg)) translateY(var(--lift, 0));
   transition: transform 0.5s var(--ease-bounce);
 }
@@ -1480,7 +1480,7 @@ a.A_stamp:hover {
     margin-left: auto;
     border-radius: 50%;
     background: var(--c-ink);
-    cursor: url(../images/cursor-link.svg) 5 3, pointer;
+    cursor: url(../images/cursor.svg) 5 3, auto;
     transition: transform 0.4s var(--ease-bounce);
   }
   .A_burger:active { transform: scale(0.9); }
@@ -1571,11 +1571,11 @@ a.A_stamp:hover {
   white-space: nowrap;
 }
 .Q_sticker--drag {
-  cursor: url(../images/cursor-grab.svg) 16 4, grab;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   touch-action: none;
 }
 .Q_sticker--dragging {
-  cursor: url(../images/cursor-grab.svg) 16 4, grabbing;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   transition: none !important;
   z-index: 50;
   filter: drop-shadow(0 22px 24px rgba(0, 0, 0, 0.45));
@@ -1668,16 +1668,15 @@ a.A_stamp:hover {
 }
 .A_cursor.A_cursor--big::after { opacity: 0; }
 
-/* фирменный курсор-стрелка вместо системного: розовая стрелка с графитовым контуром и белой обводкой, как стикер;
-   над ссылками и кнопками — лаймовая, над стикерами — лавандовая закладка «утащить» */
+/* Единая фирменная стрелка для наведения. */
 html, body { cursor: url(../images/cursor.svg) 5 3, auto; }
-a, button, [role="button"], label, summary, select, [data-tilt], [data-cursor] { cursor: url(../images/cursor-link.svg) 5 3, pointer; }
+a, button, [role="button"], label, summary, select, [data-tilt], [data-cursor] { cursor: url(../images/cursor.svg) 5 3, auto; }
 input, textarea { cursor: text; }
 .A_cursor:not(.A_cursor--big) { opacity: 0 !important; }
 .A_cursor.A_cursor--big { translate: 16px 22px; rotate: calc(var(--tilt, 0deg) * 0.3 - 5deg); transform-origin: 0 0; }
 .A_cursor.A_cursor--big::after { display: none; }
-.Q_sticker, .Q_title-sticker { cursor: url(../images/cursor-grab.svg) 16 4, grab; }
-.Q_sticker--dragging { cursor: url(../images/cursor-grab.svg) 16 4, grabbing; }
+.Q_sticker, .Q_title-sticker { cursor: url(../images/cursor.svg) 5 3, auto; }
+.Q_sticker--dragging { cursor: url(../images/cursor.svg) 5 3, auto; }
 
 /* без подсказки-бирки у курсора: везде остаётся фирменная стрелка */
 .A_cursor { display: none !important; }
@@ -1688,3 +1687,14 @@ input, textarea { cursor: text; }
 .M_checklist:hover .Q_bookmark { height: 32px; }
 .M_checklist .A_stamp { margin-top: auto; }
 .M_checklist .C_checklist__items { margin-bottom: 20px; }
+
+
+/* Двигаются детали папки, область ссылки остаётся на месте. */
+.C_fan .M_folder > * {
+  pointer-events: none;
+  translate: 0 var(--lift, 0px);
+  transition: translate .6s var(--ease-bounce), transform .6s var(--ease-bounce);
+}
+@media (prefers-reduced-motion: reduce) {
+  .C_fan .M_folder > * { transition: none; }
+}

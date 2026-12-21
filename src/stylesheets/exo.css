@@ -135,7 +135,7 @@ button {
   font-weight: 400;
   background: var(--ink);
   color: var(--graphite);
-  cursor: url(../images/cursor-link.svg) 5 3, pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   transition: transform 0.25s;
 }
 .btn::after { content: "↗"; }
@@ -439,7 +439,7 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
   position: relative;
   aspect-ratio: 1.02;
   perspective: 1400px;
-  cursor: url(../images/cursor-link.svg) 5 3, pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
 }
 .flip:nth-child(3n+1) { transform: rotate(-2deg); }
 .flip:nth-child(3n+2) { transform: rotate(1.5deg); }
@@ -539,7 +539,7 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
   background: rgba(255, 255, 255, 0.16);
   font-size: 19px;
   text-align: left;
-  cursor: url(../images/cursor-link.svg) 5 3, pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   transition: background 0.2s, transform 0.2s;
 }
 .opt b {
@@ -654,7 +654,7 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
   border-bottom: 1px dashed rgba(30, 30, 33, 0.2);
   font-size: 18px;
   line-height: 1.2;
-  cursor: url(../images/cursor-link.svg) 5 3, pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
 }
 .cl li::before {
   content: "";
@@ -803,7 +803,7 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
   border: 0;
   background: none;
   text-align: left;
-  cursor: url(../images/cursor-link.svg) 5 3, pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
 }
 .pcard__toggle .sticker { width: 60px; }
 .pcard__toggle h3 { font-size: 34px; line-height: 1; }
@@ -989,7 +989,7 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
     margin-left: auto;
     border-radius: 50%;
     background: var(--ink);
-    cursor: url(../images/cursor-link.svg) 5 3, pointer;
+    cursor: url(../images/cursor.svg) 5 3, auto;
   }
   .header__burger span { width: 16px; height: 1.6px; background: var(--graphite); }
   .menu {

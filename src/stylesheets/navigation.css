@@ -8,7 +8,7 @@
   height: max(44px, 24px + var(--p, 0) * 160px);
   display: flex;
   justify-content: center;
-  cursor: pointer;
+  cursor: url(../images/cursor.svg) 5 3, auto;
 }
 .Q_scroll-progress::before, .A_footer__link--accent::before {
   content: "";

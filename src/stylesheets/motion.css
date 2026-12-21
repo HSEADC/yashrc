@@ -138,7 +138,7 @@
 
 /* стикеры можно утащить мышкой — они вернутся на место */
 .sticker {
-  cursor: url(../images/cursor-grab.svg) 16 4, grab;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   touch-action: none;
   transition: transform 0.6s var(--m-bounce), translate 0.6s var(--m-bounce);
 }
@@ -146,7 +146,7 @@
   transform: rotate(-10deg) scale(1.1);
 }
 .m-dragging {
-  cursor: url(../images/cursor-grab.svg) 16 4, grabbing;
+  cursor: url(../images/cursor.svg) 5 3, auto;
   transition: none !important;
   z-index: 50;
   filter: drop-shadow(0 22px 24px rgba(0, 0, 0, 0.45));
@@ -257,16 +257,15 @@
   .pcard.open .pcard__toggle > span:first-of-type { margin-right: 14px; }
 }
 
-/* фирменный курсор-стрелка вместо системного: розовая стрелка с графитовым контуром и белой обводкой, как стикер;
-   над ссылками и кнопками — лаймовая, над стикерами — лавандовая закладка «утащить» */
+/* Единая фирменная стрелка для наведения. */
 html, body { cursor: url(../images/cursor.svg) 5 3, auto; }
-a, button, [role="button"], label, summary, select, [data-tilt], [data-cursor] { cursor: url(../images/cursor-link.svg) 5 3, pointer; }
+a, button, [role="button"], label, summary, select, [data-tilt], [data-cursor] { cursor: url(../images/cursor.svg) 5 3, auto; }
 input, textarea { cursor: text; }
 .m-cursor:not(.m-cursor--big) { opacity: 0 !important; }
 .m-cursor.m-cursor--big { translate: 16px 22px; rotate: calc(var(--tilt, 0deg) * 0.3 - 5deg); transform-origin: 0 0; }
 .m-cursor.m-cursor--big::after { display: none; }
-.sticker { cursor: url(../images/cursor-grab.svg) 16 4, grab; }
-.m-dragging { cursor: url(../images/cursor-grab.svg) 16 4, grabbing; }
+.sticker { cursor: url(../images/cursor.svg) 5 3, auto; }
+.m-dragging { cursor: url(../images/cursor.svg) 5 3, auto; }
 .pcard__toggle .code { transition: margin 0.45s var(--m-ease); }
 .pcard.open .pcard__toggle .code { margin-right: 20px; }
 
@@ -274,7 +273,7 @@ input, textarea { cursor: text; }
 /* знак-закладка в логотипе шапки — розовый */
 .header .logo__bm::before, .header .logo__bm::after { background: var(--pink, #ff4d77); }
 /* фильтр статей */
-.tabs button { font: inherit; border: 0; cursor: url(../images/cursor-link.svg) 5 3, pointer; }
+.tabs button { font: inherit; border: 0; cursor: url(../images/cursor.svg) 5 3, auto; }
 .card.is-hidden { display: none; }
 .card.is-shown { animation: m-card-in 0.6s var(--m-bounce) backwards; }
 @keyframes m-card-in { from { opacity: 0; transform: translateY(30px) scale(0.96); } }
