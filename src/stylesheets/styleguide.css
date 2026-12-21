@@ -1562,23 +1562,21 @@
   .C_sg-env { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* Носители */
-.C_sg-stories .M_sg-story {
-  min-width: 0;
-  padding: clamp(6px, 1vw, 16px);
-  gap: clamp(5px, 1vw, 14px);
+/* Носители · полноразмерные макеты из презентации */
+.C_sg-carriers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
 }
-.C_sg-stories .A_sg-story__opt { padding-inline: 5cqw; font-size: 8cqw; }
-.C_sg-stories .A_sg-story__btn { font-size: 9cqw; }
-.C_sg-stories a:focus-visible { outline: 3px solid var(--c-pink); outline-offset: 4px; }
-.C_sg-merch .M_sg-photo--strip { aspect-ratio: 16 / 9; }
-@media (max-width: 1024px) {
-  .C_sg-stories { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .C_sg-merch { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .C_sg-stories .A_lead { grid-column: 1 / -1; margin-top: 12px; }
-  .C_sg-merch .M_sg-photo--wide { aspect-ratio: 16 / 9; grid-row: auto; }
+.C_sg-carriers .M_sg-photo { aspect-ratio: 16 / 9; }
+.C_sg-carriers .M_sg-photo:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+.C_sg-carriers .M_sg-photo img { object-fit: contain; transform: none; }
+@media (max-width: 760px) {
+  .C_sg-carriers { grid-template-columns: 1fr; }
 }
-@media (max-width: 540px) {
-  .C_sg-stories { gap: 8px; }
-  .C_sg-merch .M_sg-photo figcaption { inset: auto auto 8px 8px; font-size: 14px; padding: 6px 9px; }
-}
+
+.C_sg-social { grid-template-columns: 2056fr 2399fr 3282fr; gap: clamp(8px,1vw,20px); }
+.C_sg-social .M_sg-photo:first-child:nth-last-child(odd) { grid-column:auto; }
+.C_sg-social .M_sg-photo { aspect-ratio:auto; min-width:0; }
+.C_sg-social .M_sg-photo img { display:block; width:100%; height:auto; position:static; }
+@media(max-width:760px){.C_sg-social { grid-template-columns:1fr; gap:var(--gap); }}
