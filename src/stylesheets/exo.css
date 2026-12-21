@@ -201,19 +201,14 @@ button {
 }
 .gf__back {
   position: absolute;
-  inset: 12% 0 0 0;
-  border-radius: var(--r);
-  background: rgba(var(--t), 0.34);
+  inset: 12% 0 0;
 }
 .gf__back::before {
   content: "";
   position: absolute;
-  left: 0;
-  top: -11%;
-  width: 40%;
-  height: 22%;
-  border-radius: 18px 18px 0 0;
-  background: rgba(var(--t), 0.34);
+  inset: -11% 0 0;
+  background: rgba(var(--t), .34);
+  mask: url("../images/folder-back.svg") center / 100% 100% no-repeat;
 }
 .gf__photo {
   position: absolute;
@@ -980,6 +975,8 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
 /* ---------- телефон ---------- */
 @media (max-width: 640px) {
   body { font-size: 17px; }
+}
+@media (max-width: 1024px) {
   .header { gap: 12px; height: 56px; padding: 0 8px 0 18px; }
   .header .btn { display: none; }
   .logo { font-size: 30px; }
@@ -998,7 +995,8 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
   .menu {
     position: fixed;
     inset: 0;
-    z-index: 45;
+    overflow-y: auto;
+    z-index: 35;
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -1011,6 +1009,8 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
   .menu a { font-stretch: 75%; font-size: 46px; line-height: 1.1; }
   .menu .btn { margin-top: auto; font-size: 18px; justify-content: space-between; }
   .menu-toggle:checked ~ .menu { opacity: 1; visibility: visible; }
+}
+@media (max-width: 640px) {
   .lead { font-size: 18px; }
   .fan { grid-template-columns: 1fr 1fr; gap: 40px 14px; }
   .fan .gf:nth-child(3) { grid-column: 1 / -1; width: 70% !important; justify-self: center; }
@@ -1185,3 +1185,38 @@ a.gf:hover .gf__photo:nth-of-type(2) { transform: translateY(-18px) rotate(11deg
 .logo__bm::before, .logo__bm::after { background: currentColor; }
 .logo__bm::before { height: 78%; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 89%, 0 100%); }
 .logo__bm::after { left: 50%; width: 60%; translate: -50% 0; }
+
+.pcard[id] { scroll-margin-top: 105px; }
+.species-list { color: var(--blush); font-weight: 400; }
+.species-list:hover { text-decoration: underline; }
+
+.pcard:not(.open) .pcard__inner { visibility: hidden; transition: visibility 0s .55s; }
+.pcard__links { display: grid; justify-items: start; gap: 14px; }
+.pcard__read {
+  display: block;
+  width: 100%;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+.pcard__read small { display: block; margin-bottom: 5px; font-size: 16px; color: var(--muted); }
+.pcard__read:is(:hover, :focus-visible) { color: var(--blush); }
+.excerpt { max-width: 760px; }
+.excerpt, .excerpt section { scroll-margin-top: 126px; }
+.excerpt section { padding-block: clamp(32px, 5vw, 64px); border-bottom: 1px solid var(--line); }
+.excerpt h2 { font-size: clamp(36px, 4vw, 60px); line-height: 1; margin-block: 16px 22px; text-wrap: balance; }
+.excerpt p { font-size: clamp(21px, 2vw, 28px); line-height: 1.38; }
+
+.cover { overflow: visible; }
+.cover > img { border-radius: inherit; }
+.cover .bookmark { top: -9px; width: clamp(26px, 4vw, 52px); height: clamp(72px, 11vw, 140px); right: 6%; }
+.cover img[alt="Сахарный поссум на ветке"] { object-position: center 26%; }
+#kletka::after { right: 84px; pointer-events: none; }
+#kletka .cl__head { padding-right: 100px; }
+#kletka .cage-link { display: block; margin-top: 24px; font-weight: 400; text-decoration: underline; text-underline-offset: 4px; }
+#kletka .cage-link:hover { color: #983553; }
+@media (max-width: 520px) {
+  #kletka .cl__head { padding-right: 0; padding-top: 28px; }
+  #kletka::after { height: 44px; }
+}
